@@ -1,217 +1,432 @@
 {
   "schemaVersion": 1,
-  "version": "2026-11-09-week-46",
-  "weekLabel": "Montag bis Freitag · 9.–13. November 2026 · Mittwoch frei",
-  "dateNote": "Freigegebener Wochenplan vom 9. November · vier neu ausgearbeitete Rezepte.",
+  "version": "2026-12-06-week-50",
+  "weekLabel": "Montag bis Freitag · 7.–11. Dezember 2026 · Dienstag frei",
+  "dateNote": "Freigegebener Wochenplan vom 6. Dezember · Mengen für zwei Portionen.",
   "recipes": [
     {
-      "servings": "ca. 3 Portionen",
+      "servings": "2 Portionen",
       "status": "complete",
       "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 09.11.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+      "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
       "missingFields": [],
-      "id": "2026-11-09-kartoffelsuppe",
+      "id": "2026-12-07-schinken-lauch-nudeln",
       "day": "Montag",
-      "date": "2026-11-09",
-      "name": "Kartoffel-Möhren-Suppe mit Wiener Würstchen und Brot",
-      "time": "30–35 Minuten",
-      "image": "assets/kartoffelsuppe-wiener.jpg",
+      "date": "2026-12-07",
+      "name": "Cremige Schinken-Lauch-Nudeln",
+      "time": "25–30 Minuten",
+      "image": "assets/schinken-lauch-nudeln.jpg",
       "ingredients": [
-        "650 g mehligkochende Kartoffeln",
-        "300 g Möhren",
-        "1 kleine Zwiebel",
-        "10 g Butter",
-        "800 ml milde Gemüsebrühe",
-        "100 ml Milch",
-        "200 g Wiener Würstchen",
-        "150 g Brot",
+        "220 g kurze Nudeln, ungekocht",
+        "100 g Kochschinken",
+        "200 g geputzter Lauch (etwa 1 kleine Stange)",
+        "100 ml Kochsahne",
+        "100 ml milde Gemüsebrühe",
+        "40 g Frischkäse natur",
+        "1 TL Rapsöl",
         "Salz und Pfeffer nach Geschmack",
-        "1 kleine Prise Muskatnuss"
+        "Wasser für die Nudeln nach Packungsangabe"
       ],
       "steps": [
         [
-          "Gemüse vorbereiten · 8–10 Minuten",
-          "650 g Kartoffeln und 300 g Möhren schälen. Kartoffeln in etwa 1–1,5 cm große Würfel, Möhren in etwa 5 mm kleine Würfel oder dünne Scheiben schneiden. 1 kleine Zwiebel sehr fein würfeln."
+          "Lauch und Schinken vorbereiten · 5 Minuten",
+          "Vom Lauch die Wurzel und harte dunkelgrüne Teile entfernen. Weißen und zarten hellgrünen Teil längs einschneiden, gründlich zwischen den Blättern waschen und 200 g geputzten Lauch in sehr dünne Viertelringe schneiden. 100 g Kochschinken klein würfeln."
         ],
         [
-          "Zwiebel weich dünsten · 4 Minuten",
-          "10 g Butter in einem ausreichend großen Topf bei mittlerer Hitze, etwa Stufe 4 von 9, schmelzen. Zwiebelwürfel darin 4 Minuten glasig und weich dünsten, ohne sie braun werden zu lassen. Kartoffeln und Möhren zugeben und 1 Minute unter Rühren mitdünsten."
+          "Nudeln parallel kochen",
+          "Einen großen Topf Wasser aufkochen und leicht salzen. 220 g kurze Nudeln nach Packungsangabe garen. Vor dem Abgießen etwa 100 ml Nudelwasser auffangen. Währenddessen die Soße zubereiten."
         ],
         [
-          "Suppe kochen · 18–20 Minuten",
-          "800 ml milde Gemüsebrühe angießen. Auf hoher Stufe kurz aufkochen, dann auf etwa Stufe 3 von 9 reduzieren. Mit leicht geöffnetem Deckel 18–20 Minuten sanft köcheln lassen. Kartoffeln und Möhren sollen sich mit der Gabel leicht zerdrücken lassen; bei Bedarf einige Minuten länger kochen."
+          "Lauch richtig weich dünsten · 10–12 Minuten",
+          "1 TL Rapsöl in einer großen Pfanne bei mittlerer Hitze, etwa Stufe 4 von 9, erwärmen. Lauch 2 Minuten unter Rühren anschwitzen. 100 ml milde Gemüsebrühe angießen, Deckel auflegen und auf Stufe 3–4 weitere 8–10 Minuten sanft garen. Der Lauch soll weich und nicht mehr faserig-fest sein. Falls nötig etwas länger garen; die Pfanne darf nicht trocken werden."
         ],
         [
-          "Sämig stampfen und Milch zugeben",
-          "Topf kurz vom Herd nehmen. Mit einem Kartoffelstampfer einen Teil der Kartoffeln direkt im Topf zerdrücken; kleine weiche Gemüsestückchen dürfen bleiben. 100 ml Milch einrühren. Auf niedriger Hitze erwärmen. Bei zu dicker Suppe esslöffelweise Wasser ergänzen."
+          "Cremige Soße und Schinken · 3–4 Minuten",
+          "100 ml Kochsahne und 40 g Frischkäse natur zum weichen Lauch geben. Auf Stufe 3 von 9 verrühren, bis der Frischkäse aufgelöst ist. 100 g Schinkenwürfel hinzufügen und 3–4 Minuten sanft erwärmen. Mit Pfeffer und erst nach dem Probieren wenig Salz würzen; Schinken und Brühe bringen bereits Salz mit."
         ],
         [
-          "Würstchen erwärmen · 4–5 Minuten",
-          "200 g Wiener Würstchen in dünne Scheiben schneiden, zur Suppe geben und bei niedriger Hitze 4–5 Minuten gründlich erwärmen. Die Suppe nur leicht simmern lassen; Hinweise auf der Würstchenpackung beachten. Mit 1 kleinen Prise Muskatnuss, Pfeffer und erst nach dem Probieren etwas Salz abschmecken."
-        ],
-        [
-          "Mit Brot servieren",
-          "150 g Brot in Scheiben schneiden. Suppe in Schalen füllen und mit dem Brot servieren. Vor dem Essen kurz abkühlen lassen: Sämige Kartoffelsuppe bleibt lange heiß."
+          "Nudeln unterheben und servieren",
+          "Abgegossene Nudeln in die Pfanne geben und mit der Soße vermengen. Falls die Soße zu dick ist, 1–3 EL des aufgefangenen Nudelwassers ergänzen. Eine Minute auf niedriger Hitze ziehen lassen und heiß servieren."
         ]
       ]
     },
     {
-      "servings": "ca. 3 Portionen",
+      "servings": "2 Portionen",
       "status": "complete",
       "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 09.11.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+      "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
       "missingFields": [],
-      "id": "2026-11-10-bandnudeln",
-      "day": "Dienstag",
-      "date": "2026-11-10",
-      "name": "Bandnudeln mit Schweinefiletstreifen in Champignonrahm",
+      "id": "2026-12-09-haehnchen-curry",
+      "day": "Mittwoch",
+      "date": "2026-12-09",
+      "name": "Mildes Hähnchen-Curry mit Möhren und Reis",
       "time": "30–35 Minuten",
-      "image": "assets/bandnudeln-schweinefilet.jpg",
+      "image": "assets/mildes-haehnchen-curry.jpg",
       "ingredients": [
-        "300 g Bandnudeln, ungekocht",
-        "350 g Schweinefilet",
-        "250 g Champignons",
-        "1 kleine Zwiebel",
-        "200 ml Kochsahne",
-        "150 ml milde Gemüsebrühe",
-        "1 EL Rapsöl",
-        "10 g Butter",
-        "Salz und Pfeffer nach Geschmack",
-        "Wasser und etwas Salz für die Nudeln nach Packungsangabe"
-      ],
-      "steps": [
-        [
-          "Pilze, Zwiebel und Fleisch vorbereiten · 8 Minuten",
-          "250 g Champignons putzen und sehr fein schneiden oder klein hacken, damit später weiche kleine Stücke entstehen. 1 kleine Zwiebel fein würfeln. 350 g Schweinefilet von einer eventuell vorhandenen silbrigen Sehne befreien und quer zur Faser in etwa 1 cm dicke Streifen schneiden. Dafür ein separates Brett verwenden; anschließend Hände und Kontaktflächen reinigen."
-        ],
-        [
-          "Nudeln parallel aufsetzen",
-          "Einen großen Topf mit Wasser aufkochen und leicht salzen. 300 g Bandnudeln nach Packungsanleitung garen. Vor dem Abgießen etwa 150 ml Nudelwasser auffangen. Die Nudelgarzeit so wählen, dass sie ungefähr zusammen mit der Soße fertig werden."
-        ],
-        [
-          "Schweinefilet anbraten · 4–5 Minuten",
-          "1 EL Rapsöl in einer großen Pfanne bei mittlerer bis hoher Hitze, etwa Stufe 6 von 9, erhitzen. Fleisch möglichst in zwei Portionen insgesamt 4–5 Minuten rundherum leicht anbraten. Es gart später in der Soße fertig. Auf einen Teller geben."
-        ],
-        [
-          "Zwiebel und Pilze weich garen · 8–10 Minuten",
-          "Hitze auf Stufe 4–5 von 9 reduzieren. 10 g Butter in die Pfanne geben. Zwiebel 3 Minuten weich dünsten, dann die fein geschnittenen Champignons hinzufügen. Weitere 5–7 Minuten unter Rühren braten, bis die Pilze weich sind und ausgetretenes Wasser weitgehend verdampft ist."
-        ],
-        [
-          "Rahmsoße und Fleisch fertig garen · 5–7 Minuten",
-          "150 ml Gemüsebrühe und 200 ml Kochsahne angießen. Auf Stufe 3–4 von 9 etwa 2 Minuten sanft köcheln lassen. Fleisch samt Saft zurückgeben und weitere 3–5 Minuten sanft garen, bis die Streifen vollständig durchgegart sind. Bei größeren Stücken länger garen; zur Kontrolle mindestens 70 °C im Kern für 2 Minuten halten. Mit Salz und Pfeffer abschmecken."
-        ],
-        [
-          "Bandnudeln unterheben und servieren",
-          "Abgegossene Bandnudeln in die Soße geben und gründlich vermengen. Wird die Soße zu dick, nach und nach 2–4 EL des aufgefangenen Nudelwassers einrühren. Eine Minute auf niedriger Hitze ziehen lassen und servieren."
-        ]
-      ]
-    },
-    {
-      "servings": "ca. 3 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 09.11.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
-      "missingFields": [],
-      "id": "2026-11-12-gemuesereis",
-      "day": "Donnerstag",
-      "date": "2026-11-12",
-      "name": "Milde Gemüse-Reispfanne mit Rührei und Mais",
-      "time": "ca. 30 Minuten",
-      "image": "assets/gemuesereis-ruehrei.jpg",
-      "ingredients": [
-        "250 g Reis, ungekocht",
+        "250 g Hähnchenbrustfilet",
+        "160 g Reis, ungekocht",
         "200 g Möhren",
-        "100 g Mais aus der Dose, Abtropfgewicht",
         "1 kleine Zwiebel",
-        "4 Eier, Größe M",
-        "50 ml Milch",
+        "100 ml Kochsahne",
         "150 ml milde Gemüsebrühe",
         "1 EL Rapsöl",
-        "½ TL Paprikapulver edelsüß",
+        "1 TL mildes Currypulver ohne Chili, zunächst die Hälfte verwenden",
         "Salz und Pfeffer nach Geschmack",
         "Wasser für den Reis nach Packungsangabe"
       ],
       "steps": [
         [
-          "Reis kochen · nach Packungsangabe",
-          "250 g Reis mit Wasser nach Packungsanleitung aufsetzen und leicht salzen. Bei vielen Sorten sind es etwa 500 ml Wasser; die Packungsangabe hat Vorrang. Bei niedriger Hitze zugedeckt garen. Währenddessen Gemüse und Eier vorbereiten."
+          "Gemüse und Fleisch vorbereiten · 6–8 Minuten",
+          "200 g Möhren schälen und in etwa 5 mm kleine Würfel oder sehr dünne halbe Scheiben schneiden. 1 kleine Zwiebel fein würfeln. 250 g Hähnchenbrust auf einem separaten Brett in kleine, etwa 1–1,5 cm dicke Stücke schneiden. Hände und Kontaktflächen nach dem rohen Fleisch gründlich reinigen."
         ],
         [
-          "Gemüse klein schneiden · 5 Minuten",
-          "200 g Möhren schälen und in etwa 5 mm kleine Würfel schneiden. 1 kleine Zwiebel sehr fein würfeln. Mais aus der Dose abgießen und 100 g abgetropften Mais abwiegen."
+          "Reis aufsetzen · nach Packungsangabe",
+          "160 g Reis mit Wasser nach Packungsanleitung und wenig Salz aufsetzen. Bei vielen Sorten passen ungefähr 320 ml Wasser; die Packungsangabe hat Vorrang. Bei niedriger Hitze zugedeckt garen und anschließend kurz ruhen lassen."
+        ],
+        [
+          "Hähnchen kurz anbraten · 3–4 Minuten",
+          "1 EL Rapsöl in einer großen Pfanne bei mittlerer bis hoher Hitze, etwa Stufe 6 von 9, erhitzen. Hähnchenstücke 3–4 Minuten rundherum leicht anbraten und auf einen Teller geben. Sie müssen innen noch nicht fertig gegart sein; sie kommen später zurück in die Soße."
         ],
         [
           "Möhren weich garen · 12–15 Minuten",
-          "½ EL Rapsöl in einer großen Pfanne bei mittlerer Hitze, etwa Stufe 4 von 9, erhitzen. Zwiebel 3 Minuten weich dünsten. Möhren zugeben und 2 Minuten mitdünsten. 150 ml Gemüsebrühe angießen, Deckel auflegen und bei Stufe 3–4 weitere 8–10 Minuten sanft garen. Die Möhren müssen leicht mit einer Gabel zerdrückbar sein. Falls nötig länger garen und bei trockener Pfanne etwas Wasser ergänzen."
+          "Hitze auf Stufe 4 von 9 reduzieren. Zwiebel und Möhren im Bratensatz 3 Minuten anschwitzen. 100 ml der insgesamt 150 ml Gemüsebrühe angießen. Zugedeckt auf Stufe 3–4 weitere 9–12 Minuten sanft dünsten, bis die Möhren sich mit einer Gabel leicht zerdrücken lassen. Falls nötig länger garen und etwas Wasser ergänzen."
         ],
         [
-          "Rührei separat zubereiten · 4–5 Minuten",
-          "4 Eier mit 50 ml Milch, wenig Salz und etwas Pfeffer verquirlen. Restlichen ½ EL Rapsöl in einer zweiten Pfanne bei mittlerer bis niedriger Hitze, etwa Stufe 3–4 von 9, erwärmen. Eier hineingeben und mit einem Pfannenwender langsam vom Rand zur Mitte schieben, bis sie vollständig gestockt sind und keine flüssigen Stellen mehr zeigen. Nicht stark bräunen."
+          "Milde Currysoße zubereiten · 2 Minuten",
+          "Deckel abnehmen. Zunächst ½ TL mildes Currypulver ohne Chili einrühren. Restliche 50 ml Gemüsebrühe und 100 ml Kochsahne hinzufügen. Verrühren und etwa 2 Minuten sanft köcheln lassen. Probieren und bei gewünschtem stärkerem Currygeschmack den übrigen ½ TL nach und nach ergänzen. Keine scharfe Currymischung verwenden."
         ],
         [
-          "Reis und Mais zum Gemüse geben · 2–3 Minuten",
-          "Wenn die Möhren weich sind, Deckel abnehmen und überschüssige Flüssigkeit kurz einkochen lassen. Gekochten Reis, 100 g abgetropften Mais und ½ TL Paprikapulver edelsüß untermischen. Auf mittlerer bis niedriger Hitze 2–3 Minuten unter Wenden gründlich erwärmen. Bei Bedarf 1–2 EL Wasser zugeben."
-        ],
-        [
-          "Rührei unterheben und abschmecken",
-          "Vollständig gestocktes Rührei vorsichtig unter den Gemüsereis heben. Probieren und mit wenig Salz und Pfeffer abschmecken. Direkt servieren."
+          "Hähnchen fertig garen · 5–7 Minuten",
+          "Hähnchen samt ausgetretenem Saft in die Soße zurückgeben. Bei niedriger bis mittlerer Hitze 5–7 Minuten sanft garen. Das Fleisch muss vollständig durchgegart sein; mit dem Thermometer an einem der dicksten Stücke mindestens 75 °C prüfen. Bei Bedarf länger garen. Mit wenig Salz und Pfeffer abschmecken und mit dem Reis servieren."
         ]
       ]
     },
     {
-      "servings": "ca. 3 Portionen",
+      "servings": "2 Portionen",
       "status": "complete",
       "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 09.11.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+      "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
       "missingFields": [],
-      "id": "2026-11-13-ofenhaehnchen",
-      "day": "Freitag",
-      "date": "2026-11-13",
-      "name": "Ofenhähnchenschenkel mit Kartoffelspalten und Möhren",
-      "time": "70–85 Minuten, je nach Größe · ca. 15 Minuten aktive Arbeit",
-      "image": "assets/haehnchenschenkel-ofen.jpg",
+      "id": "2026-12-10-schupfnudeln-pilzrahm",
+      "day": "Donnerstag",
+      "date": "2026-12-10",
+      "name": "Schupfnudeln in Champignonrahm",
+      "time": "25–30 Minuten",
+      "image": "assets/schupfnudeln-champignonrahm.jpg",
       "ingredients": [
-        "3 ganze Hähnchenschenkel mit Knochen und Haut (zusammen ca. 900 g)",
-        "900 g Kartoffeln, vorwiegend festkochend",
-        "600 g Möhren",
-        "2 EL Rapsöl",
-        "1 TL Paprikapulver edelsüß",
-        "½ TL Salz, später bei Bedarf abschmecken",
-        "Etwas Pfeffer"
+        "400 g Schupfnudeln aus dem Kühlregal",
+        "200 g Champignons",
+        "1 kleine Zwiebel",
+        "150 ml Kochsahne",
+        "100 ml milde Gemüsebrühe",
+        "30 g Frischkäse natur",
+        "1 EL Rapsöl",
+        "10 g Butter",
+        "Salz und Pfeffer nach Geschmack"
       ],
       "steps": [
         [
-          "Ofen und Blech vorbereiten",
-          "Ofen auf 200 °C Ober-/Unterhitze vorheizen, Rost beziehungsweise Blechschiene im unteren Mittelfeld wählen. Ein großes Metall-Backblech leicht einölen oder mit für 200 °C geeignetem Backpapier auslegen. Gemüse und Fleisch sollen möglichst in einer Lage liegen. Keine Grillfunktion verwenden."
+          "Pilze und Zwiebel vorbereiten · 5 Minuten",
+          "200 g Champignons putzen und sehr fein schneiden oder klein hacken. 1 kleine Zwiebel schälen und fein würfeln. Kleine Pilzstücke lassen sich besonders gut weich garen."
         ],
         [
-          "Kartoffeln und Möhren schneiden · 10 Minuten",
-          "900 g Kartoffeln gründlich waschen, nach Wunsch schälen und in höchstens etwa 2 cm dicke Spalten schneiden. 600 g Möhren schälen und in etwa 1 cm dicke Stücke schneiden; dicke Möhren längs halbieren. So werden die Möhren im Ofen weich."
+          "Schupfnudeln anbraten · 6–8 Minuten",
+          "1 EL Rapsöl in einer großen Pfanne bei mittlerer Hitze, etwa Stufe 5 von 9, erwärmen. 400 g Schupfnudeln hineingeben und nach Packungsangabe etwa 6–8 Minuten vorsichtig rundherum goldgelb anbraten. Nicht ständig rühren, damit sie Farbe bekommen. Auf einen Teller geben."
         ],
         [
-          "Gemüse würzen und verteilen",
-          "Kartoffeln und Möhren mit 1 EL Rapsöl, ¼ TL Salz, ½ TL Paprikapulver edelsüß und wenig Pfeffer mischen. Auf dem Blech verteilen und Platz für die Hähnchenschenkel lassen."
+          "Zwiebel und Pilze weich braten · 8–10 Minuten",
+          "Hitze auf Stufe 4 von 9 reduzieren und 10 g Butter in der Pfanne schmelzen. Zwiebelwürfel 3 Minuten weich dünsten. Fein geschnittene Champignons hinzufügen und weitere 5–7 Minuten braten, bis sie weich sind und ausgetretene Flüssigkeit weitgehend verdampft ist."
         ],
         [
-          "Hähnchen vorbereiten · 5 Minuten",
-          "3 Hähnchenschenkel (zusammen ca. 900 g) mit Küchenpapier trocken tupfen, nicht abwaschen. Mit restlichem 1 EL Rapsöl, ¼ TL Salz, ½ TL Paprikapulver edelsüß und etwas Pfeffer einreiben. Mit der Hautseite nach oben zwischen das Gemüse legen. Hände, Brett und Kontaktflächen nach Kontakt mit rohem Geflügel gründlich reinigen."
+          "Champignonrahm zubereiten · 4–5 Minuten",
+          "100 ml Gemüsebrühe, 150 ml Kochsahne und 30 g Frischkäse natur hinzufügen. Bei Stufe 3–4 verrühren, bis der Frischkäse aufgelöst ist. 4–5 Minuten sanft köcheln lassen. Probieren und mit Salz und Pfeffer abschmecken."
         ],
         [
-          "Im Ofen garen · ungefähr 50–65 Minuten",
-          "Blech in den vorgeheizten Ofen schieben und bei 200 °C Ober-/Unterhitze garen. Nach etwa 25–30 Minuten Kartoffeln und Möhren vorsichtig wenden; Hähnchen mit der Haut nach oben liegen lassen. Wird eine Stelle zu dunkel, locker mit Alufolie abdecken. Das Hähnchen und alles mit rohem Fleischsaft in Kontakt gekommene Gemüse müssen vollständig durchgaren."
+          "Schupfnudeln in der Soße erwärmen · 2 Minuten",
+          "Gebratene Schupfnudeln zurück in die Pfanne geben und vorsichtig unterheben. Auf niedriger Hitze ungefähr 2 Minuten gründlich erwärmen. Wird die Soße zu dick, esslöffelweise Wasser ergänzen. Direkt servieren."
+        ]
+      ]
+    },
+    {
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+      "missingFields": [],
+      "id": "2026-12-11-hackbaellchen-paprika",
+      "day": "Freitag",
+      "date": "2026-12-11",
+      "name": "Kleine Hackbällchen in Paprika-Rahmsoße mit Reis",
+      "time": "ca. 40 Minuten",
+      "image": "assets/hackbaellchen-paprikarahm.jpg",
+      "ingredients": [
+        "250 g Rinderhackfleisch",
+        "160 g Reis, ungekocht",
+        "1 rote Paprika (ca. 150–180 g)",
+        "1 kleine Zwiebel",
+        "1 Ei, Größe M",
+        "20 g Paniermehl",
+        "2 EL Wasser zum Quellen des Paniermehls",
+        "100 ml Kochsahne",
+        "150 ml milde Gemüsebrühe",
+        "30 g Frischkäse natur",
+        "1 TL Tomatenmark (ca. 5 g)",
+        "1 TL Paprikapulver edelsüß",
+        "2 EL Rapsöl",
+        "½ TL Salz insgesamt, später abschmecken",
+        "Etwas Pfeffer",
+        "Wasser für den Reis nach Packungsangabe"
+      ],
+      "steps": [
+        [
+          "Gemüse vorbereiten · 5 Minuten",
+          "1 kleine Zwiebel schälen und sehr fein würfeln. 1 rote Paprika waschen, entkernen und in etwa 5 mm kleine Würfel schneiden. So wird sie in der Soße gut weich."
         ],
         [
-          "Kerntemperatur und Gemüse prüfen",
-          "Ab etwa 45 Minuten Ofenzeit mit einem sauberen Fleischthermometer an der dicksten Stelle jedes Schenkels messen, ohne den Knochen zu berühren. Ziel sind mindestens 75 °C Kerntemperatur. Bei niedrigeren Werten in 5–10-Minuten-Schritten weitergaren und erneut prüfen. Große Schenkel können länger brauchen. Kartoffeln und Möhren müssen sich leicht mit einer Gabel durchstechen lassen."
+          "Zwiebel weich dünsten und Reis starten · 5 Minuten",
+          "1 EL Rapsöl in einer großen Pfanne bei Stufe 4 von 9 erwärmen. Zwiebel 4 Minuten weich dünsten. Die Hälfte der Zwiebel herausnehmen und auf einem Teller kurz abkühlen lassen; die andere Hälfte bleibt für die Soße in der Pfanne. Parallel 160 g Reis mit Wasser nach Packungsanleitung und wenig Salz aufsetzen und zugedeckt auf niedriger Hitze garen."
         ],
         [
-          "Kurz ruhen lassen und servieren · 5 Minuten",
-          "Fertige Hähnchenschenkel 5 Minuten ruhen lassen. Fleisch beim Portionieren vom Knochen lösen und sorgfältig auf kleine Knochenstücke prüfen. Mit Kartoffelspalten und weichen Möhren servieren."
+          "Paprikasoße ansetzen · 12–15 Minuten",
+          "Paprikawürfel zur Zwiebel in der Pfanne geben und 2 Minuten anschwitzen. 100 ml der insgesamt 150 ml Gemüsebrühe dazugeben. Zugedeckt auf Stufe 3–4 etwa 10–13 Minuten sanft dünsten, bis die Paprika weich ist. Falls nötig länger garen und etwas Wasser ergänzen. Währenddessen die Bällchen vorbereiten."
+        ],
+        [
+          "Hackbällchen mischen und formen · 6 Minuten",
+          "20 g Paniermehl mit 2 EL Wasser mischen und 2 Minuten quellen lassen. 250 g Rinderhack, 1 Ei, die abgekühlte halbe Zwiebelmenge, ¼ TL Salz, ½ TL Paprikapulver edelsüß und etwas Pfeffer hinzufügen. Mit sauberen Händen kurz gleichmäßig vermengen. Etwa 10 kleine Bällchen von ungefähr 3 cm Durchmesser formen. Hände und Kontaktflächen danach reinigen."
+        ],
+        [
+          "Bällchen anbraten · 6–8 Minuten",
+          "Restlichen 1 EL Rapsöl in einer zweiten Pfanne bei mittlerer bis mittelhoher Hitze, etwa Stufe 5–6 von 9, erhitzen. Bällchen rundherum 6–8 Minuten vorsichtig anbraten und regelmäßig wenden. Sie garen anschließend in der Soße fertig."
+        ],
+        [
+          "Rahmsoße fertigstellen · 3 Minuten",
+          "Wenn die Paprika weich ist, 1 TL Tomatenmark und den übrigen ½ TL Paprikapulver edelsüß einrühren. Restliche 50 ml Brühe, 100 ml Kochsahne und 30 g Frischkäse zugeben. Auf Stufe 3–4 verrühren und etwa 3 Minuten sanft köcheln lassen."
+        ],
+        [
+          "Bällchen vollständig durchgaren · 8–10 Minuten",
+          "Angebratene Bällchen samt ausgetretenem Fleischsaft zur Soße geben. Bei niedriger bis mittlerer Hitze 8–10 Minuten sanft garen und gelegentlich vorsichtig wenden. Mit sauberem Fleischthermometer bei einem der dicksten Bällchen mindestens 70 °C Kerntemperatur für 2 Minuten sicherstellen; bei Bedarf länger garen. Bällchen innen vollständig durchgaren."
+        ],
+        [
+          "Abschmecken und mit Reis servieren",
+          "Soße probieren, bei Bedarf mit dem übrigen ¼ TL Salz und etwas Pfeffer abschmecken. Zu dicke Soße mit 1–2 EL Wasser lockern. Reis auflockern und mit Hackbällchen und reichlich Paprika-Rahmsoße servieren."
         ]
       ]
     }
   ],
   "archiveWeeks": [
+    {
+      "version": "2026-11-09-week-46",
+      "weekLabel": "Montag bis Freitag · 9.–13. November 2026 · Mittwoch frei",
+      "dateNote": "Freigegebener Wochenplan vom 9. November · vier neu ausgearbeitete Rezepte.",
+      "recipes": [
+        {
+          "servings": "ca. 3 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 09.11.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+          "missingFields": [],
+          "id": "2026-11-09-kartoffelsuppe",
+          "day": "Montag",
+          "date": "2026-11-09",
+          "name": "Kartoffel-Möhren-Suppe mit Wiener Würstchen und Brot",
+          "time": "30–35 Minuten",
+          "image": "assets/kartoffelsuppe-wiener.jpg",
+          "ingredients": [
+            "650 g mehligkochende Kartoffeln",
+            "300 g Möhren",
+            "1 kleine Zwiebel",
+            "10 g Butter",
+            "800 ml milde Gemüsebrühe",
+            "100 ml Milch",
+            "200 g Wiener Würstchen",
+            "150 g Brot",
+            "Salz und Pfeffer nach Geschmack",
+            "1 kleine Prise Muskatnuss"
+          ],
+          "steps": [
+            [
+              "Gemüse vorbereiten · 8–10 Minuten",
+              "650 g Kartoffeln und 300 g Möhren schälen. Kartoffeln in etwa 1–1,5 cm große Würfel, Möhren in etwa 5 mm kleine Würfel oder dünne Scheiben schneiden. 1 kleine Zwiebel sehr fein würfeln."
+            ],
+            [
+              "Zwiebel weich dünsten · 4 Minuten",
+              "10 g Butter in einem ausreichend großen Topf bei mittlerer Hitze, etwa Stufe 4 von 9, schmelzen. Zwiebelwürfel darin 4 Minuten glasig und weich dünsten, ohne sie braun werden zu lassen. Kartoffeln und Möhren zugeben und 1 Minute unter Rühren mitdünsten."
+            ],
+            [
+              "Suppe kochen · 18–20 Minuten",
+              "800 ml milde Gemüsebrühe angießen. Auf hoher Stufe kurz aufkochen, dann auf etwa Stufe 3 von 9 reduzieren. Mit leicht geöffnetem Deckel 18–20 Minuten sanft köcheln lassen. Kartoffeln und Möhren sollen sich mit der Gabel leicht zerdrücken lassen; bei Bedarf einige Minuten länger kochen."
+            ],
+            [
+              "Sämig stampfen und Milch zugeben",
+              "Topf kurz vom Herd nehmen. Mit einem Kartoffelstampfer einen Teil der Kartoffeln direkt im Topf zerdrücken; kleine weiche Gemüsestückchen dürfen bleiben. 100 ml Milch einrühren. Auf niedriger Hitze erwärmen. Bei zu dicker Suppe esslöffelweise Wasser ergänzen."
+            ],
+            [
+              "Würstchen erwärmen · 4–5 Minuten",
+              "200 g Wiener Würstchen in dünne Scheiben schneiden, zur Suppe geben und bei niedriger Hitze 4–5 Minuten gründlich erwärmen. Die Suppe nur leicht simmern lassen; Hinweise auf der Würstchenpackung beachten. Mit 1 kleinen Prise Muskatnuss, Pfeffer und erst nach dem Probieren etwas Salz abschmecken."
+            ],
+            [
+              "Mit Brot servieren",
+              "150 g Brot in Scheiben schneiden. Suppe in Schalen füllen und mit dem Brot servieren. Vor dem Essen kurz abkühlen lassen: Sämige Kartoffelsuppe bleibt lange heiß."
+            ]
+          ]
+        },
+        {
+          "servings": "ca. 3 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 09.11.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+          "missingFields": [],
+          "id": "2026-11-10-bandnudeln",
+          "day": "Dienstag",
+          "date": "2026-11-10",
+          "name": "Bandnudeln mit Schweinefiletstreifen in Champignonrahm",
+          "time": "30–35 Minuten",
+          "image": "assets/bandnudeln-schweinefilet.jpg",
+          "ingredients": [
+            "300 g Bandnudeln, ungekocht",
+            "350 g Schweinefilet",
+            "250 g Champignons",
+            "1 kleine Zwiebel",
+            "200 ml Kochsahne",
+            "150 ml milde Gemüsebrühe",
+            "1 EL Rapsöl",
+            "10 g Butter",
+            "Salz und Pfeffer nach Geschmack",
+            "Wasser und etwas Salz für die Nudeln nach Packungsangabe"
+          ],
+          "steps": [
+            [
+              "Pilze, Zwiebel und Fleisch vorbereiten · 8 Minuten",
+              "250 g Champignons putzen und sehr fein schneiden oder klein hacken, damit später weiche kleine Stücke entstehen. 1 kleine Zwiebel fein würfeln. 350 g Schweinefilet von einer eventuell vorhandenen silbrigen Sehne befreien und quer zur Faser in etwa 1 cm dicke Streifen schneiden. Dafür ein separates Brett verwenden; anschließend Hände und Kontaktflächen reinigen."
+            ],
+            [
+              "Nudeln parallel aufsetzen",
+              "Einen großen Topf mit Wasser aufkochen und leicht salzen. 300 g Bandnudeln nach Packungsanleitung garen. Vor dem Abgießen etwa 150 ml Nudelwasser auffangen. Die Nudelgarzeit so wählen, dass sie ungefähr zusammen mit der Soße fertig werden."
+            ],
+            [
+              "Schweinefilet anbraten · 4–5 Minuten",
+              "1 EL Rapsöl in einer großen Pfanne bei mittlerer bis hoher Hitze, etwa Stufe 6 von 9, erhitzen. Fleisch möglichst in zwei Portionen insgesamt 4–5 Minuten rundherum leicht anbraten. Es gart später in der Soße fertig. Auf einen Teller geben."
+            ],
+            [
+              "Zwiebel und Pilze weich garen · 8–10 Minuten",
+              "Hitze auf Stufe 4–5 von 9 reduzieren. 10 g Butter in die Pfanne geben. Zwiebel 3 Minuten weich dünsten, dann die fein geschnittenen Champignons hinzufügen. Weitere 5–7 Minuten unter Rühren braten, bis die Pilze weich sind und ausgetretenes Wasser weitgehend verdampft ist."
+            ],
+            [
+              "Rahmsoße und Fleisch fertig garen · 5–7 Minuten",
+              "150 ml Gemüsebrühe und 200 ml Kochsahne angießen. Auf Stufe 3–4 von 9 etwa 2 Minuten sanft köcheln lassen. Fleisch samt Saft zurückgeben und weitere 3–5 Minuten sanft garen, bis die Streifen vollständig durchgegart sind. Bei größeren Stücken länger garen; zur Kontrolle mindestens 70 °C im Kern für 2 Minuten halten. Mit Salz und Pfeffer abschmecken."
+            ],
+            [
+              "Bandnudeln unterheben und servieren",
+              "Abgegossene Bandnudeln in die Soße geben und gründlich vermengen. Wird die Soße zu dick, nach und nach 2–4 EL des aufgefangenen Nudelwassers einrühren. Eine Minute auf niedriger Hitze ziehen lassen und servieren."
+            ]
+          ]
+        },
+        {
+          "servings": "ca. 3 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 09.11.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+          "missingFields": [],
+          "id": "2026-11-12-gemuesereis",
+          "day": "Donnerstag",
+          "date": "2026-11-12",
+          "name": "Milde Gemüse-Reispfanne mit Rührei und Mais",
+          "time": "ca. 30 Minuten",
+          "image": "assets/gemuesereis-ruehrei.jpg",
+          "ingredients": [
+            "250 g Reis, ungekocht",
+            "200 g Möhren",
+            "100 g Mais aus der Dose, Abtropfgewicht",
+            "1 kleine Zwiebel",
+            "4 Eier, Größe M",
+            "50 ml Milch",
+            "150 ml milde Gemüsebrühe",
+            "1 EL Rapsöl",
+            "½ TL Paprikapulver edelsüß",
+            "Salz und Pfeffer nach Geschmack",
+            "Wasser für den Reis nach Packungsangabe"
+          ],
+          "steps": [
+            [
+              "Reis kochen · nach Packungsangabe",
+              "250 g Reis mit Wasser nach Packungsanleitung aufsetzen und leicht salzen. Bei vielen Sorten sind es etwa 500 ml Wasser; die Packungsangabe hat Vorrang. Bei niedriger Hitze zugedeckt garen. Währenddessen Gemüse und Eier vorbereiten."
+            ],
+            [
+              "Gemüse klein schneiden · 5 Minuten",
+              "200 g Möhren schälen und in etwa 5 mm kleine Würfel schneiden. 1 kleine Zwiebel sehr fein würfeln. Mais aus der Dose abgießen und 100 g abgetropften Mais abwiegen."
+            ],
+            [
+              "Möhren weich garen · 12–15 Minuten",
+              "½ EL Rapsöl in einer großen Pfanne bei mittlerer Hitze, etwa Stufe 4 von 9, erhitzen. Zwiebel 3 Minuten weich dünsten. Möhren zugeben und 2 Minuten mitdünsten. 150 ml Gemüsebrühe angießen, Deckel auflegen und bei Stufe 3–4 weitere 8–10 Minuten sanft garen. Die Möhren müssen leicht mit einer Gabel zerdrückbar sein. Falls nötig länger garen und bei trockener Pfanne etwas Wasser ergänzen."
+            ],
+            [
+              "Rührei separat zubereiten · 4–5 Minuten",
+              "4 Eier mit 50 ml Milch, wenig Salz und etwas Pfeffer verquirlen. Restlichen ½ EL Rapsöl in einer zweiten Pfanne bei mittlerer bis niedriger Hitze, etwa Stufe 3–4 von 9, erwärmen. Eier hineingeben und mit einem Pfannenwender langsam vom Rand zur Mitte schieben, bis sie vollständig gestockt sind und keine flüssigen Stellen mehr zeigen. Nicht stark bräunen."
+            ],
+            [
+              "Reis und Mais zum Gemüse geben · 2–3 Minuten",
+              "Wenn die Möhren weich sind, Deckel abnehmen und überschüssige Flüssigkeit kurz einkochen lassen. Gekochten Reis, 100 g abgetropften Mais und ½ TL Paprikapulver edelsüß untermischen. Auf mittlerer bis niedriger Hitze 2–3 Minuten unter Wenden gründlich erwärmen. Bei Bedarf 1–2 EL Wasser zugeben."
+            ],
+            [
+              "Rührei unterheben und abschmecken",
+              "Vollständig gestocktes Rührei vorsichtig unter den Gemüsereis heben. Probieren und mit wenig Salz und Pfeffer abschmecken. Direkt servieren."
+            ]
+          ]
+        },
+        {
+          "servings": "ca. 3 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 09.11.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+          "missingFields": [],
+          "id": "2026-11-13-ofenhaehnchen",
+          "day": "Freitag",
+          "date": "2026-11-13",
+          "name": "Ofenhähnchenschenkel mit Kartoffelspalten und Möhren",
+          "time": "70–85 Minuten, je nach Größe · ca. 15 Minuten aktive Arbeit",
+          "image": "assets/haehnchenschenkel-ofen.jpg",
+          "ingredients": [
+            "3 ganze Hähnchenschenkel mit Knochen und Haut (zusammen ca. 900 g)",
+            "900 g Kartoffeln, vorwiegend festkochend",
+            "600 g Möhren",
+            "2 EL Rapsöl",
+            "1 TL Paprikapulver edelsüß",
+            "½ TL Salz, später bei Bedarf abschmecken",
+            "Etwas Pfeffer"
+          ],
+          "steps": [
+            [
+              "Ofen und Blech vorbereiten",
+              "Ofen auf 200 °C Ober-/Unterhitze vorheizen, Rost beziehungsweise Blechschiene im unteren Mittelfeld wählen. Ein großes Metall-Backblech leicht einölen oder mit für 200 °C geeignetem Backpapier auslegen. Gemüse und Fleisch sollen möglichst in einer Lage liegen. Keine Grillfunktion verwenden."
+            ],
+            [
+              "Kartoffeln und Möhren schneiden · 10 Minuten",
+              "900 g Kartoffeln gründlich waschen, nach Wunsch schälen und in höchstens etwa 2 cm dicke Spalten schneiden. 600 g Möhren schälen und in etwa 1 cm dicke Stücke schneiden; dicke Möhren längs halbieren. So werden die Möhren im Ofen weich."
+            ],
+            [
+              "Gemüse würzen und verteilen",
+              "Kartoffeln und Möhren mit 1 EL Rapsöl, ¼ TL Salz, ½ TL Paprikapulver edelsüß und wenig Pfeffer mischen. Auf dem Blech verteilen und Platz für die Hähnchenschenkel lassen."
+            ],
+            [
+              "Hähnchen vorbereiten · 5 Minuten",
+              "3 Hähnchenschenkel (zusammen ca. 900 g) mit Küchenpapier trocken tupfen, nicht abwaschen. Mit restlichem 1 EL Rapsöl, ¼ TL Salz, ½ TL Paprikapulver edelsüß und etwas Pfeffer einreiben. Mit der Hautseite nach oben zwischen das Gemüse legen. Hände, Brett und Kontaktflächen nach Kontakt mit rohem Geflügel gründlich reinigen."
+            ],
+            [
+              "Im Ofen garen · ungefähr 50–65 Minuten",
+              "Blech in den vorgeheizten Ofen schieben und bei 200 °C Ober-/Unterhitze garen. Nach etwa 25–30 Minuten Kartoffeln und Möhren vorsichtig wenden; Hähnchen mit der Haut nach oben liegen lassen. Wird eine Stelle zu dunkel, locker mit Alufolie abdecken. Das Hähnchen und alles mit rohem Fleischsaft in Kontakt gekommene Gemüse müssen vollständig durchgaren."
+            ],
+            [
+              "Kerntemperatur und Gemüse prüfen",
+              "Ab etwa 45 Minuten Ofenzeit mit einem sauberen Fleischthermometer an der dicksten Stelle jedes Schenkels messen, ohne den Knochen zu berühren. Ziel sind mindestens 75 °C Kerntemperatur. Bei niedrigeren Werten in 5–10-Minuten-Schritten weitergaren und erneut prüfen. Große Schenkel können länger brauchen. Kartoffeln und Möhren müssen sich leicht mit einer Gabel durchstechen lassen."
+            ],
+            [
+              "Kurz ruhen lassen und servieren · 5 Minuten",
+              "Fertige Hähnchenschenkel 5 Minuten ruhen lassen. Fleisch beim Portionieren vom Knochen lösen und sorgfältig auf kleine Knochenstücke prüfen. Mit Kartoffelspalten und weichen Möhren servieren."
+            ]
+          ]
+        }
+      ]
+    },
     {
       "version": "2026-11-06-sunday-roast",
       "weekLabel": "Dienstag bis Sonntag · 3.–8. November 2026",
