@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-06-week-50",
-  "weekLabel": "Montag bis Freitag · 7.–11. Dezember 2026 · Dienstag frei",
-  "dateNote": "Freigegebener Wochenplan vom 6. Dezember · Mengen für zwei Portionen.",
+  "version": "2026-12-11-sunday-filet",
+  "weekLabel": "Montag bis Sonntag · 7.–13. Dezember 2026 · Dienstag frei",
+  "dateNote": "Freigegebener Wochenplan vom 6. Dezember · Sonntagsgericht ergänzt am 11. Dezember · jeweils zwei Portionen.",
   "recipes": [
     {
       "servings": "2 Portionen",
@@ -210,6 +210,86 @@
           "Abschmecken und mit Reis servieren",
           "Soße probieren, bei Bedarf mit dem übrigen ¼ TL Salz und etwas Pfeffer abschmecken. Zu dicke Soße mit 1–2 EL Wasser lockern. Reis auflockern und mit Hackbällchen und reichlich Paprika-Rahmsoße servieren."
         ]
+      ]
+    },
+    {
+      "id": "2026-12-13-schweinefilet-speck",
+      "day": "Sonntag",
+      "date": "2026-12-13",
+      "name": "Schweinefilet im Speckmantel mit Kroketten und Butter-Möhren",
+      "time": "45–55 Minuten, je nach Fleischdicke und Krokettenpackung",
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 11.12.2026 nach Freigabe mit Kroketten statt Spätzle neu ausgearbeitet.",
+      "missingFields": [],
+      "image": "assets/schweinefilet-speck-kroketten.jpg",
+      "ingredients": [
+        "400 g Schweinefilet am Stück, küchenfertig pariert",
+        "80 g dünne Bacon-/Frühstücksspeckscheiben",
+        "450 g TK-Backofenkroketten (für Zubereitung bei 180 °C Umluft geeignet)",
+        "300 g Möhren",
+        "150 ml Kochsahne",
+        "150 ml milde Gemüsebrühe",
+        "10 g Butter",
+        "1 EL Rapsöl",
+        "1 TL Speisestärke",
+        "2 TL kaltes Wasser zum Anrühren der Stärke",
+        "100 ml Wasser für die Glasform",
+        "100 ml Wasser für die Möhren",
+        "Salz und Pfeffer nach Geschmack"
+      ],
+      "steps": [
+        [
+          "Ausstattung und Packung prüfen · zuerst lesen",
+          "Bereitlegen: große Pfanne, kleiner Topf für Möhren, backofengeeignete und unbeschädigte Glasauflaufform bei Raumtemperatur, Backblech, geeignetes Backpapier, Zange, Fleischthermometer und trockener Holz- oder Korkuntersetzer. Für gemeinsames Garen Backofenkroketten wählen, deren Packung 180 °C Umluft erlaubt. Die konkrete Kroketten-Packungsanleitung hat Vorrang; Produkte für deutlich andere Temperaturen passen nicht unverändert zu diesem gemeinsamen Ofenablauf. Insgesamt etwa 45–55 Minuten plus etwas Reserve einplanen."
+        ],
+        [
+          "Ofen und Möhren vorbereiten · 5–7 Minuten",
+          "Ofen auf 180 °C Umluft/Heißluft vorheizen. Rost für die Fleischform auf die zweite Schiene von unten, Krokettenblech auf eine obere Schiene mit Abstand zur Form vorsehen. So kann nichts vom rohen Fleisch auf die Kroketten tropfen. 300 g Möhren schälen und in etwa 5 mm dünne Scheiben oder kleine halbe Scheiben schneiden. 450 g Kroketten noch tiefgefroren in einer Lage auf dem mit Backpapier belegten Blech verteilen."
+        ],
+        [
+          "Filet mit Speck umwickeln · 5 Minuten",
+          "400 g pariertes Schweinefilet mit Küchenpapier trocken tupfen. Falls noch eine silbrige feste Sehne vorhanden ist, diese vorsichtig entfernen oder bereits beim Einkauf entfernen lassen. Dünnes Filetende etwas unterschlagen, damit das Stück möglichst gleichmäßig dick ist. Mit wenig Pfeffer und höchstens einer kleinen Prise Salz würzen; der Speck ist bereits salzig. Mit 80 g dünnen Baconscheiben leicht überlappend umwickeln. Speckenden auf der Unterseite zusammenlegen. Hände und Kontaktflächen nach dem rohen Fleisch reinigen."
+        ],
+        [
+          "Rundherum anbraten · 6–8 Minuten",
+          "1 EL Rapsöl in einer großen Pfanne bei mittlerer bis mittelhoher Hitze erwärmen, etwa Stufe 5–6 von 9. Filet zuerst mit den Speckenden nach unten hineinlegen. Rundherum insgesamt 6–8 Minuten anbraten, pro Seite ungefähr 1–2 Minuten. Vorsichtig mit einer Zange wenden. Der Speck soll leicht gebräunt, aber nicht schwarz sein. Innen ist das Fleisch noch nicht gar. Pfanne für die Soße aufbewahren."
+        ],
+        [
+          "Filet und Kroketten in den Ofen geben",
+          "100 ml zimmerwarmes Wasser in die zimmerwarme Glasform geben, sodass ihr Boden benetzt ist. Angebratenes Filet hineinlegen und die Form auf den unteren Rost stellen. Ein ausdrücklich ofenfestes Thermometer seitlich bis in die Mitte der dicksten Fleischstelle stecken; ein reines Einstichthermometer bleibt außerhalb und wird nur zum Prüfen verwendet. Krokettenblech darüber einschieben. Ab jetzt etwa 20–30 Minuten für das Filet einplanen, aber nach Thermometer entscheiden. Kroketten nach ihrer Packung backen, bei passenden Produkten oft etwa 20 Minuten; nach halber Backzeit wenden. Keine kalte Flüssigkeit in die heiße Glasform nachgießen."
+        ],
+        [
+          "Möhren weich dünsten · parallel 15–18 Minuten",
+          "10 g Butter im kleinen Topf bei mittlerer Hitze, etwa Stufe 4 von 9, schmelzen. Möhren 2 Minuten anschwitzen. 100 ml Wasser und eine kleine Prise Salz zugeben. Zugedeckt auf Stufe 3 von 9 etwa 12–15 Minuten sanft dünsten, bis sie sich mit der Gabel leicht zerdrücken lassen. Falls nötig länger garen und schluckweise Wasser ergänzen. Deckel abnehmen und überschüssiges Wasser 1–2 Minuten einkochen lassen. Danach auf niedrigster Stufe warm halten."
+        ],
+        [
+          "Milde Rahmsoße zubereiten · parallel 7–8 Minuten",
+          "Von der Fleischpfanne überschüssiges Fett vorsichtig abgießen, etwa 1 TL Bratfett und die braunen Rückstände behalten. Schwarze verbrannte Stellen nicht verwenden. Pfanne auf mittlere Hitze stellen, 150 ml Gemüsebrühe vorsichtig angießen und die braunen Rückstände mit einem Holz- oder Silikonlöffel lösen. 150 ml Kochsahne einrühren. Auf Stufe 3–4 von 9 etwa 5 Minuten sanft köcheln lassen. 1 TL Speisestärke mit 2 TL kaltem Wasser glatt rühren, zunächst die Hälfte in die köchelnde Soße geben und 1 Minute köcheln lassen. Bei Bedarf den Rest zugeben. Mit Pfeffer und erst nach dem Probieren wenig Salz abschmecken. Auf kleinster Stufe warm halten."
+        ],
+        [
+          "Kerntemperatur und Kroketten kontrollieren",
+          "Filet erstmals nach etwa 15 Minuten Ofenzeit messen, dann bei Bedarf alle 3–5 Minuten. Die Spitze muss in der Mitte der dicksten Fleischstelle sitzen. Mindestens 70 °C Kerntemperatur erreichen und für mindestens 2 Minuten halten; erst danach herausnehmen. Zielbereich für diese vollständig durchgegarte Fassung etwa 70–72 °C. Die Fleischdicke bestimmt die Zeit. Bei zu dunklem Speck locker mit Folie abdecken. Kroketten müssen entsprechend ihrer Packung fertig gegart, innen heiß und außen goldgelb sein; bei Bedarf einige Minuten länger backen. Fertige Kroketten nicht dicht abdecken, sonst werden sie weich."
+        ],
+        [
+          "Ruhen lassen und alles fertigstellen · 5 Minuten",
+          "Heiße Glasform mit trockenen Topfhandschuhen auf den trockenen Untersetzer stellen, niemals auf eine kalte oder nasse Fläche oder die Herdplatte. Filet auf ein Brett mit Saftrille legen und 5 Minuten locker mit Folie bedeckt ruhen lassen. In dieser Zeit Kroketten bei Bedarf fertig backen. Soße umrühren; bei zu dicker Konsistenz esslöffelweise Wasser ergänzen. Möhren prüfen und abschmecken."
+        ],
+        [
+          "Aufschneiden und servieren",
+          "Filet mit einem scharfen Messer quer zur Fleischfaser in etwa 1½–2 cm dicke Scheiben schneiden. Falls doch Küchengarn oder Zahnstocher zum Fixieren verwendet wurden, diese vollständig entfernen. Mit Kroketten, Butter-Möhren und milder Rahmsoße servieren. Nicht nach der Fleischfarbe allein über den Garzustand entscheiden; die Thermometerkontrolle ist ausschlaggebend."
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Beispiel für Backofenkroketten: 200 °C Ober-/Unterhitze bzw. 180 °C Umluft, Packung prüfen",
+          "url": "https://www.edeka.de/sortiment/4311501110065/"
+        },
+        {
+          "title": "BfR: Ausreichend erhitzen, mindestens 70 °C für zwei Minuten an allen Stellen",
+          "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden"
+        }
       ]
     }
   ],
