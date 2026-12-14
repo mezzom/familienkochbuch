@@ -1,299 +1,484 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-11-sunday-filet",
-  "weekLabel": "Montag bis Sonntag · 7.–13. Dezember 2026 · Dienstag frei",
-  "dateNote": "Freigegebener Wochenplan vom 6. Dezember · Sonntagsgericht ergänzt am 11. Dezember · jeweils zwei Portionen.",
+  "version": "2026-12-14-week",
+  "weekLabel": "Dienstag, Mittwoch und Freitag · 15.–18. Dezember 2026",
+  "dateNote": "Am 14. Dezember freigegebener Wochenplan · jeweils zwei Portionen.",
   "recipes": [
     {
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
-      "missingFields": [],
-      "id": "2026-12-07-schinken-lauch-nudeln",
-      "day": "Montag",
-      "date": "2026-12-07",
-      "name": "Cremige Schinken-Lauch-Nudeln",
-      "time": "25–30 Minuten",
-      "image": "assets/schinken-lauch-nudeln.jpg",
-      "ingredients": [
-        "220 g kurze Nudeln, ungekocht",
-        "100 g Kochschinken",
-        "200 g geputzter Lauch (etwa 1 kleine Stange)",
-        "100 ml Kochsahne",
-        "100 ml milde Gemüsebrühe",
-        "40 g Frischkäse natur",
-        "1 TL Rapsöl",
-        "Salz und Pfeffer nach Geschmack",
-        "Wasser für die Nudeln nach Packungsangabe"
-      ],
-      "steps": [
-        [
-          "Lauch und Schinken vorbereiten · 5 Minuten",
-          "Vom Lauch die Wurzel und harte dunkelgrüne Teile entfernen. Weißen und zarten hellgrünen Teil längs einschneiden, gründlich zwischen den Blättern waschen und 200 g geputzten Lauch in sehr dünne Viertelringe schneiden. 100 g Kochschinken klein würfeln."
-        ],
-        [
-          "Nudeln parallel kochen",
-          "Einen großen Topf Wasser aufkochen und leicht salzen. 220 g kurze Nudeln nach Packungsangabe garen. Vor dem Abgießen etwa 100 ml Nudelwasser auffangen. Währenddessen die Soße zubereiten."
-        ],
-        [
-          "Lauch richtig weich dünsten · 10–12 Minuten",
-          "1 TL Rapsöl in einer großen Pfanne bei mittlerer Hitze, etwa Stufe 4 von 9, erwärmen. Lauch 2 Minuten unter Rühren anschwitzen. 100 ml milde Gemüsebrühe angießen, Deckel auflegen und auf Stufe 3–4 weitere 8–10 Minuten sanft garen. Der Lauch soll weich und nicht mehr faserig-fest sein. Falls nötig etwas länger garen; die Pfanne darf nicht trocken werden."
-        ],
-        [
-          "Cremige Soße und Schinken · 3–4 Minuten",
-          "100 ml Kochsahne und 40 g Frischkäse natur zum weichen Lauch geben. Auf Stufe 3 von 9 verrühren, bis der Frischkäse aufgelöst ist. 100 g Schinkenwürfel hinzufügen und 3–4 Minuten sanft erwärmen. Mit Pfeffer und erst nach dem Probieren wenig Salz würzen; Schinken und Brühe bringen bereits Salz mit."
-        ],
-        [
-          "Nudeln unterheben und servieren",
-          "Abgegossene Nudeln in die Pfanne geben und mit der Soße vermengen. Falls die Soße zu dick ist, 1–3 EL des aufgefangenen Nudelwassers ergänzen. Eine Minute auf niedriger Hitze ziehen lassen und heiß servieren."
-        ]
-      ]
-    },
-    {
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
-      "missingFields": [],
-      "id": "2026-12-09-haehnchen-curry",
-      "day": "Mittwoch",
-      "date": "2026-12-09",
-      "name": "Mildes Hähnchen-Curry mit Möhren und Reis",
+      "id": "2026-12-15-asia-nudelpfanne",
+      "day": "Dienstag",
+      "date": "2026-12-15",
+      "name": "Milde Asia-Nudelpfanne mit Hähnchen",
       "time": "30–35 Minuten",
-      "image": "assets/mildes-haehnchen-curry.jpg",
+      "image": "assets/asia-nudelpfanne.jpg",
       "ingredients": [
-        "250 g Hähnchenbrustfilet",
-        "160 g Reis, ungekocht",
-        "200 g Möhren",
-        "1 kleine Zwiebel",
-        "100 ml Kochsahne",
-        "150 ml milde Gemüsebrühe",
-        "1 EL Rapsöl",
-        "1 TL mildes Currypulver ohne Chili, zunächst die Hälfte verwenden",
-        "Salz und Pfeffer nach Geschmack",
-        "Wasser für den Reis nach Packungsangabe"
+        "200 g Mie-Nudeln, ungekocht",
+        "250 g Hähnchenbrust",
+        "150 g Möhren",
+        "200 g Zucchini",
+        "2 EL milde Sojasoße (30 ml)",
+        "1 TL Honig (7 g)",
+        "1 EL Rapsöl (15 ml)",
+        "100 ml Wasser für das Gemüse",
+        "50 ml Wasser für die Soße",
+        "Wasser für die Nudeln nach Packungsangabe",
+        "Pfeffer nach Geschmack"
       ],
       "steps": [
         [
-          "Gemüse und Fleisch vorbereiten · 6–8 Minuten",
-          "200 g Möhren schälen und in etwa 5 mm kleine Würfel oder sehr dünne halbe Scheiben schneiden. 1 kleine Zwiebel fein würfeln. 250 g Hähnchenbrust auf einem separaten Brett in kleine, etwa 1–1,5 cm dicke Stücke schneiden. Hände und Kontaktflächen nach dem rohen Fleisch gründlich reinigen."
+          "Vorbereiten · 7 Minuten",
+          "150 g Möhren schälen und in höchstens 3 mm dünne Viertelscheiben schneiden. 200 g Zucchini waschen und in kleine Würfel von etwa 5 mm schneiden. 2 EL milde Sojasoße mit 1 TL Honig und 50 ml Wasser verrühren. Große Pfanne mit Deckel und einen Nudeltopf bereitstellen. Herdstufen beziehen sich auf eine Skala von 1 bis 9."
         ],
         [
-          "Reis aufsetzen · nach Packungsangabe",
-          "160 g Reis mit Wasser nach Packungsanleitung und wenig Salz aufsetzen. Bei vielen Sorten passen ungefähr 320 ml Wasser; die Packungsangabe hat Vorrang. Bei niedriger Hitze zugedeckt garen und anschließend kurz ruhen lassen."
+          "Hähnchen schneiden · 3 Minuten",
+          "250 g Hähnchenbrust nicht waschen, sondern bei Bedarf mit Küchenpapier trocken tupfen. In etwa 1 cm dünne, kurze Streifen schneiden. Danach Hände, Messer und Brett gründlich reinigen; Gemüse und gegarte Lebensmittel nicht mit dem rohen Fleisch in Kontakt bringen."
         ],
         [
-          "Hähnchen kurz anbraten · 3–4 Minuten",
-          "1 EL Rapsöl in einer großen Pfanne bei mittlerer bis hoher Hitze, etwa Stufe 6 von 9, erhitzen. Hähnchenstücke 3–4 Minuten rundherum leicht anbraten und auf einen Teller geben. Sie müssen innen noch nicht fertig gegart sein; sie kommen später zurück in die Soße."
+          "Hähnchen anbraten · 5–6 Minuten",
+          "1 EL Rapsöl in der großen Pfanne auf Stufe 6 erhitzen. Fleisch hineingeben, 2 Minuten liegen lassen und danach unter Wenden weitere 3–4 Minuten braten. Es soll leicht Farbe bekommen. Auf einen sauberen Teller geben; es wird später fertig gegart."
         ],
         [
-          "Möhren weich garen · 12–15 Minuten",
-          "Hitze auf Stufe 4 von 9 reduzieren. Zwiebel und Möhren im Bratensatz 3 Minuten anschwitzen. 100 ml der insgesamt 150 ml Gemüsebrühe angießen. Zugedeckt auf Stufe 3–4 weitere 9–12 Minuten sanft dünsten, bis die Möhren sich mit einer Gabel leicht zerdrücken lassen. Falls nötig länger garen und etwas Wasser ergänzen."
+          "Gemüse weich dünsten · 10–12 Minuten",
+          "Möhren und Zucchini in die Pfanne geben und auf Stufe 4 etwa 2 Minuten rühren. 100 ml Wasser hinzufügen, Deckel auflegen und auf Stufe 3–4 weitere 8–10 Minuten sanft dünsten. Möhren mit der Gabel prüfen: Sie sollen weich sein. Bei Bedarf etwas Wasser ergänzen und länger garen."
         ],
         [
-          "Milde Currysoße zubereiten · 2 Minuten",
-          "Deckel abnehmen. Zunächst ½ TL mildes Currypulver ohne Chili einrühren. Restliche 50 ml Gemüsebrühe und 100 ml Kochsahne hinzufügen. Verrühren und etwa 2 Minuten sanft köcheln lassen. Probieren und bei gewünschtem stärkerem Currygeschmack den übrigen ½ TL nach und nach ergänzen. Keine scharfe Currymischung verwenden."
+          "Nudeln parallel zubereiten",
+          "Während das Gemüse dünstet, 200 g Mie-Nudeln nach Packungsanleitung in heißem Wasser zubereiten; Gar- oder Ziehzeit des Produkts beachten. Mit einer Gabel auflockern und abgießen. Kein zusätzliches Salz nötig, da die Sojasoße Salz mitbringt."
         ],
         [
-          "Hähnchen fertig garen · 5–7 Minuten",
-          "Hähnchen samt ausgetretenem Saft in die Soße zurückgeben. Bei niedriger bis mittlerer Hitze 5–7 Minuten sanft garen. Das Fleisch muss vollständig durchgegart sein; mit dem Thermometer an einem der dicksten Stücke mindestens 75 °C prüfen. Bei Bedarf länger garen. Mit wenig Salz und Pfeffer abschmecken und mit dem Reis servieren."
-        ]
-      ]
-    },
-    {
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
-      "missingFields": [],
-      "id": "2026-12-10-schupfnudeln-pilzrahm",
-      "day": "Donnerstag",
-      "date": "2026-12-10",
-      "name": "Schupfnudeln in Champignonrahm",
-      "time": "25–30 Minuten",
-      "image": "assets/schupfnudeln-champignonrahm.jpg",
-      "ingredients": [
-        "400 g Schupfnudeln aus dem Kühlregal",
-        "200 g Champignons",
-        "1 kleine Zwiebel",
-        "150 ml Kochsahne",
-        "100 ml milde Gemüsebrühe",
-        "30 g Frischkäse natur",
-        "1 EL Rapsöl",
-        "10 g Butter",
-        "Salz und Pfeffer nach Geschmack"
-      ],
-      "steps": [
-        [
-          "Pilze und Zwiebel vorbereiten · 5 Minuten",
-          "200 g Champignons putzen und sehr fein schneiden oder klein hacken. 1 kleine Zwiebel schälen und fein würfeln. Kleine Pilzstücke lassen sich besonders gut weich garen."
-        ],
-        [
-          "Schupfnudeln anbraten · 6–8 Minuten",
-          "1 EL Rapsöl in einer großen Pfanne bei mittlerer Hitze, etwa Stufe 5 von 9, erwärmen. 400 g Schupfnudeln hineingeben und nach Packungsangabe etwa 6–8 Minuten vorsichtig rundherum goldgelb anbraten. Nicht ständig rühren, damit sie Farbe bekommen. Auf einen Teller geben."
-        ],
-        [
-          "Zwiebel und Pilze weich braten · 8–10 Minuten",
-          "Hitze auf Stufe 4 von 9 reduzieren und 10 g Butter in der Pfanne schmelzen. Zwiebelwürfel 3 Minuten weich dünsten. Fein geschnittene Champignons hinzufügen und weitere 5–7 Minuten braten, bis sie weich sind und ausgetretene Flüssigkeit weitgehend verdampft ist."
-        ],
-        [
-          "Champignonrahm zubereiten · 4–5 Minuten",
-          "100 ml Gemüsebrühe, 150 ml Kochsahne und 30 g Frischkäse natur hinzufügen. Bei Stufe 3–4 verrühren, bis der Frischkäse aufgelöst ist. 4–5 Minuten sanft köcheln lassen. Probieren und mit Salz und Pfeffer abschmecken."
-        ],
-        [
-          "Schupfnudeln in der Soße erwärmen · 2 Minuten",
-          "Gebratene Schupfnudeln zurück in die Pfanne geben und vorsichtig unterheben. Auf niedriger Hitze ungefähr 2 Minuten gründlich erwärmen. Wird die Soße zu dick, esslöffelweise Wasser ergänzen. Direkt servieren."
-        ]
-      ]
-    },
-    {
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
-      "missingFields": [],
-      "id": "2026-12-11-hackbaellchen-paprika",
-      "day": "Freitag",
-      "date": "2026-12-11",
-      "name": "Kleine Hackbällchen in Paprika-Rahmsoße mit Reis",
-      "time": "ca. 40 Minuten",
-      "image": "assets/hackbaellchen-paprikarahm.jpg",
-      "ingredients": [
-        "250 g Rinderhackfleisch",
-        "160 g Reis, ungekocht",
-        "1 rote Paprika (ca. 150–180 g)",
-        "1 kleine Zwiebel",
-        "1 Ei, Größe M",
-        "20 g Paniermehl",
-        "2 EL Wasser zum Quellen des Paniermehls",
-        "100 ml Kochsahne",
-        "150 ml milde Gemüsebrühe",
-        "30 g Frischkäse natur",
-        "1 TL Tomatenmark (ca. 5 g)",
-        "1 TL Paprikapulver edelsüß",
-        "2 EL Rapsöl",
-        "½ TL Salz insgesamt, später abschmecken",
-        "Etwas Pfeffer",
-        "Wasser für den Reis nach Packungsangabe"
-      ],
-      "steps": [
-        [
-          "Gemüse vorbereiten · 5 Minuten",
-          "1 kleine Zwiebel schälen und sehr fein würfeln. 1 rote Paprika waschen, entkernen und in etwa 5 mm kleine Würfel schneiden. So wird sie in der Soße gut weich."
-        ],
-        [
-          "Zwiebel weich dünsten und Reis starten · 5 Minuten",
-          "1 EL Rapsöl in einer großen Pfanne bei Stufe 4 von 9 erwärmen. Zwiebel 4 Minuten weich dünsten. Die Hälfte der Zwiebel herausnehmen und auf einem Teller kurz abkühlen lassen; die andere Hälfte bleibt für die Soße in der Pfanne. Parallel 160 g Reis mit Wasser nach Packungsanleitung und wenig Salz aufsetzen und zugedeckt auf niedriger Hitze garen."
-        ],
-        [
-          "Paprikasoße ansetzen · 12–15 Minuten",
-          "Paprikawürfel zur Zwiebel in der Pfanne geben und 2 Minuten anschwitzen. 100 ml der insgesamt 150 ml Gemüsebrühe dazugeben. Zugedeckt auf Stufe 3–4 etwa 10–13 Minuten sanft dünsten, bis die Paprika weich ist. Falls nötig länger garen und etwas Wasser ergänzen. Währenddessen die Bällchen vorbereiten."
-        ],
-        [
-          "Hackbällchen mischen und formen · 6 Minuten",
-          "20 g Paniermehl mit 2 EL Wasser mischen und 2 Minuten quellen lassen. 250 g Rinderhack, 1 Ei, die abgekühlte halbe Zwiebelmenge, ¼ TL Salz, ½ TL Paprikapulver edelsüß und etwas Pfeffer hinzufügen. Mit sauberen Händen kurz gleichmäßig vermengen. Etwa 10 kleine Bällchen von ungefähr 3 cm Durchmesser formen. Hände und Kontaktflächen danach reinigen."
-        ],
-        [
-          "Bällchen anbraten · 6–8 Minuten",
-          "Restlichen 1 EL Rapsöl in einer zweiten Pfanne bei mittlerer bis mittelhoher Hitze, etwa Stufe 5–6 von 9, erhitzen. Bällchen rundherum 6–8 Minuten vorsichtig anbraten und regelmäßig wenden. Sie garen anschließend in der Soße fertig."
-        ],
-        [
-          "Rahmsoße fertigstellen · 3 Minuten",
-          "Wenn die Paprika weich ist, 1 TL Tomatenmark und den übrigen ½ TL Paprikapulver edelsüß einrühren. Restliche 50 ml Brühe, 100 ml Kochsahne und 30 g Frischkäse zugeben. Auf Stufe 3–4 verrühren und etwa 3 Minuten sanft köcheln lassen."
-        ],
-        [
-          "Bällchen vollständig durchgaren · 8–10 Minuten",
-          "Angebratene Bällchen samt ausgetretenem Fleischsaft zur Soße geben. Bei niedriger bis mittlerer Hitze 8–10 Minuten sanft garen und gelegentlich vorsichtig wenden. Mit sauberem Fleischthermometer bei einem der dicksten Bällchen mindestens 70 °C Kerntemperatur für 2 Minuten sicherstellen; bei Bedarf länger garen. Bällchen innen vollständig durchgaren."
-        ],
-        [
-          "Abschmecken und mit Reis servieren",
-          "Soße probieren, bei Bedarf mit dem übrigen ¼ TL Salz und etwas Pfeffer abschmecken. Zu dicke Soße mit 1–2 EL Wasser lockern. Reis auflockern und mit Hackbällchen und reichlich Paprika-Rahmsoße servieren."
-        ]
-      ]
-    },
-    {
-      "id": "2026-12-13-schweinefilet-speck",
-      "day": "Sonntag",
-      "date": "2026-12-13",
-      "name": "Schweinefilet im Speckmantel mit Kroketten und Butter-Möhren",
-      "time": "45–55 Minuten, je nach Fleischdicke und Krokettenpackung",
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 11.12.2026 nach Freigabe mit Kroketten statt Spätzle neu ausgearbeitet.",
-      "missingFields": [],
-      "image": "assets/schweinefilet-speck-kroketten.jpg",
-      "ingredients": [
-        "400 g Schweinefilet am Stück, küchenfertig pariert",
-        "80 g dünne Bacon-/Frühstücksspeckscheiben",
-        "450 g TK-Backofenkroketten (für Zubereitung bei 180 °C Umluft geeignet)",
-        "300 g Möhren",
-        "150 ml Kochsahne",
-        "150 ml milde Gemüsebrühe",
-        "10 g Butter",
-        "1 EL Rapsöl",
-        "1 TL Speisestärke",
-        "2 TL kaltes Wasser zum Anrühren der Stärke",
-        "100 ml Wasser für die Glasform",
-        "100 ml Wasser für die Möhren",
-        "Salz und Pfeffer nach Geschmack"
-      ],
-      "steps": [
-        [
-          "Ausstattung und Packung prüfen · zuerst lesen",
-          "Bereitlegen: große Pfanne, kleiner Topf für Möhren, backofengeeignete und unbeschädigte Glasauflaufform bei Raumtemperatur, Backblech, geeignetes Backpapier, Zange, Fleischthermometer und trockener Holz- oder Korkuntersetzer. Für gemeinsames Garen Backofenkroketten wählen, deren Packung 180 °C Umluft erlaubt. Die konkrete Kroketten-Packungsanleitung hat Vorrang; Produkte für deutlich andere Temperaturen passen nicht unverändert zu diesem gemeinsamen Ofenablauf. Insgesamt etwa 45–55 Minuten plus etwas Reserve einplanen."
-        ],
-        [
-          "Ofen und Möhren vorbereiten · 5–7 Minuten",
-          "Ofen auf 180 °C Umluft/Heißluft vorheizen. Rost für die Fleischform auf die zweite Schiene von unten, Krokettenblech auf eine obere Schiene mit Abstand zur Form vorsehen. So kann nichts vom rohen Fleisch auf die Kroketten tropfen. 300 g Möhren schälen und in etwa 5 mm dünne Scheiben oder kleine halbe Scheiben schneiden. 450 g Kroketten noch tiefgefroren in einer Lage auf dem mit Backpapier belegten Blech verteilen."
-        ],
-        [
-          "Filet mit Speck umwickeln · 5 Minuten",
-          "400 g pariertes Schweinefilet mit Küchenpapier trocken tupfen. Falls noch eine silbrige feste Sehne vorhanden ist, diese vorsichtig entfernen oder bereits beim Einkauf entfernen lassen. Dünnes Filetende etwas unterschlagen, damit das Stück möglichst gleichmäßig dick ist. Mit wenig Pfeffer und höchstens einer kleinen Prise Salz würzen; der Speck ist bereits salzig. Mit 80 g dünnen Baconscheiben leicht überlappend umwickeln. Speckenden auf der Unterseite zusammenlegen. Hände und Kontaktflächen nach dem rohen Fleisch reinigen."
-        ],
-        [
-          "Rundherum anbraten · 6–8 Minuten",
-          "1 EL Rapsöl in einer großen Pfanne bei mittlerer bis mittelhoher Hitze erwärmen, etwa Stufe 5–6 von 9. Filet zuerst mit den Speckenden nach unten hineinlegen. Rundherum insgesamt 6–8 Minuten anbraten, pro Seite ungefähr 1–2 Minuten. Vorsichtig mit einer Zange wenden. Der Speck soll leicht gebräunt, aber nicht schwarz sein. Innen ist das Fleisch noch nicht gar. Pfanne für die Soße aufbewahren."
-        ],
-        [
-          "Filet und Kroketten in den Ofen geben",
-          "100 ml zimmerwarmes Wasser in die zimmerwarme Glasform geben, sodass ihr Boden benetzt ist. Angebratenes Filet hineinlegen und die Form auf den unteren Rost stellen. Ein ausdrücklich ofenfestes Thermometer seitlich bis in die Mitte der dicksten Fleischstelle stecken; ein reines Einstichthermometer bleibt außerhalb und wird nur zum Prüfen verwendet. Krokettenblech darüber einschieben. Ab jetzt etwa 20–30 Minuten für das Filet einplanen, aber nach Thermometer entscheiden. Kroketten nach ihrer Packung backen, bei passenden Produkten oft etwa 20 Minuten; nach halber Backzeit wenden. Keine kalte Flüssigkeit in die heiße Glasform nachgießen."
-        ],
-        [
-          "Möhren weich dünsten · parallel 15–18 Minuten",
-          "10 g Butter im kleinen Topf bei mittlerer Hitze, etwa Stufe 4 von 9, schmelzen. Möhren 2 Minuten anschwitzen. 100 ml Wasser und eine kleine Prise Salz zugeben. Zugedeckt auf Stufe 3 von 9 etwa 12–15 Minuten sanft dünsten, bis sie sich mit der Gabel leicht zerdrücken lassen. Falls nötig länger garen und schluckweise Wasser ergänzen. Deckel abnehmen und überschüssiges Wasser 1–2 Minuten einkochen lassen. Danach auf niedrigster Stufe warm halten."
-        ],
-        [
-          "Milde Rahmsoße zubereiten · parallel 7–8 Minuten",
-          "Von der Fleischpfanne überschüssiges Fett vorsichtig abgießen, etwa 1 TL Bratfett und die braunen Rückstände behalten. Schwarze verbrannte Stellen nicht verwenden. Pfanne auf mittlere Hitze stellen, 150 ml Gemüsebrühe vorsichtig angießen und die braunen Rückstände mit einem Holz- oder Silikonlöffel lösen. 150 ml Kochsahne einrühren. Auf Stufe 3–4 von 9 etwa 5 Minuten sanft köcheln lassen. 1 TL Speisestärke mit 2 TL kaltem Wasser glatt rühren, zunächst die Hälfte in die köchelnde Soße geben und 1 Minute köcheln lassen. Bei Bedarf den Rest zugeben. Mit Pfeffer und erst nach dem Probieren wenig Salz abschmecken. Auf kleinster Stufe warm halten."
-        ],
-        [
-          "Kerntemperatur und Kroketten kontrollieren",
-          "Filet erstmals nach etwa 15 Minuten Ofenzeit messen, dann bei Bedarf alle 3–5 Minuten. Die Spitze muss in der Mitte der dicksten Fleischstelle sitzen. Mindestens 70 °C Kerntemperatur erreichen und für mindestens 2 Minuten halten; erst danach herausnehmen. Zielbereich für diese vollständig durchgegarte Fassung etwa 70–72 °C. Die Fleischdicke bestimmt die Zeit. Bei zu dunklem Speck locker mit Folie abdecken. Kroketten müssen entsprechend ihrer Packung fertig gegart, innen heiß und außen goldgelb sein; bei Bedarf einige Minuten länger backen. Fertige Kroketten nicht dicht abdecken, sonst werden sie weich."
-        ],
-        [
-          "Ruhen lassen und alles fertigstellen · 5 Minuten",
-          "Heiße Glasform mit trockenen Topfhandschuhen auf den trockenen Untersetzer stellen, niemals auf eine kalte oder nasse Fläche oder die Herdplatte. Filet auf ein Brett mit Saftrille legen und 5 Minuten locker mit Folie bedeckt ruhen lassen. In dieser Zeit Kroketten bei Bedarf fertig backen. Soße umrühren; bei zu dicker Konsistenz esslöffelweise Wasser ergänzen. Möhren prüfen und abschmecken."
-        ],
-        [
-          "Aufschneiden und servieren",
-          "Filet mit einem scharfen Messer quer zur Fleischfaser in etwa 1½–2 cm dicke Scheiben schneiden. Falls doch Küchengarn oder Zahnstocher zum Fixieren verwendet wurden, diese vollständig entfernen. Mit Kroketten, Butter-Möhren und milder Rahmsoße servieren. Nicht nach der Fleischfarbe allein über den Garzustand entscheiden; die Thermometerkontrolle ist ausschlaggebend."
+          "Alles zusammen garen · 4–5 Minuten",
+          "Fleisch samt ausgetretenem Saft und die angerührte Soße zum weichen Gemüse geben. Auf Stufe 4–5 aufkochen und 3 Minuten sanft köcheln. Hähnchen im dicksten Stück mit Thermometer prüfen: mindestens 70 °C für 2 Minuten halten; nötigenfalls länger garen. Nudeln unterheben und 1–2 Minuten erhitzen. Falls zu trocken, esslöffelweise Wasser ergänzen. Mit wenig Pfeffer abschmecken und heiß servieren."
         ]
       ],
       "sources": [
         {
-          "title": "Beispiel für Backofenkroketten: 200 °C Ober-/Unterhitze bzw. 180 °C Umluft, Packung prüfen",
-          "url": "https://www.edeka.de/sortiment/4311501110065/"
-        },
-        {
-          "title": "BfR: Ausreichend erhitzen, mindestens 70 °C für zwei Minuten an allen Stellen",
-          "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden"
+          "title": "Anregung: Hähnchen-Nudel-Pfanne von LECKER",
+          "url": "https://www.lecker.de/haehnchen-nudel-pfanne-mit-asia-boost-78854.html"
         }
-      ]
+      ],
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
+      "missingFields": []
+    },
+    {
+      "id": "2026-12-16-kohlrabi-auflauf",
+      "day": "Mittwoch",
+      "date": "2026-12-16",
+      "name": "Kartoffel-Kohlrabi-Auflauf mit Schinken",
+      "time": "45–50 Minuten",
+      "image": "assets/kartoffel-kohlrabi-auflauf.jpg",
+      "ingredients": [
+        "600 g Kartoffeln, vorwiegend festkochend",
+        "300 g Kohlrabi, geschält gewogen (etwa 1 großer Kohlrabi)",
+        "100 g Kochschinken",
+        "150 ml Milch",
+        "100 ml Kochsahne",
+        "150 ml milde Gemüsebrühe",
+        "15 g Butter (10 g für die Soße, 5 g für die Form)",
+        "15 g Weizenmehl",
+        "Salz, Pfeffer und eine kleine Prise Muskatnuss",
+        "Wasser zum Vorkochen"
+      ],
+      "steps": [
+        [
+          "Form und Ofen vorbereiten · 3 Minuten",
+          "Backofen auf 180 °C Umluft oder 200 °C Ober-/Unterhitze vorheizen. Eine unbeschädigte, backofengeeignete Glasauflaufform bei Raumtemperatur mit 5 g Butter dünn einfetten. Großen Topf, Sieb, kleinen Soßentopf und Schneebesen bereitstellen. Heißes Glas später auf einen trockenen Holz- oder Korkuntersetzer stellen, nicht auf kalte oder nasse Flächen."
+        ],
+        [
+          "Kartoffeln und Kohlrabi schneiden · 8 Minuten",
+          "600 g Kartoffeln schälen und in etwa 5 mm dünne Scheiben schneiden, große Scheiben halbieren. Kohlrabi großzügig schälen, harte Stellen entfernen und 300 g abwiegen. In etwa 5 mm kleine Stücke schneiden. 100 g Kochschinken klein würfeln."
+        ],
+        [
+          "Gemüse vorkochen · 10–12 Minuten",
+          "Kartoffeln und Kohlrabi in einen Topf geben, knapp mit Wasser bedecken und leicht salzen. Auf Stufe 9 aufkochen, dann auf Stufe 4–5 sanft 10–12 Minuten kochen. Mit einer Gabel prüfen: Beide sollen bereits weich sein, die Kartoffeln aber noch ihre Form halten. Bei Bedarf länger kochen. Vorsichtig abgießen und kurz abdampfen lassen."
+        ],
+        [
+          "Helle Soße kochen · 7 Minuten",
+          "Während das Gemüse kocht, 10 g Butter im kleinen Topf auf Stufe 3–4 schmelzen. 15 g Mehl einrühren und 1 Minute rühren, ohne es braun werden zu lassen. 150 ml Milch portionsweise mit dem Schneebesen unterrühren, dann 150 ml Gemüsebrühe und 100 ml Kochsahne hinzufügen. Auf Stufe 5 unter Rühren aufkochen, danach auf Stufe 2–3 etwa 4–5 Minuten sanft köcheln. Mit Pfeffer, einer kleinen Prise Muskat und bei Bedarf wenig Salz würzen."
+        ],
+        [
+          "Auflauf zusammensetzen · 2 Minuten",
+          "Abgetropfte Kartoffeln und Kohlrabi mit den Schinkenwürfeln in der eingefetteten Form verteilen. Soße darübergeben und vorsichtig vermengen. Die Soße darf warm sein; die Form muss backofengeeignet und bei Raumtemperatur sein. Keine eiskalte Glasform verwenden."
+        ],
+        [
+          "Im Ofen garen · 20–25 Minuten",
+          "Form auf dem Rost auf mittlerer Schiene backen. Der Auflauf ist fertig, wenn die Soße auch in der Mitte deutlich blubbert und das Gemüse ganz weich ist. Eine kräftige Kruste ist ohne Käse nicht zu erwarten. Falls die Oberfläche zu dunkel wird, locker mit Alufolie abdecken."
+        ],
+        [
+          "Kurz ruhen lassen und servieren · 3 Minuten",
+          "Form mit trockenen Topflappen aus dem Ofen nehmen und auf den trockenen Untersetzer stellen. 3 Minuten ruhen lassen, dann in zwei Portionen aufteilen. Vorsicht: Die Soße und die Glasform sind sehr heiß."
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Anregung: Kohlrabi-Auflauf von Einfach Kochen",
+          "url": "https://www.einfachkochen.de/rezepte/kohlrabi-auflauf-mit-kartoffeln-und-schinken-cremig-lecker"
+        }
+      ],
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
+      "missingFields": []
+    },
+    {
+      "id": "2026-12-18-lasagnesuppe",
+      "day": "Freitag",
+      "date": "2026-12-18",
+      "name": "Milde Lasagnesuppe mit Rinderhack",
+      "time": "35–45 Minuten",
+      "image": "assets/lasagnesuppe.jpg",
+      "ingredients": [
+        "200 g Rinderhackfleisch",
+        "120 g Lasagneplatten, ungekocht (ohne Vorkochpflicht)",
+        "500 g passierte Tomaten",
+        "100 g Möhren",
+        "1 kleine Zwiebel (etwa 60 g)",
+        "1 kleine Knoblauchzehe",
+        "500 ml milde Gemüsebrühe, bei Bedarf zusätzlich 100–200 ml Wasser",
+        "50 g Frischkäse natur",
+        "15 g Tomatenmark (etwa 1 EL)",
+        "1 TL Rapsöl (5 ml)",
+        "1 TL italienische Kräuter",
+        "Salz und Pfeffer nach Geschmack"
+      ],
+      "steps": [
+        [
+          "Gemüse vorbereiten · 7 Minuten",
+          "100 g Möhren schälen und grob raspeln oder in höchstens 3 mm kleine Würfel schneiden. Eine kleine Zwiebel und eine kleine Knoblauchzehe schälen und sehr fein würfeln. 500 ml milde Gemüsebrühe bereitstellen. 120 g Lasagneplatten vorsichtig in etwa 3–4 cm große Stücke brechen; scharfe Bruchkanten beachten."
+        ],
+        [
+          "Hackfleisch braten · 5–6 Minuten",
+          "1 TL Rapsöl in einem großen Topf auf Stufe 6 von 9 erhitzen. 200 g Rinderhack hineingeben und mit dem Kochlöffel in kleine Krümel zerteilen. Unter gelegentlichem Rühren 5–6 Minuten braten, bis keine rohen Klumpen mehr erkennbar sind. Es gart danach noch weiter in der Suppe."
+        ],
+        [
+          "Gemüse und Tomatenmark anschwitzen · 4 Minuten",
+          "Zwiebel und Möhren hinzugeben und auf Stufe 4–5 etwa 3 Minuten unter Rühren dünsten. Knoblauch und 15 g Tomatenmark einrühren und 1 weitere Minute erhitzen. Nicht anbrennen lassen; bei Bedarf 1 EL Wasser zugeben."
+        ],
+        [
+          "Tomatenbasis köcheln · 8–10 Minuten",
+          "500 g passierte Tomaten und 500 ml Gemüsebrühe angießen. 1 TL italienische Kräuter einrühren. Auf Stufe 7 aufkochen, dann auf Stufe 3–4 etwa 8–10 Minuten sanft köcheln lassen, bis die Möhren weich sind. Den Deckel schräg auflegen; gelegentlich umrühren."
+        ],
+        [
+          "Lasagneplatten garen · nach Packung, etwa 10–15 Minuten",
+          "Nudelstücke einzeln in die leicht kochende Suppe geben und gut umrühren. Ohne fest geschlossenen Deckel auf Stufe 3–4 sanft kochen. Alle 1–2 Minuten bis zum Topfboden rühren, damit die Platten nicht aneinanderkleben. Garzeit auf der Packung beachten und ein Stück probieren: Es soll weich sein. Bei zu dicker Suppe nach und nach 100–200 ml heißes Wasser ergänzen."
+        ],
+        [
+          "Cremig abrunden und servieren · 2 Minuten",
+          "Hitze auf Stufe 2 reduzieren. 50 g Frischkäse natur einrühren, bis er aufgelöst ist. Mit Pfeffer und erst nach dem Probieren etwas Salz abschmecken. Sofort in tiefe Teller füllen; beim Stehen saugen die Nudeln weiter Flüssigkeit auf."
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Anregung: Lasagnesuppe von Einfach Kochen",
+          "url": "https://www.einfachkochen.de/rezepte/lasagnesuppe-blitzschnell-und-einfach"
+        }
+      ],
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
+      "missingFields": []
     }
   ],
   "archiveWeeks": [
+    {
+      "version": "2026-12-11-sunday-filet",
+      "weekLabel": "Montag bis Sonntag · 7.–13. Dezember 2026 · Dienstag frei",
+      "dateNote": "Freigegebener Wochenplan vom 6. Dezember · Sonntagsgericht ergänzt am 11. Dezember · jeweils zwei Portionen.",
+      "recipes": [
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+          "missingFields": [],
+          "id": "2026-12-07-schinken-lauch-nudeln",
+          "day": "Montag",
+          "date": "2026-12-07",
+          "name": "Cremige Schinken-Lauch-Nudeln",
+          "time": "25–30 Minuten",
+          "image": "assets/schinken-lauch-nudeln.jpg",
+          "ingredients": [
+            "220 g kurze Nudeln, ungekocht",
+            "100 g Kochschinken",
+            "200 g geputzter Lauch (etwa 1 kleine Stange)",
+            "100 ml Kochsahne",
+            "100 ml milde Gemüsebrühe",
+            "40 g Frischkäse natur",
+            "1 TL Rapsöl",
+            "Salz und Pfeffer nach Geschmack",
+            "Wasser für die Nudeln nach Packungsangabe"
+          ],
+          "steps": [
+            [
+              "Lauch und Schinken vorbereiten · 5 Minuten",
+              "Vom Lauch die Wurzel und harte dunkelgrüne Teile entfernen. Weißen und zarten hellgrünen Teil längs einschneiden, gründlich zwischen den Blättern waschen und 200 g geputzten Lauch in sehr dünne Viertelringe schneiden. 100 g Kochschinken klein würfeln."
+            ],
+            [
+              "Nudeln parallel kochen",
+              "Einen großen Topf Wasser aufkochen und leicht salzen. 220 g kurze Nudeln nach Packungsangabe garen. Vor dem Abgießen etwa 100 ml Nudelwasser auffangen. Währenddessen die Soße zubereiten."
+            ],
+            [
+              "Lauch richtig weich dünsten · 10–12 Minuten",
+              "1 TL Rapsöl in einer großen Pfanne bei mittlerer Hitze, etwa Stufe 4 von 9, erwärmen. Lauch 2 Minuten unter Rühren anschwitzen. 100 ml milde Gemüsebrühe angießen, Deckel auflegen und auf Stufe 3–4 weitere 8–10 Minuten sanft garen. Der Lauch soll weich und nicht mehr faserig-fest sein. Falls nötig etwas länger garen; die Pfanne darf nicht trocken werden."
+            ],
+            [
+              "Cremige Soße und Schinken · 3–4 Minuten",
+              "100 ml Kochsahne und 40 g Frischkäse natur zum weichen Lauch geben. Auf Stufe 3 von 9 verrühren, bis der Frischkäse aufgelöst ist. 100 g Schinkenwürfel hinzufügen und 3–4 Minuten sanft erwärmen. Mit Pfeffer und erst nach dem Probieren wenig Salz würzen; Schinken und Brühe bringen bereits Salz mit."
+            ],
+            [
+              "Nudeln unterheben und servieren",
+              "Abgegossene Nudeln in die Pfanne geben und mit der Soße vermengen. Falls die Soße zu dick ist, 1–3 EL des aufgefangenen Nudelwassers ergänzen. Eine Minute auf niedriger Hitze ziehen lassen und heiß servieren."
+            ]
+          ]
+        },
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+          "missingFields": [],
+          "id": "2026-12-09-haehnchen-curry",
+          "day": "Mittwoch",
+          "date": "2026-12-09",
+          "name": "Mildes Hähnchen-Curry mit Möhren und Reis",
+          "time": "30–35 Minuten",
+          "image": "assets/mildes-haehnchen-curry.jpg",
+          "ingredients": [
+            "250 g Hähnchenbrustfilet",
+            "160 g Reis, ungekocht",
+            "200 g Möhren",
+            "1 kleine Zwiebel",
+            "100 ml Kochsahne",
+            "150 ml milde Gemüsebrühe",
+            "1 EL Rapsöl",
+            "1 TL mildes Currypulver ohne Chili, zunächst die Hälfte verwenden",
+            "Salz und Pfeffer nach Geschmack",
+            "Wasser für den Reis nach Packungsangabe"
+          ],
+          "steps": [
+            [
+              "Gemüse und Fleisch vorbereiten · 6–8 Minuten",
+              "200 g Möhren schälen und in etwa 5 mm kleine Würfel oder sehr dünne halbe Scheiben schneiden. 1 kleine Zwiebel fein würfeln. 250 g Hähnchenbrust auf einem separaten Brett in kleine, etwa 1–1,5 cm dicke Stücke schneiden. Hände und Kontaktflächen nach dem rohen Fleisch gründlich reinigen."
+            ],
+            [
+              "Reis aufsetzen · nach Packungsangabe",
+              "160 g Reis mit Wasser nach Packungsanleitung und wenig Salz aufsetzen. Bei vielen Sorten passen ungefähr 320 ml Wasser; die Packungsangabe hat Vorrang. Bei niedriger Hitze zugedeckt garen und anschließend kurz ruhen lassen."
+            ],
+            [
+              "Hähnchen kurz anbraten · 3–4 Minuten",
+              "1 EL Rapsöl in einer großen Pfanne bei mittlerer bis hoher Hitze, etwa Stufe 6 von 9, erhitzen. Hähnchenstücke 3–4 Minuten rundherum leicht anbraten und auf einen Teller geben. Sie müssen innen noch nicht fertig gegart sein; sie kommen später zurück in die Soße."
+            ],
+            [
+              "Möhren weich garen · 12–15 Minuten",
+              "Hitze auf Stufe 4 von 9 reduzieren. Zwiebel und Möhren im Bratensatz 3 Minuten anschwitzen. 100 ml der insgesamt 150 ml Gemüsebrühe angießen. Zugedeckt auf Stufe 3–4 weitere 9–12 Minuten sanft dünsten, bis die Möhren sich mit einer Gabel leicht zerdrücken lassen. Falls nötig länger garen und etwas Wasser ergänzen."
+            ],
+            [
+              "Milde Currysoße zubereiten · 2 Minuten",
+              "Deckel abnehmen. Zunächst ½ TL mildes Currypulver ohne Chili einrühren. Restliche 50 ml Gemüsebrühe und 100 ml Kochsahne hinzufügen. Verrühren und etwa 2 Minuten sanft köcheln lassen. Probieren und bei gewünschtem stärkerem Currygeschmack den übrigen ½ TL nach und nach ergänzen. Keine scharfe Currymischung verwenden."
+            ],
+            [
+              "Hähnchen fertig garen · 5–7 Minuten",
+              "Hähnchen samt ausgetretenem Saft in die Soße zurückgeben. Bei niedriger bis mittlerer Hitze 5–7 Minuten sanft garen. Das Fleisch muss vollständig durchgegart sein; mit dem Thermometer an einem der dicksten Stücke mindestens 75 °C prüfen. Bei Bedarf länger garen. Mit wenig Salz und Pfeffer abschmecken und mit dem Reis servieren."
+            ]
+          ]
+        },
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+          "missingFields": [],
+          "id": "2026-12-10-schupfnudeln-pilzrahm",
+          "day": "Donnerstag",
+          "date": "2026-12-10",
+          "name": "Schupfnudeln in Champignonrahm",
+          "time": "25–30 Minuten",
+          "image": "assets/schupfnudeln-champignonrahm.jpg",
+          "ingredients": [
+            "400 g Schupfnudeln aus dem Kühlregal",
+            "200 g Champignons",
+            "1 kleine Zwiebel",
+            "150 ml Kochsahne",
+            "100 ml milde Gemüsebrühe",
+            "30 g Frischkäse natur",
+            "1 EL Rapsöl",
+            "10 g Butter",
+            "Salz und Pfeffer nach Geschmack"
+          ],
+          "steps": [
+            [
+              "Pilze und Zwiebel vorbereiten · 5 Minuten",
+              "200 g Champignons putzen und sehr fein schneiden oder klein hacken. 1 kleine Zwiebel schälen und fein würfeln. Kleine Pilzstücke lassen sich besonders gut weich garen."
+            ],
+            [
+              "Schupfnudeln anbraten · 6–8 Minuten",
+              "1 EL Rapsöl in einer großen Pfanne bei mittlerer Hitze, etwa Stufe 5 von 9, erwärmen. 400 g Schupfnudeln hineingeben und nach Packungsangabe etwa 6–8 Minuten vorsichtig rundherum goldgelb anbraten. Nicht ständig rühren, damit sie Farbe bekommen. Auf einen Teller geben."
+            ],
+            [
+              "Zwiebel und Pilze weich braten · 8–10 Minuten",
+              "Hitze auf Stufe 4 von 9 reduzieren und 10 g Butter in der Pfanne schmelzen. Zwiebelwürfel 3 Minuten weich dünsten. Fein geschnittene Champignons hinzufügen und weitere 5–7 Minuten braten, bis sie weich sind und ausgetretene Flüssigkeit weitgehend verdampft ist."
+            ],
+            [
+              "Champignonrahm zubereiten · 4–5 Minuten",
+              "100 ml Gemüsebrühe, 150 ml Kochsahne und 30 g Frischkäse natur hinzufügen. Bei Stufe 3–4 verrühren, bis der Frischkäse aufgelöst ist. 4–5 Minuten sanft köcheln lassen. Probieren und mit Salz und Pfeffer abschmecken."
+            ],
+            [
+              "Schupfnudeln in der Soße erwärmen · 2 Minuten",
+              "Gebratene Schupfnudeln zurück in die Pfanne geben und vorsichtig unterheben. Auf niedriger Hitze ungefähr 2 Minuten gründlich erwärmen. Wird die Soße zu dick, esslöffelweise Wasser ergänzen. Direkt servieren."
+            ]
+          ]
+        },
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 06.12.2026 aus dem freigegebenen Wochenplan neu ausgearbeitet.",
+          "missingFields": [],
+          "id": "2026-12-11-hackbaellchen-paprika",
+          "day": "Freitag",
+          "date": "2026-12-11",
+          "name": "Kleine Hackbällchen in Paprika-Rahmsoße mit Reis",
+          "time": "ca. 40 Minuten",
+          "image": "assets/hackbaellchen-paprikarahm.jpg",
+          "ingredients": [
+            "250 g Rinderhackfleisch",
+            "160 g Reis, ungekocht",
+            "1 rote Paprika (ca. 150–180 g)",
+            "1 kleine Zwiebel",
+            "1 Ei, Größe M",
+            "20 g Paniermehl",
+            "2 EL Wasser zum Quellen des Paniermehls",
+            "100 ml Kochsahne",
+            "150 ml milde Gemüsebrühe",
+            "30 g Frischkäse natur",
+            "1 TL Tomatenmark (ca. 5 g)",
+            "1 TL Paprikapulver edelsüß",
+            "2 EL Rapsöl",
+            "½ TL Salz insgesamt, später abschmecken",
+            "Etwas Pfeffer",
+            "Wasser für den Reis nach Packungsangabe"
+          ],
+          "steps": [
+            [
+              "Gemüse vorbereiten · 5 Minuten",
+              "1 kleine Zwiebel schälen und sehr fein würfeln. 1 rote Paprika waschen, entkernen und in etwa 5 mm kleine Würfel schneiden. So wird sie in der Soße gut weich."
+            ],
+            [
+              "Zwiebel weich dünsten und Reis starten · 5 Minuten",
+              "1 EL Rapsöl in einer großen Pfanne bei Stufe 4 von 9 erwärmen. Zwiebel 4 Minuten weich dünsten. Die Hälfte der Zwiebel herausnehmen und auf einem Teller kurz abkühlen lassen; die andere Hälfte bleibt für die Soße in der Pfanne. Parallel 160 g Reis mit Wasser nach Packungsanleitung und wenig Salz aufsetzen und zugedeckt auf niedriger Hitze garen."
+            ],
+            [
+              "Paprikasoße ansetzen · 12–15 Minuten",
+              "Paprikawürfel zur Zwiebel in der Pfanne geben und 2 Minuten anschwitzen. 100 ml der insgesamt 150 ml Gemüsebrühe dazugeben. Zugedeckt auf Stufe 3–4 etwa 10–13 Minuten sanft dünsten, bis die Paprika weich ist. Falls nötig länger garen und etwas Wasser ergänzen. Währenddessen die Bällchen vorbereiten."
+            ],
+            [
+              "Hackbällchen mischen und formen · 6 Minuten",
+              "20 g Paniermehl mit 2 EL Wasser mischen und 2 Minuten quellen lassen. 250 g Rinderhack, 1 Ei, die abgekühlte halbe Zwiebelmenge, ¼ TL Salz, ½ TL Paprikapulver edelsüß und etwas Pfeffer hinzufügen. Mit sauberen Händen kurz gleichmäßig vermengen. Etwa 10 kleine Bällchen von ungefähr 3 cm Durchmesser formen. Hände und Kontaktflächen danach reinigen."
+            ],
+            [
+              "Bällchen anbraten · 6–8 Minuten",
+              "Restlichen 1 EL Rapsöl in einer zweiten Pfanne bei mittlerer bis mittelhoher Hitze, etwa Stufe 5–6 von 9, erhitzen. Bällchen rundherum 6–8 Minuten vorsichtig anbraten und regelmäßig wenden. Sie garen anschließend in der Soße fertig."
+            ],
+            [
+              "Rahmsoße fertigstellen · 3 Minuten",
+              "Wenn die Paprika weich ist, 1 TL Tomatenmark und den übrigen ½ TL Paprikapulver edelsüß einrühren. Restliche 50 ml Brühe, 100 ml Kochsahne und 30 g Frischkäse zugeben. Auf Stufe 3–4 verrühren und etwa 3 Minuten sanft köcheln lassen."
+            ],
+            [
+              "Bällchen vollständig durchgaren · 8–10 Minuten",
+              "Angebratene Bällchen samt ausgetretenem Fleischsaft zur Soße geben. Bei niedriger bis mittlerer Hitze 8–10 Minuten sanft garen und gelegentlich vorsichtig wenden. Mit sauberem Fleischthermometer bei einem der dicksten Bällchen mindestens 70 °C Kerntemperatur für 2 Minuten sicherstellen; bei Bedarf länger garen. Bällchen innen vollständig durchgaren."
+            ],
+            [
+              "Abschmecken und mit Reis servieren",
+              "Soße probieren, bei Bedarf mit dem übrigen ¼ TL Salz und etwas Pfeffer abschmecken. Zu dicke Soße mit 1–2 EL Wasser lockern. Reis auflockern und mit Hackbällchen und reichlich Paprika-Rahmsoße servieren."
+            ]
+          ]
+        },
+        {
+          "id": "2026-12-13-schweinefilet-speck",
+          "day": "Sonntag",
+          "date": "2026-12-13",
+          "name": "Schweinefilet im Speckmantel mit Kroketten und Butter-Möhren",
+          "time": "45–55 Minuten, je nach Fleischdicke und Krokettenpackung",
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 11.12.2026 nach Freigabe mit Kroketten statt Spätzle neu ausgearbeitet.",
+          "missingFields": [],
+          "image": "assets/schweinefilet-speck-kroketten.jpg",
+          "ingredients": [
+            "400 g Schweinefilet am Stück, küchenfertig pariert",
+            "80 g dünne Bacon-/Frühstücksspeckscheiben",
+            "450 g TK-Backofenkroketten (für Zubereitung bei 180 °C Umluft geeignet)",
+            "300 g Möhren",
+            "150 ml Kochsahne",
+            "150 ml milde Gemüsebrühe",
+            "10 g Butter",
+            "1 EL Rapsöl",
+            "1 TL Speisestärke",
+            "2 TL kaltes Wasser zum Anrühren der Stärke",
+            "100 ml Wasser für die Glasform",
+            "100 ml Wasser für die Möhren",
+            "Salz und Pfeffer nach Geschmack"
+          ],
+          "steps": [
+            [
+              "Ausstattung und Packung prüfen · zuerst lesen",
+              "Bereitlegen: große Pfanne, kleiner Topf für Möhren, backofengeeignete und unbeschädigte Glasauflaufform bei Raumtemperatur, Backblech, geeignetes Backpapier, Zange, Fleischthermometer und trockener Holz- oder Korkuntersetzer. Für gemeinsames Garen Backofenkroketten wählen, deren Packung 180 °C Umluft erlaubt. Die konkrete Kroketten-Packungsanleitung hat Vorrang; Produkte für deutlich andere Temperaturen passen nicht unverändert zu diesem gemeinsamen Ofenablauf. Insgesamt etwa 45–55 Minuten plus etwas Reserve einplanen."
+            ],
+            [
+              "Ofen und Möhren vorbereiten · 5–7 Minuten",
+              "Ofen auf 180 °C Umluft/Heißluft vorheizen. Rost für die Fleischform auf die zweite Schiene von unten, Krokettenblech auf eine obere Schiene mit Abstand zur Form vorsehen. So kann nichts vom rohen Fleisch auf die Kroketten tropfen. 300 g Möhren schälen und in etwa 5 mm dünne Scheiben oder kleine halbe Scheiben schneiden. 450 g Kroketten noch tiefgefroren in einer Lage auf dem mit Backpapier belegten Blech verteilen."
+            ],
+            [
+              "Filet mit Speck umwickeln · 5 Minuten",
+              "400 g pariertes Schweinefilet mit Küchenpapier trocken tupfen. Falls noch eine silbrige feste Sehne vorhanden ist, diese vorsichtig entfernen oder bereits beim Einkauf entfernen lassen. Dünnes Filetende etwas unterschlagen, damit das Stück möglichst gleichmäßig dick ist. Mit wenig Pfeffer und höchstens einer kleinen Prise Salz würzen; der Speck ist bereits salzig. Mit 80 g dünnen Baconscheiben leicht überlappend umwickeln. Speckenden auf der Unterseite zusammenlegen. Hände und Kontaktflächen nach dem rohen Fleisch reinigen."
+            ],
+            [
+              "Rundherum anbraten · 6–8 Minuten",
+              "1 EL Rapsöl in einer großen Pfanne bei mittlerer bis mittelhoher Hitze erwärmen, etwa Stufe 5–6 von 9. Filet zuerst mit den Speckenden nach unten hineinlegen. Rundherum insgesamt 6–8 Minuten anbraten, pro Seite ungefähr 1–2 Minuten. Vorsichtig mit einer Zange wenden. Der Speck soll leicht gebräunt, aber nicht schwarz sein. Innen ist das Fleisch noch nicht gar. Pfanne für die Soße aufbewahren."
+            ],
+            [
+              "Filet und Kroketten in den Ofen geben",
+              "100 ml zimmerwarmes Wasser in die zimmerwarme Glasform geben, sodass ihr Boden benetzt ist. Angebratenes Filet hineinlegen und die Form auf den unteren Rost stellen. Ein ausdrücklich ofenfestes Thermometer seitlich bis in die Mitte der dicksten Fleischstelle stecken; ein reines Einstichthermometer bleibt außerhalb und wird nur zum Prüfen verwendet. Krokettenblech darüber einschieben. Ab jetzt etwa 20–30 Minuten für das Filet einplanen, aber nach Thermometer entscheiden. Kroketten nach ihrer Packung backen, bei passenden Produkten oft etwa 20 Minuten; nach halber Backzeit wenden. Keine kalte Flüssigkeit in die heiße Glasform nachgießen."
+            ],
+            [
+              "Möhren weich dünsten · parallel 15–18 Minuten",
+              "10 g Butter im kleinen Topf bei mittlerer Hitze, etwa Stufe 4 von 9, schmelzen. Möhren 2 Minuten anschwitzen. 100 ml Wasser und eine kleine Prise Salz zugeben. Zugedeckt auf Stufe 3 von 9 etwa 12–15 Minuten sanft dünsten, bis sie sich mit der Gabel leicht zerdrücken lassen. Falls nötig länger garen und schluckweise Wasser ergänzen. Deckel abnehmen und überschüssiges Wasser 1–2 Minuten einkochen lassen. Danach auf niedrigster Stufe warm halten."
+            ],
+            [
+              "Milde Rahmsoße zubereiten · parallel 7–8 Minuten",
+              "Von der Fleischpfanne überschüssiges Fett vorsichtig abgießen, etwa 1 TL Bratfett und die braunen Rückstände behalten. Schwarze verbrannte Stellen nicht verwenden. Pfanne auf mittlere Hitze stellen, 150 ml Gemüsebrühe vorsichtig angießen und die braunen Rückstände mit einem Holz- oder Silikonlöffel lösen. 150 ml Kochsahne einrühren. Auf Stufe 3–4 von 9 etwa 5 Minuten sanft köcheln lassen. 1 TL Speisestärke mit 2 TL kaltem Wasser glatt rühren, zunächst die Hälfte in die köchelnde Soße geben und 1 Minute köcheln lassen. Bei Bedarf den Rest zugeben. Mit Pfeffer und erst nach dem Probieren wenig Salz abschmecken. Auf kleinster Stufe warm halten."
+            ],
+            [
+              "Kerntemperatur und Kroketten kontrollieren",
+              "Filet erstmals nach etwa 15 Minuten Ofenzeit messen, dann bei Bedarf alle 3–5 Minuten. Die Spitze muss in der Mitte der dicksten Fleischstelle sitzen. Mindestens 70 °C Kerntemperatur erreichen und für mindestens 2 Minuten halten; erst danach herausnehmen. Zielbereich für diese vollständig durchgegarte Fassung etwa 70–72 °C. Die Fleischdicke bestimmt die Zeit. Bei zu dunklem Speck locker mit Folie abdecken. Kroketten müssen entsprechend ihrer Packung fertig gegart, innen heiß und außen goldgelb sein; bei Bedarf einige Minuten länger backen. Fertige Kroketten nicht dicht abdecken, sonst werden sie weich."
+            ],
+            [
+              "Ruhen lassen und alles fertigstellen · 5 Minuten",
+              "Heiße Glasform mit trockenen Topfhandschuhen auf den trockenen Untersetzer stellen, niemals auf eine kalte oder nasse Fläche oder die Herdplatte. Filet auf ein Brett mit Saftrille legen und 5 Minuten locker mit Folie bedeckt ruhen lassen. In dieser Zeit Kroketten bei Bedarf fertig backen. Soße umrühren; bei zu dicker Konsistenz esslöffelweise Wasser ergänzen. Möhren prüfen und abschmecken."
+            ],
+            [
+              "Aufschneiden und servieren",
+              "Filet mit einem scharfen Messer quer zur Fleischfaser in etwa 1½–2 cm dicke Scheiben schneiden. Falls doch Küchengarn oder Zahnstocher zum Fixieren verwendet wurden, diese vollständig entfernen. Mit Kroketten, Butter-Möhren und milder Rahmsoße servieren. Nicht nach der Fleischfarbe allein über den Garzustand entscheiden; die Thermometerkontrolle ist ausschlaggebend."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Beispiel für Backofenkroketten: 200 °C Ober-/Unterhitze bzw. 180 °C Umluft, Packung prüfen",
+              "url": "https://www.edeka.de/sortiment/4311501110065/"
+            },
+            {
+              "title": "BfR: Ausreichend erhitzen, mindestens 70 °C für zwei Minuten an allen Stellen",
+              "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden"
+            }
+          ]
+        }
+      ]
+    },
     {
       "version": "2026-11-09-week-46",
       "weekLabel": "Montag bis Freitag · 9.–13. November 2026 · Mittwoch frei",
