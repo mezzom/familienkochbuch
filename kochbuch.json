@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-14-week",
-  "weekLabel": "Dienstag, Mittwoch und Freitag · 15.–18. Dezember 2026",
-  "dateNote": "Am 14. Dezember freigegebener Wochenplan · jeweils zwei Portionen.",
+  "version": "2026-12-18-weekend",
+  "weekLabel": "Dienstag bis Sonntag · 15.–20. Dezember 2026 · Donnerstag frei",
+  "dateNote": "Wochenplan vom 14. Dezember · Wochenende am 18. Dezember ergänzt · jeweils zwei Portionen.",
   "recipes": [
     {
       "id": "2026-12-15-asia-nudelpfanne",
@@ -181,6 +181,137 @@
       "sourceStatus": "newly_created_from_approved_plan",
       "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
       "missingFields": []
+    },
+    {
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 18.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochanleitung eigenständig erstellt, kein übernommenes Original.",
+      "missingFields": [],
+      "id": "2026-12-19-kichererbsen-kokos",
+      "date": "2026-12-19",
+      "day": "Samstag",
+      "name": "Milder Kichererbsen-Kokos-Topf mit Basmatireis",
+      "time": "30–35 Minuten",
+      "image": "assets/kichererbsen-kokos-topf.jpg",
+      "ingredients": [
+        "150 g Basmatireis, ungekocht",
+        "1 Dose Kichererbsen (etwa 240 g Abtropfgewicht), bereits gegart",
+        "200 g Zucchini",
+        "100 g TK-Blattspinat natur, fein gehackt",
+        "200 ml Kokosmilch",
+        "200 g passierte Tomaten",
+        "1 kleine Zwiebel (etwa 60 g)",
+        "1 kleine Knoblauchzehe",
+        "1 TL mildes Currypulver, ohne Chili",
+        "1 TL Rapsöl (5 ml)",
+        "100 ml milde Gemüsebrühe",
+        "300 ml Wasser für den Reis (oder nach Packung)",
+        "Salz und Pfeffer nach Geschmack"
+      ],
+      "steps": [
+        [
+          "Vorbereiten · 7 Minuten",
+          "Eine kleine Zwiebel und eine kleine Knoblauchzehe schälen und sehr fein würfeln. 200 g Zucchini waschen und in etwa 5 mm kleine Würfel schneiden. Die Kichererbsen aus einer Dose im Sieb gründlich abspülen und abtropfen lassen; benötigt werden etwa 240 g. Ausschließlich bereits gegarte Dosen- oder Glaskichererbsen verwenden, keine trockenen rohen."
+        ],
+        [
+          "Reis aufsetzen · nach Packung, etwa 12–15 Minuten",
+          "150 g Basmatireis in einem Sieb abspülen. Mit 300 ml Wasser und einer kleinen Prise Salz aufkochen; falls die Packung eine andere Wassermenge vorgibt, dieser folgen. Deckel auflegen und auf niedriger Stufe 2 von 9 etwa 12–15 Minuten garen. Nicht umrühren. Wenn das Wasser aufgenommen ist und der Reis weich ist, Herd ausschalten und zugedeckt bis zum Servieren stehen lassen."
+        ],
+        [
+          "Gemüse anschwitzen · 4 Minuten",
+          "1 TL Rapsöl in einem mittleren Topf auf Stufe 4 von 9 erwärmen. Zwiebel 2 Minuten unter Rühren dünsten. Zucchini und Knoblauch zufügen und weitere 2 Minuten dünsten. 1 TL mildes Currypulver einrühren und nur etwa 20 Sekunden mitwärmen, nicht dunkel rösten."
+        ],
+        [
+          "Kokossoße und Spinat · 10–12 Minuten",
+          "200 ml Kokosmilch in der Packung verrühren oder schütteln und mit 200 g passierten Tomaten sowie 100 ml milder Gemüsebrühe zum Gemüse geben. Kichererbsen und 100 g fein gehackten TK-Blattspinat hinzufügen. Auf Stufe 6 aufkochen, dann auf Stufe 3–4 mit schräg aufgelegtem Deckel 10–12 Minuten sanft köcheln. Regelmäßig umrühren und Spinatblöcke lösen. Der Spinat muss vollständig aufgetaut und nach Packungsangabe ausreichend erhitzt sein."
+        ],
+        [
+          "Weichheit prüfen und abschmecken · 3–5 Minuten",
+          "Zucchini und Kichererbsen mit einer Gabel prüfen: Sie sollen weich sein. Bei Bedarf weitere 3–5 Minuten sanft köcheln; für eine sämigere Soße einige Kichererbsen am Topfrand zerdrücken. Falls zu dick, esslöffelweise Wasser ergänzen. Mit wenig Salz und Pfeffer abschmecken. Reis mit einer Gabel lockern und mit dem heißen Kichererbsen-Kokos-Topf servieren."
+        ]
+      ]
+    },
+    {
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 18.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochanleitung eigenständig erstellt, kein übernommenes Original.",
+      "missingFields": [],
+      "id": "2026-12-20-putenbraten",
+      "date": "2026-12-20",
+      "day": "Sonntag",
+      "name": "Kleiner Putenbraten in Paprika-Rahmsoße mit Spätzle und Brokkoli",
+      "time": "60–75 Minuten plus Reserve je nach Fleischdicke",
+      "image": "assets/putenbraten-paprikarahm.jpg",
+      "ingredients": [
+        "400 g Putenbrust am Stück, küchenfertig pariert, ungewürzt (kein Rollbraten)",
+        "350 g frische Spätzle aus dem Kühlregal",
+        "300 g Brokkoliröschen, frisch oder TK",
+        "1 rote Paprika (etwa 150 g geputzt)",
+        "1 kleine Zwiebel (etwa 60 g)",
+        "150 ml Kochsahne",
+        "200 ml milde Gemüsebrühe für die Soße",
+        "100 ml Wasser für die Glasform",
+        "1 EL Rapsöl (15 ml)",
+        "15 g Butter (10 g für Spätzle, 5 g für Brokkoli)",
+        "1 TL Paprikapulver edelsüß",
+        "1 TL Speisestärke und 2 TL kaltes Wasser zum Anrühren",
+        "Salz und Pfeffer nach Geschmack",
+        "Wasser zum Garen des Brokkolis"
+      ],
+      "steps": [
+        [
+          "Ausstattung und Ofen · zuerst lesen",
+          "Bereitlegen: große Pfanne, kleiner Soßentopf, Topf für Brokkoli, unbeschädigte backofengeeignete Glasauflaufform bei Raumtemperatur, Fleischthermometer, trockener Holz- oder Korkuntersetzer und Alufolie. Ofen auf 160 °C Umluft oder 180 °C Ober-/Unterhitze vorheizen, Rost auf die zweite Schiene von unten. Etwa 60–75 Minuten und etwas Reserve einplanen; Fleischdicke und gemessene Kerntemperatur bestimmen die Garzeit."
+        ],
+        [
+          "Gemüse und Fleisch vorbereiten · 8 Minuten",
+          "Paprika waschen, entkernen und etwa 150 g in höchstens 5 mm kleine Würfel schneiden. Eine kleine Zwiebel schälen und sehr fein würfeln. Frischen Brokkoli waschen und in kleine Röschen teilen, harte Stielteile entfernen. 400 g Putenbrust nicht waschen, sondern mit Küchenpapier trocken tupfen. Mit wenig Salz und Pfeffer würzen. Nach Kontakt mit rohem Geflügel Hände, Brett und Messer gründlich reinigen."
+        ],
+        [
+          "Putenbrust anbraten · 6–8 Minuten",
+          "1 EL Rapsöl in der Pfanne auf Stufe 6 von 9 erhitzen. Putenbrust rundherum insgesamt 6–8 Minuten hellbraun anbraten, mit einer Zange wenden. Sie ist innen noch roh. Pfanne mit dem hellbraunen Bratensatz für die Soße aufbewahren."
+        ],
+        [
+          "In der Glasform garen · etwa 30–45 Minuten",
+          "100 ml zimmerwarmes Wasser in die ebenfalls zimmerwarme Glasform geben, dann das angebratene Fleisch hineinlegen. Auf dem Rost in den vorgeheizten Ofen stellen. Ofenfesten Thermometerfühler seitlich bis zur Mitte der dicksten Stelle einstecken; nur dafür geeignete Fühler im Ofen lassen. Nach 25 Minuten erstmals messen, danach etwa alle 5 Minuten. Keine kalte Flüssigkeit in die heiße Glasform gießen. Wenn die Oberfläche zu dunkel wird, locker mit Alufolie abdecken."
+        ],
+        [
+          "Paprikasoße ansetzen · 15–20 Minuten",
+          "Während das Fleisch gart, überschüssiges Öl aus der Bratpfanne vorsichtig abgießen, etwa 1 TL und den hellbraunen Bratensatz belassen. Zwiebel und Paprika auf Stufe 4 etwa 3 Minuten dünsten. 1 TL Paprikapulver edelsüß kurz einrühren, sofort 200 ml milde Gemüsebrühe angießen. Bratensatz lösen und mit Deckel auf Stufe 3–4 etwa 12–15 Minuten sanft köcheln, bis die Paprika ganz weich ist. Schwarze verbrannte Stellen nicht verwenden."
+        ],
+        [
+          "Soße cremig fertigstellen · 4 Minuten",
+          "150 ml Kochsahne zur weichen Paprika geben und 3 Minuten sanft köcheln. 1 TL Speisestärke mit 2 TL kaltem Wasser glatt rühren. Zunächst die Hälfte unter Rühren in die köchelnde Soße geben, 1 Minute warten und nur bei Bedarf den Rest ergänzen. Mit Pfeffer und wenig Salz abschmecken. Auf kleinster Stufe warm halten."
+        ],
+        [
+          "Brokkoli passend zum Fleisch garen · 8–12 Minuten",
+          "Wenn die Pute etwa 60–65 °C Kerntemperatur erreicht hat, Brokkoli starten. Einen Topf mit Wasser aufkochen und leicht salzen. 300 g kleine Brokkoliröschen hineingeben und sanft 8–12 Minuten garen, TK-Ware nach Packung. Mit der Gabel prüfen: Röschen und Stiele sollen zart sein. Abgießen, 5 g Butter unterheben und zugedeckt warm halten."
+        ],
+        [
+          "Pute sicher fertig garen und ruhen lassen · etwa 5 Minuten",
+          "An der dicksten Stelle mindestens 70 °C Kerntemperatur erreichen und diese Temperatur für mindestens 2 Minuten halten; dafür im Ofen lassen und mit dem Thermometer kontrollieren. Bei Bedarf länger garen. Form mit trockenen Topflappen auf den trockenen Untersetzer stellen, Fleisch auf einen sauberen Teller heben und locker mit Folie bedeckt 5 Minuten ruhen lassen. Heiße Glasform weder kalt abspülen noch auf nasse oder kalte Flächen stellen."
+        ],
+        [
+          "Spätzle erwärmen · etwa 5 Minuten",
+          "Während das Fleisch ruht, 10 g Butter in einer sauberen Pfanne auf Stufe 4 schmelzen. 350 g frische Spätzle dazugeben und nach Packungsanleitung meist 4–5 Minuten unter Wenden erwärmen. Bei Bedarf 1–2 EL Wasser ergänzen, damit sie saftig bleiben."
+        ],
+        [
+          "Aufschneiden und servieren",
+          "Putenbrust quer zur Faser in etwa 1 cm dicke Scheiben schneiden. Mit der heißen Paprika-Rahmsoße, Spätzle und Brokkoli auf zwei Portionen verteilen. Aus der Glasform muss nichts mehr in die Soße gegossen werden; so bleibt der Ablauf einfach."
+        ]
+      ],
+      "sources": [
+        {
+          "title": "Anregung: Putenbraten mit Paprika von LECKER",
+          "url": "https://www.lecker.de/putenrollbraten-mit-paprikafuellung-132395.html"
+        },
+        {
+          "title": "BfR: Lebensmittel sicher erhitzen",
+          "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden"
+        }
+      ]
     }
   ],
   "archiveWeeks": [
