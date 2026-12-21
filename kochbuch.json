@@ -1,234 +1,56 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-18-weekend",
-  "weekLabel": "Dienstag bis Sonntag · 15.–20. Dezember 2026 · Donnerstag frei",
-  "dateNote": "Wochenplan vom 14. Dezember · Wochenende am 18. Dezember ergänzt · jeweils zwei Portionen.",
+  "version": "2026-12-21-week",
+  "weekLabel": "Dienstag bis Freitag · 22.–25. Dezember 2026 · plus Vorratsreserve",
+  "dateNote": "Am 21. Dezember freigegeben · jeweils zwei Portionen · Samstag frei · Reserve ohne festes Datum.",
   "recipes": [
     {
-      "id": "2026-12-15-asia-nudelpfanne",
-      "day": "Dienstag",
-      "date": "2026-12-15",
-      "name": "Milde Asia-Nudelpfanne mit Hähnchen",
-      "time": "30–35 Minuten",
-      "image": "assets/asia-nudelpfanne.jpg",
-      "ingredients": [
-        "200 g Mie-Nudeln, ungekocht",
-        "250 g Hähnchenbrust",
-        "150 g Möhren",
-        "200 g Zucchini",
-        "2 EL milde Sojasoße (30 ml)",
-        "1 TL Honig (7 g)",
-        "1 EL Rapsöl (15 ml)",
-        "100 ml Wasser für das Gemüse",
-        "50 ml Wasser für die Soße",
-        "Wasser für die Nudeln nach Packungsangabe",
-        "Pfeffer nach Geschmack"
-      ],
-      "steps": [
-        [
-          "Vorbereiten · 7 Minuten",
-          "150 g Möhren schälen und in höchstens 3 mm dünne Viertelscheiben schneiden. 200 g Zucchini waschen und in kleine Würfel von etwa 5 mm schneiden. 2 EL milde Sojasoße mit 1 TL Honig und 50 ml Wasser verrühren. Große Pfanne mit Deckel und einen Nudeltopf bereitstellen. Herdstufen beziehen sich auf eine Skala von 1 bis 9."
-        ],
-        [
-          "Hähnchen schneiden · 3 Minuten",
-          "250 g Hähnchenbrust nicht waschen, sondern bei Bedarf mit Küchenpapier trocken tupfen. In etwa 1 cm dünne, kurze Streifen schneiden. Danach Hände, Messer und Brett gründlich reinigen; Gemüse und gegarte Lebensmittel nicht mit dem rohen Fleisch in Kontakt bringen."
-        ],
-        [
-          "Hähnchen anbraten · 5–6 Minuten",
-          "1 EL Rapsöl in der großen Pfanne auf Stufe 6 erhitzen. Fleisch hineingeben, 2 Minuten liegen lassen und danach unter Wenden weitere 3–4 Minuten braten. Es soll leicht Farbe bekommen. Auf einen sauberen Teller geben; es wird später fertig gegart."
-        ],
-        [
-          "Gemüse weich dünsten · 10–12 Minuten",
-          "Möhren und Zucchini in die Pfanne geben und auf Stufe 4 etwa 2 Minuten rühren. 100 ml Wasser hinzufügen, Deckel auflegen und auf Stufe 3–4 weitere 8–10 Minuten sanft dünsten. Möhren mit der Gabel prüfen: Sie sollen weich sein. Bei Bedarf etwas Wasser ergänzen und länger garen."
-        ],
-        [
-          "Nudeln parallel zubereiten",
-          "Während das Gemüse dünstet, 200 g Mie-Nudeln nach Packungsanleitung in heißem Wasser zubereiten; Gar- oder Ziehzeit des Produkts beachten. Mit einer Gabel auflockern und abgießen. Kein zusätzliches Salz nötig, da die Sojasoße Salz mitbringt."
-        ],
-        [
-          "Alles zusammen garen · 4–5 Minuten",
-          "Fleisch samt ausgetretenem Saft und die angerührte Soße zum weichen Gemüse geben. Auf Stufe 4–5 aufkochen und 3 Minuten sanft köcheln. Hähnchen im dicksten Stück mit Thermometer prüfen: mindestens 70 °C für 2 Minuten halten; nötigenfalls länger garen. Nudeln unterheben und 1–2 Minuten erhitzen. Falls zu trocken, esslöffelweise Wasser ergänzen. Mit wenig Pfeffer abschmecken und heiß servieren."
-        ]
-      ],
-      "sources": [
-        {
-          "title": "Anregung: Hähnchen-Nudel-Pfanne von LECKER",
-          "url": "https://www.lecker.de/haehnchen-nudel-pfanne-mit-asia-boost-78854.html"
-        }
-      ],
       "servings": "2 Portionen",
       "status": "complete",
       "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
-      "missingFields": []
-    },
-    {
-      "id": "2026-12-16-kohlrabi-auflauf",
-      "day": "Mittwoch",
-      "date": "2026-12-16",
-      "name": "Kartoffel-Kohlrabi-Auflauf mit Schinken",
-      "time": "45–50 Minuten",
-      "image": "assets/kartoffel-kohlrabi-auflauf.jpg",
-      "ingredients": [
-        "600 g Kartoffeln, vorwiegend festkochend",
-        "300 g Kohlrabi, geschält gewogen (etwa 1 großer Kohlrabi)",
-        "100 g Kochschinken",
-        "150 ml Milch",
-        "100 ml Kochsahne",
-        "150 ml milde Gemüsebrühe",
-        "15 g Butter (10 g für die Soße, 5 g für die Form)",
-        "15 g Weizenmehl",
-        "Salz, Pfeffer und eine kleine Prise Muskatnuss",
-        "Wasser zum Vorkochen"
-      ],
-      "steps": [
-        [
-          "Form und Ofen vorbereiten · 3 Minuten",
-          "Backofen auf 180 °C Umluft oder 200 °C Ober-/Unterhitze vorheizen. Eine unbeschädigte, backofengeeignete Glasauflaufform bei Raumtemperatur mit 5 g Butter dünn einfetten. Großen Topf, Sieb, kleinen Soßentopf und Schneebesen bereitstellen. Heißes Glas später auf einen trockenen Holz- oder Korkuntersetzer stellen, nicht auf kalte oder nasse Flächen."
-        ],
-        [
-          "Kartoffeln und Kohlrabi schneiden · 8 Minuten",
-          "600 g Kartoffeln schälen und in etwa 5 mm dünne Scheiben schneiden, große Scheiben halbieren. Kohlrabi großzügig schälen, harte Stellen entfernen und 300 g abwiegen. In etwa 5 mm kleine Stücke schneiden. 100 g Kochschinken klein würfeln."
-        ],
-        [
-          "Gemüse vorkochen · 10–12 Minuten",
-          "Kartoffeln und Kohlrabi in einen Topf geben, knapp mit Wasser bedecken und leicht salzen. Auf Stufe 9 aufkochen, dann auf Stufe 4–5 sanft 10–12 Minuten kochen. Mit einer Gabel prüfen: Beide sollen bereits weich sein, die Kartoffeln aber noch ihre Form halten. Bei Bedarf länger kochen. Vorsichtig abgießen und kurz abdampfen lassen."
-        ],
-        [
-          "Helle Soße kochen · 7 Minuten",
-          "Während das Gemüse kocht, 10 g Butter im kleinen Topf auf Stufe 3–4 schmelzen. 15 g Mehl einrühren und 1 Minute rühren, ohne es braun werden zu lassen. 150 ml Milch portionsweise mit dem Schneebesen unterrühren, dann 150 ml Gemüsebrühe und 100 ml Kochsahne hinzufügen. Auf Stufe 5 unter Rühren aufkochen, danach auf Stufe 2–3 etwa 4–5 Minuten sanft köcheln. Mit Pfeffer, einer kleinen Prise Muskat und bei Bedarf wenig Salz würzen."
-        ],
-        [
-          "Auflauf zusammensetzen · 2 Minuten",
-          "Abgetropfte Kartoffeln und Kohlrabi mit den Schinkenwürfeln in der eingefetteten Form verteilen. Soße darübergeben und vorsichtig vermengen. Die Soße darf warm sein; die Form muss backofengeeignet und bei Raumtemperatur sein. Keine eiskalte Glasform verwenden."
-        ],
-        [
-          "Im Ofen garen · 20–25 Minuten",
-          "Form auf dem Rost auf mittlerer Schiene backen. Der Auflauf ist fertig, wenn die Soße auch in der Mitte deutlich blubbert und das Gemüse ganz weich ist. Eine kräftige Kruste ist ohne Käse nicht zu erwarten. Falls die Oberfläche zu dunkel wird, locker mit Alufolie abdecken."
-        ],
-        [
-          "Kurz ruhen lassen und servieren · 3 Minuten",
-          "Form mit trockenen Topflappen aus dem Ofen nehmen und auf den trockenen Untersetzer stellen. 3 Minuten ruhen lassen, dann in zwei Portionen aufteilen. Vorsicht: Die Soße und die Glasform sind sehr heiß."
-        ]
-      ],
-      "sources": [
-        {
-          "title": "Anregung: Kohlrabi-Auflauf von Einfach Kochen",
-          "url": "https://www.einfachkochen.de/rezepte/kohlrabi-auflauf-mit-kartoffeln-und-schinken-cremig-lecker"
-        }
-      ],
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
-      "missingFields": []
-    },
-    {
-      "id": "2026-12-18-lasagnesuppe",
-      "day": "Freitag",
-      "date": "2026-12-18",
-      "name": "Milde Lasagnesuppe mit Rinderhack",
-      "time": "35–45 Minuten",
-      "image": "assets/lasagnesuppe.jpg",
-      "ingredients": [
-        "200 g Rinderhackfleisch",
-        "120 g Lasagneplatten, ungekocht (ohne Vorkochpflicht)",
-        "500 g passierte Tomaten",
-        "100 g Möhren",
-        "1 kleine Zwiebel (etwa 60 g)",
-        "1 kleine Knoblauchzehe",
-        "500 ml milde Gemüsebrühe, bei Bedarf zusätzlich 100–200 ml Wasser",
-        "50 g Frischkäse natur",
-        "15 g Tomatenmark (etwa 1 EL)",
-        "1 TL Rapsöl (5 ml)",
-        "1 TL italienische Kräuter",
-        "Salz und Pfeffer nach Geschmack"
-      ],
-      "steps": [
-        [
-          "Gemüse vorbereiten · 7 Minuten",
-          "100 g Möhren schälen und grob raspeln oder in höchstens 3 mm kleine Würfel schneiden. Eine kleine Zwiebel und eine kleine Knoblauchzehe schälen und sehr fein würfeln. 500 ml milde Gemüsebrühe bereitstellen. 120 g Lasagneplatten vorsichtig in etwa 3–4 cm große Stücke brechen; scharfe Bruchkanten beachten."
-        ],
-        [
-          "Hackfleisch braten · 5–6 Minuten",
-          "1 TL Rapsöl in einem großen Topf auf Stufe 6 von 9 erhitzen. 200 g Rinderhack hineingeben und mit dem Kochlöffel in kleine Krümel zerteilen. Unter gelegentlichem Rühren 5–6 Minuten braten, bis keine rohen Klumpen mehr erkennbar sind. Es gart danach noch weiter in der Suppe."
-        ],
-        [
-          "Gemüse und Tomatenmark anschwitzen · 4 Minuten",
-          "Zwiebel und Möhren hinzugeben und auf Stufe 4–5 etwa 3 Minuten unter Rühren dünsten. Knoblauch und 15 g Tomatenmark einrühren und 1 weitere Minute erhitzen. Nicht anbrennen lassen; bei Bedarf 1 EL Wasser zugeben."
-        ],
-        [
-          "Tomatenbasis köcheln · 8–10 Minuten",
-          "500 g passierte Tomaten und 500 ml Gemüsebrühe angießen. 1 TL italienische Kräuter einrühren. Auf Stufe 7 aufkochen, dann auf Stufe 3–4 etwa 8–10 Minuten sanft köcheln lassen, bis die Möhren weich sind. Den Deckel schräg auflegen; gelegentlich umrühren."
-        ],
-        [
-          "Lasagneplatten garen · nach Packung, etwa 10–15 Minuten",
-          "Nudelstücke einzeln in die leicht kochende Suppe geben und gut umrühren. Ohne fest geschlossenen Deckel auf Stufe 3–4 sanft kochen. Alle 1–2 Minuten bis zum Topfboden rühren, damit die Platten nicht aneinanderkleben. Garzeit auf der Packung beachten und ein Stück probieren: Es soll weich sein. Bei zu dicker Suppe nach und nach 100–200 ml heißes Wasser ergänzen."
-        ],
-        [
-          "Cremig abrunden und servieren · 2 Minuten",
-          "Hitze auf Stufe 2 reduzieren. 50 g Frischkäse natur einrühren, bis er aufgelöst ist. Mit Pfeffer und erst nach dem Probieren etwas Salz abschmecken. Sofort in tiefe Teller füllen; beim Stehen saugen die Nudeln weiter Flüssigkeit auf."
-        ]
-      ],
-      "sources": [
-        {
-          "title": "Anregung: Lasagnesuppe von Einfach Kochen",
-          "url": "https://www.einfachkochen.de/rezepte/lasagnesuppe-blitzschnell-und-einfach"
-        }
-      ],
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
-      "missingFields": []
-    },
-    {
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 18.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochanleitung eigenständig erstellt, kein übernommenes Original.",
+      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
       "missingFields": [],
-      "id": "2026-12-19-kichererbsen-kokos",
-      "date": "2026-12-19",
-      "day": "Samstag",
-      "name": "Milder Kichererbsen-Kokos-Topf mit Basmatireis",
+      "id": "2026-12-22-haehnchen-kritharaki",
+      "date": "2026-12-22",
+      "day": "Dienstag",
+      "name": "Hähnchen-Champignon-Pfanne mit Kritharaki",
       "time": "30–35 Minuten",
-      "image": "assets/kichererbsen-kokos-topf.jpg",
+      "image": "assets/haehnchen-kritharaki.jpg",
       "ingredients": [
-        "150 g Basmatireis, ungekocht",
-        "1 Dose Kichererbsen (etwa 240 g Abtropfgewicht), bereits gegart",
-        "200 g Zucchini",
-        "100 g TK-Blattspinat natur, fein gehackt",
-        "200 ml Kokosmilch",
-        "200 g passierte Tomaten",
+        "250 g Hähnchenbrust",
+        "200 g frische Champignons",
+        "180 g Kritharaki/Orzo, ungekocht",
         "1 kleine Zwiebel (etwa 60 g)",
-        "1 kleine Knoblauchzehe",
-        "1 TL mildes Currypulver, ohne Chili",
+        "150 ml haltbare Kochsahne, kleine ungeöffnete Packung",
+        "150 ml milde Gemüsebrühe",
         "1 TL Rapsöl (5 ml)",
-        "100 ml milde Gemüsebrühe",
-        "300 ml Wasser für den Reis (oder nach Packung)",
-        "Salz und Pfeffer nach Geschmack"
+        "Salz und Pfeffer nach Geschmack",
+        "Wasser zum Kochen der Nudeln"
       ],
       "steps": [
         [
-          "Vorbereiten · 7 Minuten",
-          "Eine kleine Zwiebel und eine kleine Knoblauchzehe schälen und sehr fein würfeln. 200 g Zucchini waschen und in etwa 5 mm kleine Würfel schneiden. Die Kichererbsen aus einer Dose im Sieb gründlich abspülen und abtropfen lassen; benötigt werden etwa 240 g. Ausschließlich bereits gegarte Dosen- oder Glaskichererbsen verwenden, keine trockenen rohen."
+          "Einkauf und Vorbereitung · 7 Minuten",
+          "Hähnchen und Champignons am Einkaufstag verwenden. Hähnchen bis dahin entsprechend Packung gut gekühlt lagern. Champignons putzen, kurz abspülen, abtrocknen und in kleine Würfel von etwa 5 mm schneiden. Zwiebel schälen und fein würfeln. Herdstufen beziehen sich auf eine Skala von 1 bis 9."
         ],
         [
-          "Reis aufsetzen · nach Packung, etwa 12–15 Minuten",
-          "150 g Basmatireis in einem Sieb abspülen. Mit 300 ml Wasser und einer kleinen Prise Salz aufkochen; falls die Packung eine andere Wassermenge vorgibt, dieser folgen. Deckel auflegen und auf niedriger Stufe 2 von 9 etwa 12–15 Minuten garen. Nicht umrühren. Wenn das Wasser aufgenommen ist und der Reis weich ist, Herd ausschalten und zugedeckt bis zum Servieren stehen lassen."
+          "Fleisch schneiden · 3 Minuten",
+          "250 g Hähnchenbrust nicht waschen, sondern bei Bedarf trocken tupfen. In etwa 1 cm kleine Stücke schneiden. Hände, Brett und Messer danach gründlich reinigen. Gegarte Speisen nicht auf den Teller für rohes Fleisch legen."
         ],
         [
-          "Gemüse anschwitzen · 4 Minuten",
-          "1 TL Rapsöl in einem mittleren Topf auf Stufe 4 von 9 erwärmen. Zwiebel 2 Minuten unter Rühren dünsten. Zucchini und Knoblauch zufügen und weitere 2 Minuten dünsten. 1 TL mildes Currypulver einrühren und nur etwa 20 Sekunden mitwärmen, nicht dunkel rösten."
+          "Nudeln parallel kochen",
+          "180 g Kritharaki nach Packungsanleitung in leicht gesalzenem Wasser weich kochen. Vor dem Abgießen etwa 100 ml Nudelwasser auffangen. Währenddessen Fleisch und Soße zubereiten."
         ],
         [
-          "Kokossoße und Spinat · 10–12 Minuten",
-          "200 ml Kokosmilch in der Packung verrühren oder schütteln und mit 200 g passierten Tomaten sowie 100 ml milder Gemüsebrühe zum Gemüse geben. Kichererbsen und 100 g fein gehackten TK-Blattspinat hinzufügen. Auf Stufe 6 aufkochen, dann auf Stufe 3–4 mit schräg aufgelegtem Deckel 10–12 Minuten sanft köcheln. Regelmäßig umrühren und Spinatblöcke lösen. Der Spinat muss vollständig aufgetaut und nach Packungsangabe ausreichend erhitzt sein."
+          "Hähnchen und Pilze braten · 8 Minuten",
+          "1 TL Rapsöl in einer großen beschichteten Pfanne auf Stufe 6 erhitzen. Hähnchen 3 Minuten unter Wenden anbraten. Zwiebel und Pilze dazugeben, auf Stufe 4–5 weitere 5 Minuten rühren. Die Pilze sollen weich werden; wenn etwas ansetzt, 1–2 EL der Brühe dazugeben."
         ],
         [
-          "Weichheit prüfen und abschmecken · 3–5 Minuten",
-          "Zucchini und Kichererbsen mit einer Gabel prüfen: Sie sollen weich sein. Bei Bedarf weitere 3–5 Minuten sanft köcheln; für eine sämigere Soße einige Kichererbsen am Topfrand zerdrücken. Falls zu dick, esslöffelweise Wasser ergänzen. Mit wenig Salz und Pfeffer abschmecken. Reis mit einer Gabel lockern und mit dem heißen Kichererbsen-Kokos-Topf servieren."
+          "Cremige Soße garen · 6–8 Minuten",
+          "150 ml Gemüsebrühe und 150 ml Kochsahne angießen. Auf Stufe 5 aufkochen und auf Stufe 3–4 etwa 6–8 Minuten sanft köcheln. Hähnchen im dicksten Stück prüfen: mindestens 70 °C für 2 Minuten halten, bei Bedarf länger garen. Die Pilze sollen weich sein. Mit wenig Salz und Pfeffer abschmecken."
+        ],
+        [
+          "Vermengen und servieren · 2 Minuten",
+          "Abgetropfte Kritharaki unter die Soße heben. Falls zu dick, esslöffelweise Nudelwasser ergänzen. 1–2 Minuten bei kleiner Hitze ziehen lassen und heiß servieren."
         ]
       ]
     },
@@ -236,85 +58,524 @@
       "servings": "2 Portionen",
       "status": "complete",
       "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 18.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochanleitung eigenständig erstellt, kein übernommenes Original.",
+      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
       "missingFields": [],
-      "id": "2026-12-20-putenbraten",
-      "date": "2026-12-20",
-      "day": "Sonntag",
-      "name": "Kleiner Putenbraten in Paprika-Rahmsoße mit Spätzle und Brokkoli",
-      "time": "60–75 Minuten plus Reserve je nach Fleischdicke",
-      "image": "assets/putenbraten-paprikarahm.jpg",
+      "id": "2026-12-23-kartoffel-ei-pfanne",
+      "date": "2026-12-23",
+      "day": "Mittwoch",
+      "name": "Spanische Kartoffelpfanne mit Ei und Zucchini",
+      "time": "35–40 Minuten",
+      "image": "assets/kartoffel-ei-zucchini.jpg",
       "ingredients": [
-        "400 g Putenbrust am Stück, küchenfertig pariert, ungewürzt (kein Rollbraten)",
-        "350 g frische Spätzle aus dem Kühlregal",
-        "300 g Brokkoliröschen, frisch oder TK",
-        "1 rote Paprika (etwa 150 g geputzt)",
+        "500 g Kartoffeln, vorwiegend festkochend",
+        "200 g Zucchini",
+        "4 Eier (Größe M)",
         "1 kleine Zwiebel (etwa 60 g)",
-        "150 ml Kochsahne",
-        "200 ml milde Gemüsebrühe für die Soße",
-        "100 ml Wasser für die Glasform",
-        "1 EL Rapsöl (15 ml)",
-        "15 g Butter (10 g für Spätzle, 5 g für Brokkoli)",
-        "1 TL Paprikapulver edelsüß",
-        "1 TL Speisestärke und 2 TL kaltes Wasser zum Anrühren",
+        "2 EL Rapsöl (30 ml)",
+        "3 EL Wasser (45 ml)",
         "Salz und Pfeffer nach Geschmack",
-        "Wasser zum Garen des Brokkolis"
+        "Wasser zum Vorkochen der Kartoffeln"
       ],
       "steps": [
         [
-          "Ausstattung und Ofen · zuerst lesen",
-          "Bereitlegen: große Pfanne, kleiner Soßentopf, Topf für Brokkoli, unbeschädigte backofengeeignete Glasauflaufform bei Raumtemperatur, Fleischthermometer, trockener Holz- oder Korkuntersetzer und Alufolie. Ofen auf 160 °C Umluft oder 180 °C Ober-/Unterhitze vorheizen, Rost auf die zweite Schiene von unten. Etwa 60–75 Minuten und etwas Reserve einplanen; Fleischdicke und gemessene Kerntemperatur bestimmen die Garzeit."
+          "Vorbereiten · 8 Minuten",
+          "500 g Kartoffeln schälen und in etwa 1 cm kleine Würfel schneiden. 200 g Zucchini waschen und in etwa 5 mm kleine Würfel schneiden. Eine kleine Zwiebel schälen und fein würfeln. Eine beschichtete Pfanne von etwa 24 cm mit passendem Deckel bereitlegen."
         ],
         [
-          "Gemüse und Fleisch vorbereiten · 8 Minuten",
-          "Paprika waschen, entkernen und etwa 150 g in höchstens 5 mm kleine Würfel schneiden. Eine kleine Zwiebel schälen und sehr fein würfeln. Frischen Brokkoli waschen und in kleine Röschen teilen, harte Stielteile entfernen. 400 g Putenbrust nicht waschen, sondern mit Küchenpapier trocken tupfen. Mit wenig Salz und Pfeffer würzen. Nach Kontakt mit rohem Geflügel Hände, Brett und Messer gründlich reinigen."
+          "Kartoffeln vorkochen · 10–12 Minuten",
+          "Kartoffelwürfel in einen Topf geben, knapp mit Wasser bedecken und leicht salzen. Aufkochen und auf Stufe 4–5 etwa 10–12 Minuten sanft garen. Mit der Gabel prüfen: Sie sollen weich sein und noch ihre Form halten. Abgießen und kurz abdampfen lassen."
         ],
         [
-          "Putenbrust anbraten · 6–8 Minuten",
-          "1 EL Rapsöl in der Pfanne auf Stufe 6 von 9 erhitzen. Putenbrust rundherum insgesamt 6–8 Minuten hellbraun anbraten, mit einer Zange wenden. Sie ist innen noch roh. Pfanne mit dem hellbraunen Bratensatz für die Soße aufbewahren."
+          "Zucchini weich dünsten · 8–10 Minuten",
+          "Während die Kartoffeln kochen, 1 EL Rapsöl in der Pfanne auf Stufe 4 erhitzen. Zwiebel und Zucchini 3 Minuten unter Rühren dünsten. 3 EL Wasser zugeben, Deckel auflegen und auf Stufe 3 weitere 5–7 Minuten garen. Das Gemüse soll weich sein; überschüssiges Wasser anschließend kurz ohne Deckel verdampfen lassen."
         ],
         [
-          "In der Glasform garen · etwa 30–45 Minuten",
-          "100 ml zimmerwarmes Wasser in die ebenfalls zimmerwarme Glasform geben, dann das angebratene Fleisch hineinlegen. Auf dem Rost in den vorgeheizten Ofen stellen. Ofenfesten Thermometerfühler seitlich bis zur Mitte der dicksten Stelle einstecken; nur dafür geeignete Fühler im Ofen lassen. Nach 25 Minuten erstmals messen, danach etwa alle 5 Minuten. Keine kalte Flüssigkeit in die heiße Glasform gießen. Wenn die Oberfläche zu dunkel wird, locker mit Alufolie abdecken."
+          "Eier verrühren und alles vermischen · 3 Minuten",
+          "4 Eier in einer Schüssel aufschlagen und mit einer Gabel gründlich verquirlen. Mit wenig Salz und Pfeffer würzen. Kartoffeln zum weichen Gemüse geben. Den zweiten EL Öl am Pfannenrand verteilen und alles vorsichtig vermengen. Eier gleichmäßig darübergeben."
         ],
         [
-          "Paprikasoße ansetzen · 15–20 Minuten",
-          "Während das Fleisch gart, überschüssiges Öl aus der Bratpfanne vorsichtig abgießen, etwa 1 TL und den hellbraunen Bratensatz belassen. Zwiebel und Paprika auf Stufe 4 etwa 3 Minuten dünsten. 1 TL Paprikapulver edelsüß kurz einrühren, sofort 200 ml milde Gemüsebrühe angießen. Bratensatz lösen und mit Deckel auf Stufe 3–4 etwa 12–15 Minuten sanft köcheln, bis die Paprika ganz weich ist. Schwarze verbrannte Stellen nicht verwenden."
+          "Sanft vollständig stocken lassen · 10–12 Minuten",
+          "Deckel auflegen und auf kleiner Stufe 2–3 etwa 10–12 Minuten garen. Nicht wenden. Bei Bedarf länger garen, bis die Eier auch in der Mitte und oben vollständig fest sind; die Masse darf beim vorsichtigen Bewegen nicht flüssig wackeln. Bei vorhandener Temperaturmessung mindestens 70 °C im Zentrum für 2 Minuten halten. Wenn die Unterseite zu rasch bräunt, Hitze reduzieren."
         ],
         [
-          "Soße cremig fertigstellen · 4 Minuten",
-          "150 ml Kochsahne zur weichen Paprika geben und 3 Minuten sanft köcheln. 1 TL Speisestärke mit 2 TL kaltem Wasser glatt rühren. Zunächst die Hälfte unter Rühren in die köchelnde Soße geben, 1 Minute warten und nur bei Bedarf den Rest ergänzen. Mit Pfeffer und wenig Salz abschmecken. Auf kleinster Stufe warm halten."
+          "Kurz ruhen lassen und aufteilen",
+          "Herd ausschalten und 2 Minuten stehen lassen. Mit einem Pfannenwender in Stücke teilen und auf zwei Teller geben. Für besonders saftige Stücke das Ei nur so lange garen, bis es sicher vollständig gestockt ist."
+        ]
+      ]
+    },
+    {
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+      "missingFields": [],
+      "id": "2026-12-24-hackbraten",
+      "date": "2026-12-24",
+      "day": "Donnerstag",
+      "name": "Kleiner Hackbraten mit Kartoffelpüree und Blaukraut",
+      "time": "60–70 Minuten",
+      "image": "assets/hackbraten-pueree-blaukraut.jpg",
+      "ingredients": [
+        "300 g gemischtes Hackfleisch, frisch zum Einfrieren geeignet oder TK",
+        "1 Ei (Größe M)",
+        "30 g Semmelbrösel",
+        "30 ml Milch für den Hackbraten",
+        "1 kleine Zwiebel (etwa 60 g)",
+        "1 TL Rapsöl (5 ml)",
+        "1 TL Paprikapulver edelsüß",
+        "600 g mehligkochende Kartoffeln",
+        "120 ml haltbare Milch für das Püree",
+        "15 g Butter",
+        "350 g fertig gegartes Blaukraut aus dem Glas",
+        "150 ml milde Gemüsebrühe für die Form",
+        "Salz, Pfeffer und eine kleine Prise Muskatnuss",
+        "Wasser zum Kochen der Kartoffeln"
+      ],
+      "steps": [
+        [
+          "Dienstag einfrieren, Mittwoch auftauen",
+          "Frisches Hackfleisch am Einkaufstag direkt portionsweise einfrieren, sofern laut Packung dafür geeignet und nicht bereits aufgetaut. Alternativ TK-Hackfleisch kaufen. Am Mittwoch in einem geschlossenen, auslaufsicheren Behälter im Kühlschrank auf der untersten Ablage auftauen lassen, idealerweise etwa 24 Stunden; Packung beachten. Donnerstag vollständig aufgetaut verarbeiten. Auftauflüssigkeit entsorgen, Arbeitsflächen reinigen."
         ],
         [
-          "Brokkoli passend zum Fleisch garen · 8–12 Minuten",
-          "Wenn die Pute etwa 60–65 °C Kerntemperatur erreicht hat, Brokkoli starten. Einen Topf mit Wasser aufkochen und leicht salzen. 300 g kleine Brokkoliröschen hineingeben und sanft 8–12 Minuten garen, TK-Ware nach Packung. Mit der Gabel prüfen: Röschen und Stiele sollen zart sein. Abgießen, 5 g Butter unterheben und zugedeckt warm halten."
+          "Ofen und Zwiebel vorbereiten · 6 Minuten",
+          "Ofen auf 180 °C Umluft oder 200 °C Ober-/Unterhitze vorheizen. Unbeschädigte backofengeeignete Glasauflaufform bei Raumtemperatur und trockenen Untersetzer bereitlegen. Eine kleine Zwiebel sehr fein würfeln. Mit 1 TL Öl in einer kleinen Pfanne auf Stufe 3–4 etwa 5 Minuten weich dünsten, dann kurz abkühlen lassen."
         ],
         [
-          "Pute sicher fertig garen und ruhen lassen · etwa 5 Minuten",
-          "An der dicksten Stelle mindestens 70 °C Kerntemperatur erreichen und diese Temperatur für mindestens 2 Minuten halten; dafür im Ofen lassen und mit dem Thermometer kontrollieren. Bei Bedarf länger garen. Form mit trockenen Topflappen auf den trockenen Untersetzer stellen, Fleisch auf einen sauberen Teller heben und locker mit Folie bedeckt 5 Minuten ruhen lassen. Heiße Glasform weder kalt abspülen noch auf nasse oder kalte Flächen stellen."
+          "Hackmasse mischen · 5 Minuten",
+          "30 g Semmelbrösel mit 30 ml Milch verrühren und 2 Minuten quellen lassen. Mit 300 g aufgetautem Hackfleisch, 1 Ei, den weichen Zwiebeln, 1 TL Paprikapulver edelsüß, wenig Salz und Pfeffer vermischen. Nur kurz gründlich mischen. Nicht roh probieren. Hände und Geräte nach dem Kontakt mit rohem Hack reinigen."
         ],
         [
-          "Spätzle erwärmen · etwa 5 Minuten",
-          "Während das Fleisch ruht, 10 g Butter in einer sauberen Pfanne auf Stufe 4 schmelzen. 350 g frische Spätzle dazugeben und nach Packungsanleitung meist 4–5 Minuten unter Wenden erwärmen. Bei Bedarf 1–2 EL Wasser ergänzen, damit sie saftig bleiben."
+          "Kleinen Braten formen · etwa 35–45 Minuten Ofenzeit",
+          "Hackmasse in der zimmerwarmen Form zu einem kompakten Laib von etwa 15 cm Länge und höchstens 5 cm Höhe formen. 150 ml zimmerwarme Gemüsebrühe seitlich in die Form gießen. Auf mittlerer Schiene etwa 35–45 Minuten backen; die Kerntemperatur entscheidet. Keine kalte Flüssigkeit in die heiße Glasform gießen. Falls zu dunkel, locker mit Alufolie abdecken."
+        ],
+        [
+          "Kartoffeln parallel kochen · 20 Minuten",
+          "Sobald der Braten im Ofen ist, 600 g mehligkochende Kartoffeln schälen und in etwa 2 cm große Würfel schneiden. Im Topf knapp mit Wasser bedecken, leicht salzen und aufkochen. Auf Stufe 4–5 etwa 18–20 Minuten weich kochen; eine Gabel soll leicht hineingleiten."
+        ],
+        [
+          "Blaukraut erwärmen · nach Packung",
+          "350 g fertig gegartes Blaukraut aus dem Glas in einen kleinen Topf geben und nach Packungsangabe auf kleiner bis mittlerer Stufe erhitzen. Gelegentlich umrühren, bei Bedarf 1–2 EL Wasser ergänzen und warm halten."
+        ],
+        [
+          "Braten prüfen und Püree fertigstellen",
+          "Ab etwa 30 Minuten Ofenzeit den Braten mittig an der dicksten Stelle messen: mindestens 70 °C für 2 Minuten halten. Bei Bedarf länger backen. Form mit trockenen Topflappen auf einen trockenen Holz- oder Korkuntersetzer stellen und den Braten 5 Minuten ruhen lassen. Kartoffeln abgießen, 1 Minute abdampfen lassen und mit 15 g Butter sowie 120 ml zuvor erwärmter Milch zerstampfen. Mit Salz, Pfeffer und wenig Muskat abschmecken; keinen Pürierstab verwenden."
         ],
         [
           "Aufschneiden und servieren",
-          "Putenbrust quer zur Faser in etwa 1 cm dicke Scheiben schneiden. Mit der heißen Paprika-Rahmsoße, Spätzle und Brokkoli auf zwei Portionen verteilen. Aus der Glasform muss nichts mehr in die Soße gegossen werden; so bleibt der Ablauf einfach."
+          "Hackbraten in Scheiben schneiden. Mit Püree und heißem Blaukraut auf zwei Teller verteilen. Etwas von der heißen Garflüssigkeit aus der Form über Fleisch und Püree geben, sofern sie nicht angebrannt ist."
         ]
+      ]
+    },
+    {
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+      "missingFields": [],
+      "id": "2026-12-25-tomaten-spinat-nudeln",
+      "date": "2026-12-25",
+      "day": "Freitag",
+      "name": "Nudeln in cremiger Tomaten-Spinat-Soße",
+      "time": "25–30 Minuten",
+      "image": "assets/tomaten-spinat-nudeln.jpg",
+      "ingredients": [
+        "220 g kurze Nudeln, ungekocht",
+        "200 g TK-Blattspinat natur, fein gehackt",
+        "400 g passierte Tomaten",
+        "150 ml haltbare Kochsahne, separate ungeöffnete Packung",
+        "1 TL Rapsöl (5 ml)",
+        "1 TL italienische Kräuter",
+        "½ TL Knoblauchgranulat",
+        "50 ml Wasser für die Soße",
+        "Salz und Pfeffer nach Geschmack",
+        "Wasser zum Kochen der Nudeln"
       ],
-      "sources": [
-        {
-          "title": "Anregung: Putenbraten mit Paprika von LECKER",
-          "url": "https://www.lecker.de/putenrollbraten-mit-paprikafuellung-132395.html"
-        },
-        {
-          "title": "BfR: Lebensmittel sicher erhitzen",
-          "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden"
-        }
+      "steps": [
+        [
+          "Haltbare Zutaten bereitlegen",
+          "TK-Spinat bis heute gefroren lagern. Für dieses Gericht eine eigene, bis heute ungeöffnete kleine Packung haltbare Kochsahne verwenden und die Lagerhinweise beachten. 220 g kurze Nudeln, 400 g passierte Tomaten und Gewürze bereitstellen."
+        ],
+        [
+          "Nudeln kochen",
+          "Einen großen Topf Wasser aufkochen, leicht salzen und 220 g Nudeln nach Packungsanleitung garen. Vor dem Abgießen etwa 100 ml Nudelwasser auffangen. Parallel die Soße kochen."
+        ],
+        [
+          "Tomaten und Spinat garen · 12–15 Minuten",
+          "1 TL Rapsöl in einem mittleren Topf auf Stufe 3 erwärmen. ½ TL Knoblauchgranulat ganz kurz einrühren, sofort 400 g passierte Tomaten und 50 ml Wasser zugeben. 200 g gehackten TK-Blattspinat und 1 TL italienische Kräuter dazugeben. Auf Stufe 5 aufkochen, dann mit schrägem Deckel auf Stufe 3–4 etwa 12–15 Minuten sanft köcheln. Regelmäßig rühren und Spinatblöcke lösen. Spinat vollständig auftauen und entsprechend Packungsanleitung ausreichend erhitzen."
+        ],
+        [
+          "Cremig abrunden · 3 Minuten",
+          "150 ml Kochsahne einrühren und die Soße weitere 3 Minuten sanft köcheln lassen. Mit wenig Salz und Pfeffer abschmecken. Falls die Soße zu dick ist, etwas aufgefangenes Nudelwasser unterrühren."
+        ],
+        [
+          "Nudeln untermischen",
+          "Abgetropfte Nudeln mit der heißen Soße vermengen und 1 Minute bei niedriger Hitze ziehen lassen. Auf zwei Teller verteilen und direkt servieren."
+        ]
+      ]
+    },
+    {
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+      "missingFields": [],
+      "id": "reserve-tomaten-linsen-nudeltopf",
+      "day": "Reserve · bei Bedarf",
+      "name": "Tomaten-Linsen-Nudeltopf aus dem Vorrat",
+      "time": "30–35 Minuten",
+      "image": "assets/tomaten-linsen-nudeltopf.jpg",
+      "ingredients": [
+        "160 g kurze Nudeln, ungekocht (etwa 10 Minuten Garzeit)",
+        "100 g rote Linsen, getrocknet (ohne Einweichen laut Packung)",
+        "400 g passierte Tomaten, eigene ungeöffnete Packung",
+        "600 ml milde Gemüsebrühe, bei Bedarf zusätzlich 100–200 ml Wasser",
+        "1 EL Rapsöl (15 ml)",
+        "1 TL italienische Kräuter",
+        "½ TL Knoblauchgranulat",
+        "½ TL Paprikapulver edelsüß",
+        "Salz und Pfeffer nach Geschmack"
+      ],
+      "steps": [
+        [
+          "Reserve vollständig getrennt bereitlegen",
+          "Dieses Gericht benötigt keine frischen Zutaten. Nudeln, Linsen, eine eigene ungeöffnete 400-g-Packung passierte Tomaten, Brühepulver, Öl und trockene Gewürze zusammen im Vorrat aufbewahren. Packungsangaben und Haltbarkeit prüfen. Rote Linsen wählen, die ohne Einweichen in etwa 10–15 Minuten garen."
+        ],
+        [
+          "Linsen abspülen und Basis aufkochen · 5 Minuten",
+          "100 g rote Linsen in einem feinen Sieb unter Wasser abspülen. 600 ml Gemüsebrühe, 1 EL Rapsöl, 1 TL italienische Kräuter, ½ TL Knoblauchgranulat und ½ TL Paprikapulver in einen großen Topf geben. Verrühren und auf Stufe 7 von 9 zum Kochen bringen."
+        ],
+        [
+          "Linsen vorgaren · etwa 8–10 Minuten",
+          "Linsen zugeben und auf Stufe 3–4 etwa 8–10 Minuten sanft köcheln. Gelegentlich umrühren und probieren: Sie sollen bereits deutlich weich sein. Bei Bedarf etwas länger vorgaren. Die Tomaten kommen erst danach dazu, damit die Säure das Weichwerden nicht verzögert."
+        ],
+        [
+          "Nudeln mitgaren · etwa 10–15 Minuten",
+          "400 g passierte Tomaten einrühren und erneut aufkochen. 160 g kurze Nudeln zugeben und sanft nach Packung etwa 10 Minuten weiterköcheln lassen. Alle 1–2 Minuten bis zum Topfboden umrühren. Probieren: Nudeln und Linsen sollen beide weich sein. Bei Bedarf länger garen und nach und nach 100–200 ml heißes Wasser ergänzen, damit nichts ansetzt."
+        ],
+        [
+          "Abschmecken und servieren",
+          "Wenn Nudeln und Linsen weich sind, mit Pfeffer und erst nach dem Probieren etwas Salz abschmecken. Die Konsistenz soll sämig und löffelbar sein; bei Bedarf noch etwas heißes Wasser einrühren. Auf zwei tiefe Teller verteilen und sofort servieren."
+        ]
       ]
     }
   ],
   "archiveWeeks": [
+    {
+      "version": "2026-12-18-weekend",
+      "weekLabel": "Dienstag bis Sonntag · 15.–20. Dezember 2026 · Donnerstag frei",
+      "dateNote": "Wochenplan vom 14. Dezember · Wochenende am 18. Dezember ergänzt · jeweils zwei Portionen.",
+      "recipes": [
+        {
+          "id": "2026-12-15-asia-nudelpfanne",
+          "day": "Dienstag",
+          "date": "2026-12-15",
+          "name": "Milde Asia-Nudelpfanne mit Hähnchen",
+          "time": "30–35 Minuten",
+          "image": "assets/asia-nudelpfanne.jpg",
+          "ingredients": [
+            "200 g Mie-Nudeln, ungekocht",
+            "250 g Hähnchenbrust",
+            "150 g Möhren",
+            "200 g Zucchini",
+            "2 EL milde Sojasoße (30 ml)",
+            "1 TL Honig (7 g)",
+            "1 EL Rapsöl (15 ml)",
+            "100 ml Wasser für das Gemüse",
+            "50 ml Wasser für die Soße",
+            "Wasser für die Nudeln nach Packungsangabe",
+            "Pfeffer nach Geschmack"
+          ],
+          "steps": [
+            [
+              "Vorbereiten · 7 Minuten",
+              "150 g Möhren schälen und in höchstens 3 mm dünne Viertelscheiben schneiden. 200 g Zucchini waschen und in kleine Würfel von etwa 5 mm schneiden. 2 EL milde Sojasoße mit 1 TL Honig und 50 ml Wasser verrühren. Große Pfanne mit Deckel und einen Nudeltopf bereitstellen. Herdstufen beziehen sich auf eine Skala von 1 bis 9."
+            ],
+            [
+              "Hähnchen schneiden · 3 Minuten",
+              "250 g Hähnchenbrust nicht waschen, sondern bei Bedarf mit Küchenpapier trocken tupfen. In etwa 1 cm dünne, kurze Streifen schneiden. Danach Hände, Messer und Brett gründlich reinigen; Gemüse und gegarte Lebensmittel nicht mit dem rohen Fleisch in Kontakt bringen."
+            ],
+            [
+              "Hähnchen anbraten · 5–6 Minuten",
+              "1 EL Rapsöl in der großen Pfanne auf Stufe 6 erhitzen. Fleisch hineingeben, 2 Minuten liegen lassen und danach unter Wenden weitere 3–4 Minuten braten. Es soll leicht Farbe bekommen. Auf einen sauberen Teller geben; es wird später fertig gegart."
+            ],
+            [
+              "Gemüse weich dünsten · 10–12 Minuten",
+              "Möhren und Zucchini in die Pfanne geben und auf Stufe 4 etwa 2 Minuten rühren. 100 ml Wasser hinzufügen, Deckel auflegen und auf Stufe 3–4 weitere 8–10 Minuten sanft dünsten. Möhren mit der Gabel prüfen: Sie sollen weich sein. Bei Bedarf etwas Wasser ergänzen und länger garen."
+            ],
+            [
+              "Nudeln parallel zubereiten",
+              "Während das Gemüse dünstet, 200 g Mie-Nudeln nach Packungsanleitung in heißem Wasser zubereiten; Gar- oder Ziehzeit des Produkts beachten. Mit einer Gabel auflockern und abgießen. Kein zusätzliches Salz nötig, da die Sojasoße Salz mitbringt."
+            ],
+            [
+              "Alles zusammen garen · 4–5 Minuten",
+              "Fleisch samt ausgetretenem Saft und die angerührte Soße zum weichen Gemüse geben. Auf Stufe 4–5 aufkochen und 3 Minuten sanft köcheln. Hähnchen im dicksten Stück mit Thermometer prüfen: mindestens 70 °C für 2 Minuten halten; nötigenfalls länger garen. Nudeln unterheben und 1–2 Minuten erhitzen. Falls zu trocken, esslöffelweise Wasser ergänzen. Mit wenig Pfeffer abschmecken und heiß servieren."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Anregung: Hähnchen-Nudel-Pfanne von LECKER",
+              "url": "https://www.lecker.de/haehnchen-nudel-pfanne-mit-asia-boost-78854.html"
+            }
+          ],
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
+          "missingFields": []
+        },
+        {
+          "id": "2026-12-16-kohlrabi-auflauf",
+          "day": "Mittwoch",
+          "date": "2026-12-16",
+          "name": "Kartoffel-Kohlrabi-Auflauf mit Schinken",
+          "time": "45–50 Minuten",
+          "image": "assets/kartoffel-kohlrabi-auflauf.jpg",
+          "ingredients": [
+            "600 g Kartoffeln, vorwiegend festkochend",
+            "300 g Kohlrabi, geschält gewogen (etwa 1 großer Kohlrabi)",
+            "100 g Kochschinken",
+            "150 ml Milch",
+            "100 ml Kochsahne",
+            "150 ml milde Gemüsebrühe",
+            "15 g Butter (10 g für die Soße, 5 g für die Form)",
+            "15 g Weizenmehl",
+            "Salz, Pfeffer und eine kleine Prise Muskatnuss",
+            "Wasser zum Vorkochen"
+          ],
+          "steps": [
+            [
+              "Form und Ofen vorbereiten · 3 Minuten",
+              "Backofen auf 180 °C Umluft oder 200 °C Ober-/Unterhitze vorheizen. Eine unbeschädigte, backofengeeignete Glasauflaufform bei Raumtemperatur mit 5 g Butter dünn einfetten. Großen Topf, Sieb, kleinen Soßentopf und Schneebesen bereitstellen. Heißes Glas später auf einen trockenen Holz- oder Korkuntersetzer stellen, nicht auf kalte oder nasse Flächen."
+            ],
+            [
+              "Kartoffeln und Kohlrabi schneiden · 8 Minuten",
+              "600 g Kartoffeln schälen und in etwa 5 mm dünne Scheiben schneiden, große Scheiben halbieren. Kohlrabi großzügig schälen, harte Stellen entfernen und 300 g abwiegen. In etwa 5 mm kleine Stücke schneiden. 100 g Kochschinken klein würfeln."
+            ],
+            [
+              "Gemüse vorkochen · 10–12 Minuten",
+              "Kartoffeln und Kohlrabi in einen Topf geben, knapp mit Wasser bedecken und leicht salzen. Auf Stufe 9 aufkochen, dann auf Stufe 4–5 sanft 10–12 Minuten kochen. Mit einer Gabel prüfen: Beide sollen bereits weich sein, die Kartoffeln aber noch ihre Form halten. Bei Bedarf länger kochen. Vorsichtig abgießen und kurz abdampfen lassen."
+            ],
+            [
+              "Helle Soße kochen · 7 Minuten",
+              "Während das Gemüse kocht, 10 g Butter im kleinen Topf auf Stufe 3–4 schmelzen. 15 g Mehl einrühren und 1 Minute rühren, ohne es braun werden zu lassen. 150 ml Milch portionsweise mit dem Schneebesen unterrühren, dann 150 ml Gemüsebrühe und 100 ml Kochsahne hinzufügen. Auf Stufe 5 unter Rühren aufkochen, danach auf Stufe 2–3 etwa 4–5 Minuten sanft köcheln. Mit Pfeffer, einer kleinen Prise Muskat und bei Bedarf wenig Salz würzen."
+            ],
+            [
+              "Auflauf zusammensetzen · 2 Minuten",
+              "Abgetropfte Kartoffeln und Kohlrabi mit den Schinkenwürfeln in der eingefetteten Form verteilen. Soße darübergeben und vorsichtig vermengen. Die Soße darf warm sein; die Form muss backofengeeignet und bei Raumtemperatur sein. Keine eiskalte Glasform verwenden."
+            ],
+            [
+              "Im Ofen garen · 20–25 Minuten",
+              "Form auf dem Rost auf mittlerer Schiene backen. Der Auflauf ist fertig, wenn die Soße auch in der Mitte deutlich blubbert und das Gemüse ganz weich ist. Eine kräftige Kruste ist ohne Käse nicht zu erwarten. Falls die Oberfläche zu dunkel wird, locker mit Alufolie abdecken."
+            ],
+            [
+              "Kurz ruhen lassen und servieren · 3 Minuten",
+              "Form mit trockenen Topflappen aus dem Ofen nehmen und auf den trockenen Untersetzer stellen. 3 Minuten ruhen lassen, dann in zwei Portionen aufteilen. Vorsicht: Die Soße und die Glasform sind sehr heiß."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Anregung: Kohlrabi-Auflauf von Einfach Kochen",
+              "url": "https://www.einfachkochen.de/rezepte/kohlrabi-auflauf-mit-kartoffeln-und-schinken-cremig-lecker"
+            }
+          ],
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
+          "missingFields": []
+        },
+        {
+          "id": "2026-12-18-lasagnesuppe",
+          "day": "Freitag",
+          "date": "2026-12-18",
+          "name": "Milde Lasagnesuppe mit Rinderhack",
+          "time": "35–45 Minuten",
+          "image": "assets/lasagnesuppe.jpg",
+          "ingredients": [
+            "200 g Rinderhackfleisch",
+            "120 g Lasagneplatten, ungekocht (ohne Vorkochpflicht)",
+            "500 g passierte Tomaten",
+            "100 g Möhren",
+            "1 kleine Zwiebel (etwa 60 g)",
+            "1 kleine Knoblauchzehe",
+            "500 ml milde Gemüsebrühe, bei Bedarf zusätzlich 100–200 ml Wasser",
+            "50 g Frischkäse natur",
+            "15 g Tomatenmark (etwa 1 EL)",
+            "1 TL Rapsöl (5 ml)",
+            "1 TL italienische Kräuter",
+            "Salz und Pfeffer nach Geschmack"
+          ],
+          "steps": [
+            [
+              "Gemüse vorbereiten · 7 Minuten",
+              "100 g Möhren schälen und grob raspeln oder in höchstens 3 mm kleine Würfel schneiden. Eine kleine Zwiebel und eine kleine Knoblauchzehe schälen und sehr fein würfeln. 500 ml milde Gemüsebrühe bereitstellen. 120 g Lasagneplatten vorsichtig in etwa 3–4 cm große Stücke brechen; scharfe Bruchkanten beachten."
+            ],
+            [
+              "Hackfleisch braten · 5–6 Minuten",
+              "1 TL Rapsöl in einem großen Topf auf Stufe 6 von 9 erhitzen. 200 g Rinderhack hineingeben und mit dem Kochlöffel in kleine Krümel zerteilen. Unter gelegentlichem Rühren 5–6 Minuten braten, bis keine rohen Klumpen mehr erkennbar sind. Es gart danach noch weiter in der Suppe."
+            ],
+            [
+              "Gemüse und Tomatenmark anschwitzen · 4 Minuten",
+              "Zwiebel und Möhren hinzugeben und auf Stufe 4–5 etwa 3 Minuten unter Rühren dünsten. Knoblauch und 15 g Tomatenmark einrühren und 1 weitere Minute erhitzen. Nicht anbrennen lassen; bei Bedarf 1 EL Wasser zugeben."
+            ],
+            [
+              "Tomatenbasis köcheln · 8–10 Minuten",
+              "500 g passierte Tomaten und 500 ml Gemüsebrühe angießen. 1 TL italienische Kräuter einrühren. Auf Stufe 7 aufkochen, dann auf Stufe 3–4 etwa 8–10 Minuten sanft köcheln lassen, bis die Möhren weich sind. Den Deckel schräg auflegen; gelegentlich umrühren."
+            ],
+            [
+              "Lasagneplatten garen · nach Packung, etwa 10–15 Minuten",
+              "Nudelstücke einzeln in die leicht kochende Suppe geben und gut umrühren. Ohne fest geschlossenen Deckel auf Stufe 3–4 sanft kochen. Alle 1–2 Minuten bis zum Topfboden rühren, damit die Platten nicht aneinanderkleben. Garzeit auf der Packung beachten und ein Stück probieren: Es soll weich sein. Bei zu dicker Suppe nach und nach 100–200 ml heißes Wasser ergänzen."
+            ],
+            [
+              "Cremig abrunden und servieren · 2 Minuten",
+              "Hitze auf Stufe 2 reduzieren. 50 g Frischkäse natur einrühren, bis er aufgelöst ist. Mit Pfeffer und erst nach dem Probieren etwas Salz abschmecken. Sofort in tiefe Teller füllen; beim Stehen saugen die Nudeln weiter Flüssigkeit auf."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Anregung: Lasagnesuppe von Einfach Kochen",
+              "url": "https://www.einfachkochen.de/rezepte/lasagnesuppe-blitzschnell-und-einfach"
+            }
+          ],
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 14.12.2026 nach Freigabe des Wochenplans neu ausgearbeitet; Mengen und Anleitung eigenständig angepasst, kein übernommenes Original.",
+          "missingFields": []
+        },
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 18.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochanleitung eigenständig erstellt, kein übernommenes Original.",
+          "missingFields": [],
+          "id": "2026-12-19-kichererbsen-kokos",
+          "date": "2026-12-19",
+          "day": "Samstag",
+          "name": "Milder Kichererbsen-Kokos-Topf mit Basmatireis",
+          "time": "30–35 Minuten",
+          "image": "assets/kichererbsen-kokos-topf.jpg",
+          "ingredients": [
+            "150 g Basmatireis, ungekocht",
+            "1 Dose Kichererbsen (etwa 240 g Abtropfgewicht), bereits gegart",
+            "200 g Zucchini",
+            "100 g TK-Blattspinat natur, fein gehackt",
+            "200 ml Kokosmilch",
+            "200 g passierte Tomaten",
+            "1 kleine Zwiebel (etwa 60 g)",
+            "1 kleine Knoblauchzehe",
+            "1 TL mildes Currypulver, ohne Chili",
+            "1 TL Rapsöl (5 ml)",
+            "100 ml milde Gemüsebrühe",
+            "300 ml Wasser für den Reis (oder nach Packung)",
+            "Salz und Pfeffer nach Geschmack"
+          ],
+          "steps": [
+            [
+              "Vorbereiten · 7 Minuten",
+              "Eine kleine Zwiebel und eine kleine Knoblauchzehe schälen und sehr fein würfeln. 200 g Zucchini waschen und in etwa 5 mm kleine Würfel schneiden. Die Kichererbsen aus einer Dose im Sieb gründlich abspülen und abtropfen lassen; benötigt werden etwa 240 g. Ausschließlich bereits gegarte Dosen- oder Glaskichererbsen verwenden, keine trockenen rohen."
+            ],
+            [
+              "Reis aufsetzen · nach Packung, etwa 12–15 Minuten",
+              "150 g Basmatireis in einem Sieb abspülen. Mit 300 ml Wasser und einer kleinen Prise Salz aufkochen; falls die Packung eine andere Wassermenge vorgibt, dieser folgen. Deckel auflegen und auf niedriger Stufe 2 von 9 etwa 12–15 Minuten garen. Nicht umrühren. Wenn das Wasser aufgenommen ist und der Reis weich ist, Herd ausschalten und zugedeckt bis zum Servieren stehen lassen."
+            ],
+            [
+              "Gemüse anschwitzen · 4 Minuten",
+              "1 TL Rapsöl in einem mittleren Topf auf Stufe 4 von 9 erwärmen. Zwiebel 2 Minuten unter Rühren dünsten. Zucchini und Knoblauch zufügen und weitere 2 Minuten dünsten. 1 TL mildes Currypulver einrühren und nur etwa 20 Sekunden mitwärmen, nicht dunkel rösten."
+            ],
+            [
+              "Kokossoße und Spinat · 10–12 Minuten",
+              "200 ml Kokosmilch in der Packung verrühren oder schütteln und mit 200 g passierten Tomaten sowie 100 ml milder Gemüsebrühe zum Gemüse geben. Kichererbsen und 100 g fein gehackten TK-Blattspinat hinzufügen. Auf Stufe 6 aufkochen, dann auf Stufe 3–4 mit schräg aufgelegtem Deckel 10–12 Minuten sanft köcheln. Regelmäßig umrühren und Spinatblöcke lösen. Der Spinat muss vollständig aufgetaut und nach Packungsangabe ausreichend erhitzt sein."
+            ],
+            [
+              "Weichheit prüfen und abschmecken · 3–5 Minuten",
+              "Zucchini und Kichererbsen mit einer Gabel prüfen: Sie sollen weich sein. Bei Bedarf weitere 3–5 Minuten sanft köcheln; für eine sämigere Soße einige Kichererbsen am Topfrand zerdrücken. Falls zu dick, esslöffelweise Wasser ergänzen. Mit wenig Salz und Pfeffer abschmecken. Reis mit einer Gabel lockern und mit dem heißen Kichererbsen-Kokos-Topf servieren."
+            ]
+          ]
+        },
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 18.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochanleitung eigenständig erstellt, kein übernommenes Original.",
+          "missingFields": [],
+          "id": "2026-12-20-putenbraten",
+          "date": "2026-12-20",
+          "day": "Sonntag",
+          "name": "Kleiner Putenbraten in Paprika-Rahmsoße mit Spätzle und Brokkoli",
+          "time": "60–75 Minuten plus Reserve je nach Fleischdicke",
+          "image": "assets/putenbraten-paprikarahm.jpg",
+          "ingredients": [
+            "400 g Putenbrust am Stück, küchenfertig pariert, ungewürzt (kein Rollbraten)",
+            "350 g frische Spätzle aus dem Kühlregal",
+            "300 g Brokkoliröschen, frisch oder TK",
+            "1 rote Paprika (etwa 150 g geputzt)",
+            "1 kleine Zwiebel (etwa 60 g)",
+            "150 ml Kochsahne",
+            "200 ml milde Gemüsebrühe für die Soße",
+            "100 ml Wasser für die Glasform",
+            "1 EL Rapsöl (15 ml)",
+            "15 g Butter (10 g für Spätzle, 5 g für Brokkoli)",
+            "1 TL Paprikapulver edelsüß",
+            "1 TL Speisestärke und 2 TL kaltes Wasser zum Anrühren",
+            "Salz und Pfeffer nach Geschmack",
+            "Wasser zum Garen des Brokkolis"
+          ],
+          "steps": [
+            [
+              "Ausstattung und Ofen · zuerst lesen",
+              "Bereitlegen: große Pfanne, kleiner Soßentopf, Topf für Brokkoli, unbeschädigte backofengeeignete Glasauflaufform bei Raumtemperatur, Fleischthermometer, trockener Holz- oder Korkuntersetzer und Alufolie. Ofen auf 160 °C Umluft oder 180 °C Ober-/Unterhitze vorheizen, Rost auf die zweite Schiene von unten. Etwa 60–75 Minuten und etwas Reserve einplanen; Fleischdicke und gemessene Kerntemperatur bestimmen die Garzeit."
+            ],
+            [
+              "Gemüse und Fleisch vorbereiten · 8 Minuten",
+              "Paprika waschen, entkernen und etwa 150 g in höchstens 5 mm kleine Würfel schneiden. Eine kleine Zwiebel schälen und sehr fein würfeln. Frischen Brokkoli waschen und in kleine Röschen teilen, harte Stielteile entfernen. 400 g Putenbrust nicht waschen, sondern mit Küchenpapier trocken tupfen. Mit wenig Salz und Pfeffer würzen. Nach Kontakt mit rohem Geflügel Hände, Brett und Messer gründlich reinigen."
+            ],
+            [
+              "Putenbrust anbraten · 6–8 Minuten",
+              "1 EL Rapsöl in der Pfanne auf Stufe 6 von 9 erhitzen. Putenbrust rundherum insgesamt 6–8 Minuten hellbraun anbraten, mit einer Zange wenden. Sie ist innen noch roh. Pfanne mit dem hellbraunen Bratensatz für die Soße aufbewahren."
+            ],
+            [
+              "In der Glasform garen · etwa 30–45 Minuten",
+              "100 ml zimmerwarmes Wasser in die ebenfalls zimmerwarme Glasform geben, dann das angebratene Fleisch hineinlegen. Auf dem Rost in den vorgeheizten Ofen stellen. Ofenfesten Thermometerfühler seitlich bis zur Mitte der dicksten Stelle einstecken; nur dafür geeignete Fühler im Ofen lassen. Nach 25 Minuten erstmals messen, danach etwa alle 5 Minuten. Keine kalte Flüssigkeit in die heiße Glasform gießen. Wenn die Oberfläche zu dunkel wird, locker mit Alufolie abdecken."
+            ],
+            [
+              "Paprikasoße ansetzen · 15–20 Minuten",
+              "Während das Fleisch gart, überschüssiges Öl aus der Bratpfanne vorsichtig abgießen, etwa 1 TL und den hellbraunen Bratensatz belassen. Zwiebel und Paprika auf Stufe 4 etwa 3 Minuten dünsten. 1 TL Paprikapulver edelsüß kurz einrühren, sofort 200 ml milde Gemüsebrühe angießen. Bratensatz lösen und mit Deckel auf Stufe 3–4 etwa 12–15 Minuten sanft köcheln, bis die Paprika ganz weich ist. Schwarze verbrannte Stellen nicht verwenden."
+            ],
+            [
+              "Soße cremig fertigstellen · 4 Minuten",
+              "150 ml Kochsahne zur weichen Paprika geben und 3 Minuten sanft köcheln. 1 TL Speisestärke mit 2 TL kaltem Wasser glatt rühren. Zunächst die Hälfte unter Rühren in die köchelnde Soße geben, 1 Minute warten und nur bei Bedarf den Rest ergänzen. Mit Pfeffer und wenig Salz abschmecken. Auf kleinster Stufe warm halten."
+            ],
+            [
+              "Brokkoli passend zum Fleisch garen · 8–12 Minuten",
+              "Wenn die Pute etwa 60–65 °C Kerntemperatur erreicht hat, Brokkoli starten. Einen Topf mit Wasser aufkochen und leicht salzen. 300 g kleine Brokkoliröschen hineingeben und sanft 8–12 Minuten garen, TK-Ware nach Packung. Mit der Gabel prüfen: Röschen und Stiele sollen zart sein. Abgießen, 5 g Butter unterheben und zugedeckt warm halten."
+            ],
+            [
+              "Pute sicher fertig garen und ruhen lassen · etwa 5 Minuten",
+              "An der dicksten Stelle mindestens 70 °C Kerntemperatur erreichen und diese Temperatur für mindestens 2 Minuten halten; dafür im Ofen lassen und mit dem Thermometer kontrollieren. Bei Bedarf länger garen. Form mit trockenen Topflappen auf den trockenen Untersetzer stellen, Fleisch auf einen sauberen Teller heben und locker mit Folie bedeckt 5 Minuten ruhen lassen. Heiße Glasform weder kalt abspülen noch auf nasse oder kalte Flächen stellen."
+            ],
+            [
+              "Spätzle erwärmen · etwa 5 Minuten",
+              "Während das Fleisch ruht, 10 g Butter in einer sauberen Pfanne auf Stufe 4 schmelzen. 350 g frische Spätzle dazugeben und nach Packungsanleitung meist 4–5 Minuten unter Wenden erwärmen. Bei Bedarf 1–2 EL Wasser ergänzen, damit sie saftig bleiben."
+            ],
+            [
+              "Aufschneiden und servieren",
+              "Putenbrust quer zur Faser in etwa 1 cm dicke Scheiben schneiden. Mit der heißen Paprika-Rahmsoße, Spätzle und Brokkoli auf zwei Portionen verteilen. Aus der Glasform muss nichts mehr in die Soße gegossen werden; so bleibt der Ablauf einfach."
+            ]
+          ],
+          "sources": [
+            {
+              "title": "Anregung: Putenbraten mit Paprika von LECKER",
+              "url": "https://www.lecker.de/putenrollbraten-mit-paprikafuellung-132395.html"
+            },
+            {
+              "title": "BfR: Lebensmittel sicher erhitzen",
+              "url": "https://www.bfr.bund.de/fragen-und-antworten/thema/lebensmittelinfektionen-im-privathaushalt-quellen-erkennen-risiken-vermeiden"
+            }
+          ]
+        }
+      ]
+    },
     {
       "version": "2026-12-11-sunday-filet",
       "weekLabel": "Montag bis Sonntag · 7.–13. Dezember 2026 · Dienstag frei",
