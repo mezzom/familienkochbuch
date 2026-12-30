@@ -1,265 +1,432 @@
 {
   "schemaVersion": 1,
-  "version": "2026-12-21-week",
-  "weekLabel": "Dienstag bis Freitag · 22.–25. Dezember 2026 · plus Vorratsreserve",
-  "dateNote": "Am 21. Dezember freigegeben · jeweils zwei Portionen · Samstag frei · Reserve ohne festes Datum.",
+  "version": "2026-12-30-new-year",
+  "weekLabel": "Mittwoch, Donnerstag und Sonntag · 30. Dezember 2026–3. Januar 2027",
+  "dateNote": "Am 30. Dezember freigegeben · jeweils zwei Portionen · einmaliger Einkauf am 30. Dezember.",
   "recipes": [
     {
       "servings": "2 Portionen",
       "status": "complete",
       "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+      "sourceNote": "Am 30.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
       "missingFields": [],
-      "id": "2026-12-22-haehnchen-kritharaki",
-      "date": "2026-12-22",
-      "day": "Dienstag",
-      "name": "Hähnchen-Champignon-Pfanne mit Kritharaki",
-      "time": "30–35 Minuten",
-      "image": "assets/haehnchen-kritharaki.jpg",
-      "ingredients": [
-        "250 g Hähnchenbrust",
-        "200 g frische Champignons",
-        "180 g Kritharaki/Orzo, ungekocht",
-        "1 kleine Zwiebel (etwa 60 g)",
-        "150 ml haltbare Kochsahne, kleine ungeöffnete Packung",
-        "150 ml milde Gemüsebrühe",
-        "1 TL Rapsöl (5 ml)",
-        "Salz und Pfeffer nach Geschmack",
-        "Wasser zum Kochen der Nudeln"
-      ],
-      "steps": [
-        [
-          "Einkauf und Vorbereitung · 7 Minuten",
-          "Hähnchen und Champignons am Einkaufstag verwenden. Hähnchen bis dahin entsprechend Packung gut gekühlt lagern. Champignons putzen, kurz abspülen, abtrocknen und in kleine Würfel von etwa 5 mm schneiden. Zwiebel schälen und fein würfeln. Herdstufen beziehen sich auf eine Skala von 1 bis 9."
-        ],
-        [
-          "Fleisch schneiden · 3 Minuten",
-          "250 g Hähnchenbrust nicht waschen, sondern bei Bedarf trocken tupfen. In etwa 1 cm kleine Stücke schneiden. Hände, Brett und Messer danach gründlich reinigen. Gegarte Speisen nicht auf den Teller für rohes Fleisch legen."
-        ],
-        [
-          "Nudeln parallel kochen",
-          "180 g Kritharaki nach Packungsanleitung in leicht gesalzenem Wasser weich kochen. Vor dem Abgießen etwa 100 ml Nudelwasser auffangen. Währenddessen Fleisch und Soße zubereiten."
-        ],
-        [
-          "Hähnchen und Pilze braten · 8 Minuten",
-          "1 TL Rapsöl in einer großen beschichteten Pfanne auf Stufe 6 erhitzen. Hähnchen 3 Minuten unter Wenden anbraten. Zwiebel und Pilze dazugeben, auf Stufe 4–5 weitere 5 Minuten rühren. Die Pilze sollen weich werden; wenn etwas ansetzt, 1–2 EL der Brühe dazugeben."
-        ],
-        [
-          "Cremige Soße garen · 6–8 Minuten",
-          "150 ml Gemüsebrühe und 150 ml Kochsahne angießen. Auf Stufe 5 aufkochen und auf Stufe 3–4 etwa 6–8 Minuten sanft köcheln. Hähnchen im dicksten Stück prüfen: mindestens 70 °C für 2 Minuten halten, bei Bedarf länger garen. Die Pilze sollen weich sein. Mit wenig Salz und Pfeffer abschmecken."
-        ],
-        [
-          "Vermengen und servieren · 2 Minuten",
-          "Abgetropfte Kritharaki unter die Soße heben. Falls zu dick, esslöffelweise Nudelwasser ergänzen. 1–2 Minuten bei kleiner Hitze ziehen lassen und heiß servieren."
-        ]
-      ]
-    },
-    {
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
-      "missingFields": [],
-      "id": "2026-12-23-kartoffel-ei-pfanne",
-      "date": "2026-12-23",
+      "id": "2026-12-30-schwein-paprika-reis",
+      "date": "2026-12-30",
       "day": "Mittwoch",
-      "name": "Spanische Kartoffelpfanne mit Ei und Zucchini",
-      "time": "35–40 Minuten",
-      "image": "assets/kartoffel-ei-zucchini.jpg",
-      "ingredients": [
-        "500 g festkochende Kartoffeln",
-        "200 g Zucchini",
-        "4 Eier (Größe M)",
-        "1 kleine Zwiebel (etwa 60 g)",
-        "2 EL Rapsöl (30 ml)",
-        "3 EL Wasser (45 ml)",
-        "Salz und Pfeffer nach Geschmack",
-        "Wasser zum Vorkochen der Kartoffeln"
-      ],
-      "steps": [
-        [
-          "Vorbereiten · 8 Minuten",
-          "500 g festkochende Kartoffeln schälen und in etwa 1 cm kleine Würfel schneiden. 200 g Zucchini waschen und in etwa 5 mm kleine Würfel schneiden. Eine kleine Zwiebel schälen und fein würfeln. Eine beschichtete Pfanne von etwa 24 cm mit passendem Deckel bereitlegen."
-        ],
-        [
-          "Kartoffeln vorkochen · 10–12 Minuten",
-          "Kartoffelwürfel in einen Topf geben, knapp mit Wasser bedecken und leicht salzen. Aufkochen und auf Stufe 4–5 etwa 10–12 Minuten sanft garen. Mit der Gabel prüfen: Die Würfel sollen bis zur Mitte weich sein und noch ihre Form halten. Festkochende Kartoffeln brauchen je nach Sorte eventuell einige Minuten länger; bei Bedarf weiter sanft garen und erneut prüfen. Abgießen und kurz abdampfen lassen."
-        ],
-        [
-          "Zucchini weich dünsten · 8–10 Minuten",
-          "Während die Kartoffeln kochen, 1 EL Rapsöl in der Pfanne auf Stufe 4 erhitzen. Zwiebel und Zucchini 3 Minuten unter Rühren dünsten. 3 EL Wasser zugeben, Deckel auflegen und auf Stufe 3 weitere 5–7 Minuten garen. Das Gemüse soll weich sein; überschüssiges Wasser anschließend kurz ohne Deckel verdampfen lassen."
-        ],
-        [
-          "Eier verrühren und alles vermischen · 3 Minuten",
-          "4 Eier in einer Schüssel aufschlagen und mit einer Gabel gründlich verquirlen. Mit wenig Salz und Pfeffer würzen. Kartoffeln zum weichen Gemüse geben. Den zweiten EL Öl am Pfannenrand verteilen und alles vorsichtig vermengen. Eier gleichmäßig darübergeben."
-        ],
-        [
-          "Sanft vollständig stocken lassen · 10–12 Minuten",
-          "Deckel auflegen und auf kleiner Stufe 2–3 etwa 10–12 Minuten garen. Nicht wenden. Bei Bedarf länger garen, bis die Eier auch in der Mitte und oben vollständig fest sind; die Masse darf beim vorsichtigen Bewegen nicht flüssig wackeln. Bei vorhandener Temperaturmessung mindestens 70 °C im Zentrum für 2 Minuten halten. Wenn die Unterseite zu rasch bräunt, Hitze reduzieren."
-        ],
-        [
-          "Kurz ruhen lassen und aufteilen",
-          "Herd ausschalten und 2 Minuten stehen lassen. Mit einem Pfannenwender in Stücke teilen und auf zwei Teller geben. Für besonders saftige Stücke das Ei nur so lange garen, bis es sicher vollständig gestockt ist."
-        ]
-      ]
-    },
-    {
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
-      "missingFields": [],
-      "id": "2026-12-24-hackbraten",
-      "date": "2026-12-24",
-      "day": "Donnerstag",
-      "name": "Kleiner Hackbraten mit Kartoffelpüree und Blaukraut",
-      "time": "60–70 Minuten",
-      "image": "assets/hackbraten-pueree-blaukraut.jpg",
-      "ingredients": [
-        "300 g gemischtes Hackfleisch, frisch zum Einfrieren geeignet oder TK",
-        "1 Ei (Größe M)",
-        "30 g Semmelbrösel",
-        "30 ml Milch für den Hackbraten",
-        "1 kleine Zwiebel (etwa 60 g)",
-        "1 TL Rapsöl (5 ml)",
-        "1 TL Paprikapulver edelsüß",
-        "600 g mehligkochende Kartoffeln",
-        "120 ml haltbare Milch für das Püree",
-        "15 g Butter",
-        "350 g fertig gegartes Blaukraut aus dem Glas",
-        "150 ml milde Gemüsebrühe für die Form",
-        "Salz, Pfeffer und eine kleine Prise Muskatnuss",
-        "Wasser zum Kochen der Kartoffeln"
-      ],
-      "steps": [
-        [
-          "Dienstag einfrieren, Mittwoch auftauen",
-          "Frisches Hackfleisch am Einkaufstag direkt portionsweise einfrieren, sofern laut Packung dafür geeignet und nicht bereits aufgetaut. Alternativ TK-Hackfleisch kaufen. Am Mittwoch in einem geschlossenen, auslaufsicheren Behälter im Kühlschrank auf der untersten Ablage auftauen lassen, idealerweise etwa 24 Stunden; Packung beachten. Donnerstag vollständig aufgetaut verarbeiten. Auftauflüssigkeit entsorgen, Arbeitsflächen reinigen."
-        ],
-        [
-          "Ofen und Zwiebel vorbereiten · 6 Minuten",
-          "Ofen auf 180 °C Umluft oder 200 °C Ober-/Unterhitze vorheizen. Unbeschädigte backofengeeignete Glasauflaufform bei Raumtemperatur und trockenen Untersetzer bereitlegen. Eine kleine Zwiebel sehr fein würfeln. Mit 1 TL Öl in einer kleinen Pfanne auf Stufe 3–4 etwa 5 Minuten weich dünsten, dann kurz abkühlen lassen."
-        ],
-        [
-          "Hackmasse mischen · 5 Minuten",
-          "30 g Semmelbrösel mit 30 ml Milch verrühren und 2 Minuten quellen lassen. Mit 300 g aufgetautem Hackfleisch, 1 Ei, den weichen Zwiebeln, 1 TL Paprikapulver edelsüß, wenig Salz und Pfeffer vermischen. Nur kurz gründlich mischen. Nicht roh probieren. Hände und Geräte nach dem Kontakt mit rohem Hack reinigen."
-        ],
-        [
-          "Kleinen Braten formen · etwa 35–45 Minuten Ofenzeit",
-          "Hackmasse in der zimmerwarmen Form zu einem kompakten Laib von etwa 15 cm Länge und höchstens 5 cm Höhe formen. 150 ml zimmerwarme Gemüsebrühe seitlich in die Form gießen. Auf mittlerer Schiene etwa 35–45 Minuten backen; die Kerntemperatur entscheidet. Keine kalte Flüssigkeit in die heiße Glasform gießen. Falls zu dunkel, locker mit Alufolie abdecken."
-        ],
-        [
-          "Kartoffeln parallel kochen · 20 Minuten",
-          "Sobald der Braten im Ofen ist, 600 g mehligkochende Kartoffeln schälen und in etwa 2 cm große Würfel schneiden. Im Topf knapp mit Wasser bedecken, leicht salzen und aufkochen. Auf Stufe 4–5 etwa 18–20 Minuten weich kochen; eine Gabel soll leicht hineingleiten."
-        ],
-        [
-          "Blaukraut erwärmen · nach Packung",
-          "350 g fertig gegartes Blaukraut aus dem Glas in einen kleinen Topf geben und nach Packungsangabe auf kleiner bis mittlerer Stufe erhitzen. Gelegentlich umrühren, bei Bedarf 1–2 EL Wasser ergänzen und warm halten."
-        ],
-        [
-          "Braten prüfen und Püree fertigstellen",
-          "Ab etwa 30 Minuten Ofenzeit den Braten mittig an der dicksten Stelle messen: mindestens 70 °C für 2 Minuten halten. Bei Bedarf länger backen. Form mit trockenen Topflappen auf einen trockenen Holz- oder Korkuntersetzer stellen und den Braten 5 Minuten ruhen lassen. Kartoffeln abgießen, 1 Minute abdampfen lassen und mit 15 g Butter sowie 120 ml zuvor erwärmter Milch zerstampfen. Mit Salz, Pfeffer und wenig Muskat abschmecken; keinen Pürierstab verwenden."
-        ],
-        [
-          "Aufschneiden und servieren",
-          "Hackbraten in Scheiben schneiden. Mit Püree und heißem Blaukraut auf zwei Teller verteilen. Etwas von der heißen Garflüssigkeit aus der Form über Fleisch und Püree geben, sofern sie nicht angebrannt ist."
-        ]
-      ]
-    },
-    {
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
-      "missingFields": [],
-      "id": "2026-12-25-tomaten-spinat-nudeln",
-      "date": "2026-12-25",
-      "day": "Freitag",
-      "name": "Nudeln in cremiger Tomaten-Spinat-Soße",
-      "time": "25–30 Minuten",
-      "image": "assets/tomaten-spinat-nudeln.jpg",
-      "ingredients": [
-        "220 g kurze Nudeln, ungekocht",
-        "200 g TK-Blattspinat natur, fein gehackt",
-        "400 g passierte Tomaten",
-        "150 ml haltbare Kochsahne, separate ungeöffnete Packung",
-        "1 TL Rapsöl (5 ml)",
-        "1 TL italienische Kräuter",
-        "½ TL Knoblauchgranulat",
-        "50 ml Wasser für die Soße",
-        "Salz und Pfeffer nach Geschmack",
-        "Wasser zum Kochen der Nudeln"
-      ],
-      "steps": [
-        [
-          "Haltbare Zutaten bereitlegen",
-          "TK-Spinat bis heute gefroren lagern. Für dieses Gericht eine eigene, bis heute ungeöffnete kleine Packung haltbare Kochsahne verwenden und die Lagerhinweise beachten. 220 g kurze Nudeln, 400 g passierte Tomaten und Gewürze bereitstellen."
-        ],
-        [
-          "Nudeln kochen",
-          "Einen großen Topf Wasser aufkochen, leicht salzen und 220 g Nudeln nach Packungsanleitung garen. Vor dem Abgießen etwa 100 ml Nudelwasser auffangen. Parallel die Soße kochen."
-        ],
-        [
-          "Tomaten und Spinat garen · 12–15 Minuten",
-          "1 TL Rapsöl in einem mittleren Topf auf Stufe 3 erwärmen. ½ TL Knoblauchgranulat ganz kurz einrühren, sofort 400 g passierte Tomaten und 50 ml Wasser zugeben. 200 g gehackten TK-Blattspinat und 1 TL italienische Kräuter dazugeben. Auf Stufe 5 aufkochen, dann mit schrägem Deckel auf Stufe 3–4 etwa 12–15 Minuten sanft köcheln. Regelmäßig rühren und Spinatblöcke lösen. Spinat vollständig auftauen und entsprechend Packungsanleitung ausreichend erhitzen."
-        ],
-        [
-          "Cremig abrunden · 3 Minuten",
-          "150 ml Kochsahne einrühren und die Soße weitere 3 Minuten sanft köcheln lassen. Mit wenig Salz und Pfeffer abschmecken. Falls die Soße zu dick ist, etwas aufgefangenes Nudelwasser unterrühren."
-        ],
-        [
-          "Nudeln untermischen",
-          "Abgetropfte Nudeln mit der heißen Soße vermengen und 1 Minute bei niedriger Hitze ziehen lassen. Auf zwei Teller verteilen und direkt servieren."
-        ]
-      ]
-    },
-    {
-      "servings": "2 Portionen",
-      "status": "complete",
-      "sourceStatus": "newly_created_from_approved_plan",
-      "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
-      "missingFields": [],
-      "id": "reserve-tomaten-linsen-nudeltopf",
-      "day": "Reserve · bei Bedarf",
-      "name": "Tomaten-Linsen-Nudeltopf aus dem Vorrat",
+      "name": "Schweinegeschnetzeltes mit Paprika-Tomaten-Soße und Reis",
       "time": "30–35 Minuten",
-      "image": "assets/tomaten-linsen-nudeltopf.jpg",
+      "image": "assets/schwein-paprika-tomate-reis.jpg",
       "ingredients": [
-        "160 g kurze Nudeln, ungekocht (etwa 10 Minuten Garzeit)",
-        "100 g rote Linsen, getrocknet (ohne Einweichen laut Packung)",
-        "400 g passierte Tomaten, eigene ungeöffnete Packung",
-        "600 ml milde Gemüsebrühe, bei Bedarf zusätzlich 100–200 ml Wasser",
+        "250 g Schweineschnitzel oder ungewürztes Schweinegeschnetzeltes",
+        "150 g Langkornreis, ungekocht",
+        "1 rote Paprika (etwa 150 g geputzt)",
+        "1 kleine Zwiebel (etwa 60 g)",
+        "300 g passierte Tomaten",
+        "100 ml milde Gemüsebrühe",
         "1 EL Rapsöl (15 ml)",
-        "1 TL italienische Kräuter",
-        "½ TL Knoblauchgranulat",
-        "½ TL Paprikapulver edelsüß",
+        "1 TL Paprikapulver edelsüß",
+        "½ TL italienische Kräuter",
+        "300 ml Wasser für den Reis (oder nach Packung)",
         "Salz und Pfeffer nach Geschmack"
       ],
       "steps": [
         [
-          "Reserve vollständig getrennt bereitlegen",
-          "Dieses Gericht benötigt keine frischen Zutaten. Nudeln, Linsen, eine eigene ungeöffnete 400-g-Packung passierte Tomaten, Brühepulver, Öl und trockene Gewürze zusammen im Vorrat aufbewahren. Packungsangaben und Haltbarkeit prüfen. Rote Linsen wählen, die ohne Einweichen in etwa 10–15 Minuten garen."
+          "Einkauf und Vorbereitung · 7 Minuten",
+          "Frisches Geschnetzeltes heute am Einkaufstag verwenden und bis zur Zubereitung gemäß Verpackung gut gekühlt lagern. Paprika waschen, entkernen und etwa 150 g in höchstens 5 mm kleine Würfel schneiden. Eine kleine Zwiebel schälen und sehr fein würfeln. Herdstufen beziehen sich auf eine Skala von 1 bis 9."
         ],
         [
-          "Linsen abspülen und Basis aufkochen · 5 Minuten",
-          "100 g rote Linsen in einem feinen Sieb unter Wasser abspülen. 600 ml Gemüsebrühe, 1 EL Rapsöl, 1 TL italienische Kräuter, ½ TL Knoblauchgranulat und ½ TL Paprikapulver in einen großen Topf geben. Verrühren und auf Stufe 7 von 9 zum Kochen bringen."
+          "Reis aufsetzen · etwa 15 Minuten",
+          "150 g Reis in einem Sieb abspülen. Mit 300 ml Wasser und einer kleinen Prise Salz aufkochen; bei abweichenden Angaben auf der Packung diesen folgen. Deckel auflegen und auf Stufe 2 etwa 15 Minuten garen, bis das Wasser aufgenommen und der Reis weich ist. Herd ausschalten und zugedeckt warm halten."
         ],
         [
-          "Linsen vorgaren · etwa 8–10 Minuten",
-          "Linsen zugeben und auf Stufe 3–4 etwa 8–10 Minuten sanft köcheln. Gelegentlich umrühren und probieren: Sie sollen bereits deutlich weich sein. Bei Bedarf etwas länger vorgaren. Die Tomaten kommen erst danach dazu, damit die Säure das Weichwerden nicht verzögert."
+          "Fleisch schneiden und anbraten · 5 Minuten",
+          "250 g Schweineschnitzel quer zur Faser in etwa 1 cm dünne, kurze Streifen schneiden oder vorbereitetes Geschnetzeltes verwenden. Nicht waschen. 1 EL Rapsöl in einer großen Pfanne auf Stufe 6 erhitzen. Fleisch unter Wenden etwa 3–4 Minuten hellbraun anbraten, auf einen sauberen Teller geben. Es gart später in der Soße fertig. Hände, Messer und Brett nach Kontakt mit rohem Fleisch reinigen."
         ],
         [
-          "Nudeln mitgaren · etwa 10–15 Minuten",
-          "400 g passierte Tomaten einrühren und erneut aufkochen. 160 g kurze Nudeln zugeben und sanft nach Packung etwa 10 Minuten weiterköcheln lassen. Alle 1–2 Minuten bis zum Topfboden umrühren. Probieren: Nudeln und Linsen sollen beide weich sein. Bei Bedarf länger garen und nach und nach 100–200 ml heißes Wasser ergänzen, damit nichts ansetzt."
+          "Gemüse weich dünsten · 10–12 Minuten",
+          "Zwiebel und Paprika in der Pfanne auf Stufe 4 unter Rühren 3 Minuten anschwitzen. 100 ml milde Gemüsebrühe angießen, Deckel auflegen und auf Stufe 3–4 weitere 7–9 Minuten sanft garen. Paprika mit einer Gabel prüfen: Sie soll weich sein; bei Bedarf etwas länger dünsten und bei Trockenheit wenig Wasser ergänzen."
         ],
         [
-          "Abschmecken und servieren",
-          "Wenn Nudeln und Linsen weich sind, mit Pfeffer und erst nach dem Probieren etwas Salz abschmecken. Die Konsistenz soll sämig und löffelbar sein; bei Bedarf noch etwas heißes Wasser einrühren. Auf zwei tiefe Teller verteilen und sofort servieren."
+          "Tomatensoße und Fleisch fertig garen · 6–8 Minuten",
+          "1 TL Paprikapulver edelsüß und ½ TL italienische Kräuter einrühren. Sofort 300 g passierte Tomaten angießen. Fleisch samt Saft dazugeben, auf Stufe 5 zum Köcheln bringen und auf Stufe 3–4 etwa 6–8 Minuten sanft garen. Im dicksten Fleischstück mindestens 70 °C für 2 Minuten halten; nötigenfalls länger garen. Mit wenig Salz und Pfeffer abschmecken."
+        ],
+        [
+          "Servieren",
+          "Reis mit einer Gabel lockern und mit dem heißen Geschnetzelten auf zwei Teller verteilen. Falls die Soße zu dick geworden ist, esslöffelweise heißes Wasser einrühren."
+        ]
+      ]
+    },
+    {
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 30.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+      "missingFields": [],
+      "id": "2026-12-31-erdnussnudeln",
+      "date": "2026-12-31",
+      "day": "Donnerstag",
+      "name": "Milde Erdnussnudeln mit Zucchini",
+      "time": "25–30 Minuten",
+      "image": "assets/erdnussnudeln-zucchini.jpg",
+      "ingredients": [
+        "200 g Mie-Nudeln, ungekocht",
+        "250 g Zucchini",
+        "40 g glattes Erdnussmus, ungesalzen",
+        "150 ml Kokosmilch",
+        "1 EL milde Sojasoße (15 ml)",
+        "1 TL Rapsöl (5 ml)",
+        "100 ml Wasser für das Gemüse",
+        "50 ml Wasser für die Soße, bei Bedarf etwas mehr",
+        "Wasser für die Nudeln nach Packungsangabe",
+        "Pfeffer nach Geschmack"
+      ],
+      "steps": [
+        [
+          "Zutaten bereitlegen · 4 Minuten",
+          "250 g Zucchini waschen und in etwa 5 mm kleine Würfel schneiden. 40 g glattes Erdnussmus abwiegen. Kokosmilch in der Packung verrühren oder schütteln und 150 ml abmessen. Erdnussmus vor dem Abwiegen bei abgesetztem Öl gründlich verrühren. Eine große Pfanne mit Deckel und einen Nudeltopf bereitstellen."
+        ],
+        [
+          "Zucchini weich dünsten · 10–12 Minuten",
+          "1 TL Rapsöl in der Pfanne auf Stufe 4 von 9 erwärmen. Zucchini unter Rühren 2 Minuten dünsten. 100 ml Wasser zufügen, Deckel auflegen und auf Stufe 3–4 weitere 8–10 Minuten sanft garen. Die Würfel sollen weich sein; bei Bedarf etwas länger dünsten."
+        ],
+        [
+          "Nudeln parallel zubereiten",
+          "200 g Mie-Nudeln nach Packungsanleitung in heißem Wasser zubereiten. Mit einer Gabel vorsichtig auflockern. Etwa 100 ml Nudelwasser auffangen, dann abgießen. Kein zusätzliches Salz nötig, da die Sojasoße Salz mitbringt."
+        ],
+        [
+          "Erdnusssoße verrühren · 3 Minuten",
+          "40 g Erdnussmus mit 150 ml Kokosmilch, 1 EL milder Sojasoße und 50 ml Wasser in einer Schüssel glatt rühren. Falls das Mus sehr fest ist, zunächst nur wenig Flüssigkeit einrühren und den Rest nach und nach zugeben."
+        ],
+        [
+          "Alles zusammen erhitzen · 3–4 Minuten",
+          "Die Soße zur weichen Zucchini geben und auf Stufe 3 unter Rühren 2–3 Minuten sanft erhitzen. Sie soll cremig sein, nicht stark einkochen. Nudeln unterheben und 1 Minute heiß werden lassen. Falls zu dick, esslöffelweise aufgefangenes Nudelwasser ergänzen. Mit wenig Pfeffer abschmecken und auf zwei Teller verteilen."
+        ]
+      ]
+    },
+    {
+      "servings": "2 Portionen",
+      "status": "complete",
+      "sourceStatus": "newly_created_from_approved_plan",
+      "sourceNote": "Am 30.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+      "missingFields": [],
+      "id": "2027-01-03-filet-kraeuterrahm",
+      "date": "2027-01-03",
+      "day": "Sonntag",
+      "name": "Schweinefilet in Kräuterrahm mit Klößen und grünen Bohnen",
+      "time": "40–45 Minuten plus Auftauzeit",
+      "image": "assets/filet-kraeuterrahm-kloesse.jpg",
+      "ingredients": [
+        "350 g Schweinefilet am Stück, küchenfertig pariert, ungewürzt",
+        "400 g gekühlter Kartoffelkloßteig (z. B. halb und halb), Packungsdatum mindestens bis Sonntag",
+        "250 g grüne Bohnen, TK, ungewürzt",
+        "150 ml haltbare Kochsahne, ungeöffnete Packung",
+        "150 ml milde Gemüsebrühe",
+        "1 kleine Zwiebel (etwa 60 g)",
+        "1 EL Rapsöl (15 ml)",
+        "10 g Butter für die Bohnen",
+        "1 TL getrocknete Kräutermischung, z. B. Petersilie und Schnittlauch",
+        "1 TL Speisestärke und 2 TL kaltes Wasser zum Anrühren",
+        "Salz und Pfeffer nach Geschmack",
+        "Wasser für Klöße und Bohnen"
+      ],
+      "steps": [
+        [
+          "Heute einfrieren, Samstag auftauen",
+          "Frisches ungewürztes Filet am Einkaufstag direkt in einer geeigneten Gefrierverpackung einfrieren, sofern laut Packung dafür geeignet und nicht schon aufgetaut. Samstag in einem geschlossenen, auslaufsicheren Behälter im Kühlschrank auf der untersten Ablage auftauen lassen, etwa 24 Stunden beziehungsweise nach Packung. Sonntag vollständig aufgetaut verarbeiten. Kloßteig beim Einkauf mit Haltbarkeitsdatum mindestens bis Sonntag auswählen, ungeöffnet durchgehend entsprechend Packungsangabe kühlen und erst Sonntag öffnen. TK-Bohnen gefroren lagern; Sahne ungeöffnet nach Packung lagern."
+        ],
+        [
+          "Vorbereiten · 7 Minuten",
+          "Zwei Töpfe für Klöße und Bohnen sowie eine große Pfanne bereitlegen. Eine kleine Zwiebel schälen und sehr fein würfeln. 350 g vollständig aufgetautes Filet trocken tupfen, nicht waschen. Falls noch feste Silberhaut vorhanden ist, vorsichtig entfernen. In etwa 3 cm dicke Medaillons schneiden, das dünne Endstück gegebenenfalls zusammenfalten. Wenig salzen und pfeffern. Hände, Messer und Brett nach Kontakt mit rohem Fleisch gründlich reinigen."
+        ],
+        [
+          "Klöße formen und garen · nach Packung, etwa 20–25 Minuten",
+          "400 g gekühlten Kloßteig mit angefeuchteten Händen zu vier gleich großen Klößen formen. Einen ausreichend großen Topf Wasser aufkochen und leicht salzen. Klöße vorsichtig einlegen und nach konkreter Packungsanleitung garen, üblicherweise bei nur leicht siedendem Wasser etwa 20–25 Minuten. Nicht sprudelnd kochen lassen. Die Packungsanleitung hat Vorrang, da Teigsorten und Kloßgrößen abweichen."
+        ],
+        [
+          "Filet anbraten · 4 Minuten",
+          "Während die Klöße garen, 1 EL Rapsöl in der Pfanne auf Stufe 6 von 9 erhitzen. Medaillons von beiden Schnittseiten jeweils etwa 2 Minuten hellbraun anbraten. Auf einen sauberen Teller geben; das Innere ist noch nicht fertig gegart."
+        ],
+        [
+          "Kräuterrahm ansetzen · 7 Minuten",
+          "Zwiebel im verbliebenen Bratfett auf Stufe 3–4 etwa 4–5 Minuten weich dünsten. Falls nötig 1 EL der Brühe dazugeben. 150 ml Gemüsebrühe und 150 ml Kochsahne angießen, hellbraunen Bratensatz lösen und 1 TL getrocknete Kräuter einrühren. Auf Stufe 5 kurz zum Köcheln bringen, dann auf Stufe 3 reduzieren. Schwarze verbrannte Stellen nicht verwenden."
+        ],
+        [
+          "Filet sanft fertig garen · etwa 6–10 Minuten",
+          "Medaillons samt ausgetretenem Saft in die sanft köchelnde Soße legen und etwa 6–10 Minuten garen; nach etwa der Hälfte wenden. Die tatsächliche Zeit hängt von der Dicke ab. Thermometer seitlich bis in die Mitte des dicksten Stücks einstecken: mindestens 70 °C für 2 Minuten halten. Falls nötig länger garen. Danach Medaillons auf einem sauberen Teller kurz abgedeckt ruhen lassen, während die Soße gebunden wird."
+        ],
+        [
+          "Bohnen vollständig kochen · mindestens 10 Minuten",
+          "Parallel zur Filetzubereitung einen Topf Wasser sprudelnd aufkochen und leicht salzen. 250 g TK-Bohnen hineingeben. Sobald das Wasser erneut kocht, mindestens 10 Minuten kochen; falls die Packung eine längere Kochzeit verlangt, diese einhalten. Nicht nur kurz erwärmen oder dämpfen. Bohnen sollen außerdem weich und zart sein. Abgießen, 10 g Butter und wenig Pfeffer unterheben und warm halten."
+        ],
+        [
+          "Soße binden und servieren · 3 Minuten",
+          "1 TL Speisestärke mit 2 TL kaltem Wasser glatt rühren. Zunächst die Hälfte in die köchelnde Soße rühren, 1 Minute warten und nur bei Bedarf den Rest ergänzen. Mit wenig Salz und Pfeffer abschmecken. Filet zurück in die heiße Soße legen. Klöße mit einer Schaumkelle herausheben und abtropfen lassen. Mit Filet, Kräuterrahm und den vollständig gegarten Bohnen auf zwei Teller verteilen."
         ]
       ]
     }
   ],
   "archiveWeeks": [
+    {
+      "version": "2026-12-21-week",
+      "weekLabel": "Dienstag bis Freitag · 22.–25. Dezember 2026 · plus Vorratsreserve",
+      "dateNote": "Am 21. Dezember freigegeben · jeweils zwei Portionen · Samstag frei · Reserve ohne festes Datum.",
+      "recipes": [
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+          "missingFields": [],
+          "id": "2026-12-22-haehnchen-kritharaki",
+          "date": "2026-12-22",
+          "day": "Dienstag",
+          "name": "Hähnchen-Champignon-Pfanne mit Kritharaki",
+          "time": "30–35 Minuten",
+          "image": "assets/haehnchen-kritharaki.jpg",
+          "ingredients": [
+            "250 g Hähnchenbrust",
+            "200 g frische Champignons",
+            "180 g Kritharaki/Orzo, ungekocht",
+            "1 kleine Zwiebel (etwa 60 g)",
+            "150 ml haltbare Kochsahne, kleine ungeöffnete Packung",
+            "150 ml milde Gemüsebrühe",
+            "1 TL Rapsöl (5 ml)",
+            "Salz und Pfeffer nach Geschmack",
+            "Wasser zum Kochen der Nudeln"
+          ],
+          "steps": [
+            [
+              "Einkauf und Vorbereitung · 7 Minuten",
+              "Hähnchen und Champignons am Einkaufstag verwenden. Hähnchen bis dahin entsprechend Packung gut gekühlt lagern. Champignons putzen, kurz abspülen, abtrocknen und in kleine Würfel von etwa 5 mm schneiden. Zwiebel schälen und fein würfeln. Herdstufen beziehen sich auf eine Skala von 1 bis 9."
+            ],
+            [
+              "Fleisch schneiden · 3 Minuten",
+              "250 g Hähnchenbrust nicht waschen, sondern bei Bedarf trocken tupfen. In etwa 1 cm kleine Stücke schneiden. Hände, Brett und Messer danach gründlich reinigen. Gegarte Speisen nicht auf den Teller für rohes Fleisch legen."
+            ],
+            [
+              "Nudeln parallel kochen",
+              "180 g Kritharaki nach Packungsanleitung in leicht gesalzenem Wasser weich kochen. Vor dem Abgießen etwa 100 ml Nudelwasser auffangen. Währenddessen Fleisch und Soße zubereiten."
+            ],
+            [
+              "Hähnchen und Pilze braten · 8 Minuten",
+              "1 TL Rapsöl in einer großen beschichteten Pfanne auf Stufe 6 erhitzen. Hähnchen 3 Minuten unter Wenden anbraten. Zwiebel und Pilze dazugeben, auf Stufe 4–5 weitere 5 Minuten rühren. Die Pilze sollen weich werden; wenn etwas ansetzt, 1–2 EL der Brühe dazugeben."
+            ],
+            [
+              "Cremige Soße garen · 6–8 Minuten",
+              "150 ml Gemüsebrühe und 150 ml Kochsahne angießen. Auf Stufe 5 aufkochen und auf Stufe 3–4 etwa 6–8 Minuten sanft köcheln. Hähnchen im dicksten Stück prüfen: mindestens 70 °C für 2 Minuten halten, bei Bedarf länger garen. Die Pilze sollen weich sein. Mit wenig Salz und Pfeffer abschmecken."
+            ],
+            [
+              "Vermengen und servieren · 2 Minuten",
+              "Abgetropfte Kritharaki unter die Soße heben. Falls zu dick, esslöffelweise Nudelwasser ergänzen. 1–2 Minuten bei kleiner Hitze ziehen lassen und heiß servieren."
+            ]
+          ]
+        },
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+          "missingFields": [],
+          "id": "2026-12-23-kartoffel-ei-pfanne",
+          "date": "2026-12-23",
+          "day": "Mittwoch",
+          "name": "Spanische Kartoffelpfanne mit Ei und Zucchini",
+          "time": "35–40 Minuten",
+          "image": "assets/kartoffel-ei-zucchini.jpg",
+          "ingredients": [
+            "500 g festkochende Kartoffeln",
+            "200 g Zucchini",
+            "4 Eier (Größe M)",
+            "1 kleine Zwiebel (etwa 60 g)",
+            "2 EL Rapsöl (30 ml)",
+            "3 EL Wasser (45 ml)",
+            "Salz und Pfeffer nach Geschmack",
+            "Wasser zum Vorkochen der Kartoffeln"
+          ],
+          "steps": [
+            [
+              "Vorbereiten · 8 Minuten",
+              "500 g festkochende Kartoffeln schälen und in etwa 1 cm kleine Würfel schneiden. 200 g Zucchini waschen und in etwa 5 mm kleine Würfel schneiden. Eine kleine Zwiebel schälen und fein würfeln. Eine beschichtete Pfanne von etwa 24 cm mit passendem Deckel bereitlegen."
+            ],
+            [
+              "Kartoffeln vorkochen · 10–12 Minuten",
+              "Kartoffelwürfel in einen Topf geben, knapp mit Wasser bedecken und leicht salzen. Aufkochen und auf Stufe 4–5 etwa 10–12 Minuten sanft garen. Mit der Gabel prüfen: Die Würfel sollen bis zur Mitte weich sein und noch ihre Form halten. Festkochende Kartoffeln brauchen je nach Sorte eventuell einige Minuten länger; bei Bedarf weiter sanft garen und erneut prüfen. Abgießen und kurz abdampfen lassen."
+            ],
+            [
+              "Zucchini weich dünsten · 8–10 Minuten",
+              "Während die Kartoffeln kochen, 1 EL Rapsöl in der Pfanne auf Stufe 4 erhitzen. Zwiebel und Zucchini 3 Minuten unter Rühren dünsten. 3 EL Wasser zugeben, Deckel auflegen und auf Stufe 3 weitere 5–7 Minuten garen. Das Gemüse soll weich sein; überschüssiges Wasser anschließend kurz ohne Deckel verdampfen lassen."
+            ],
+            [
+              "Eier verrühren und alles vermischen · 3 Minuten",
+              "4 Eier in einer Schüssel aufschlagen und mit einer Gabel gründlich verquirlen. Mit wenig Salz und Pfeffer würzen. Kartoffeln zum weichen Gemüse geben. Den zweiten EL Öl am Pfannenrand verteilen und alles vorsichtig vermengen. Eier gleichmäßig darübergeben."
+            ],
+            [
+              "Sanft vollständig stocken lassen · 10–12 Minuten",
+              "Deckel auflegen und auf kleiner Stufe 2–3 etwa 10–12 Minuten garen. Nicht wenden. Bei Bedarf länger garen, bis die Eier auch in der Mitte und oben vollständig fest sind; die Masse darf beim vorsichtigen Bewegen nicht flüssig wackeln. Bei vorhandener Temperaturmessung mindestens 70 °C im Zentrum für 2 Minuten halten. Wenn die Unterseite zu rasch bräunt, Hitze reduzieren."
+            ],
+            [
+              "Kurz ruhen lassen und aufteilen",
+              "Herd ausschalten und 2 Minuten stehen lassen. Mit einem Pfannenwender in Stücke teilen und auf zwei Teller geben. Für besonders saftige Stücke das Ei nur so lange garen, bis es sicher vollständig gestockt ist."
+            ]
+          ]
+        },
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+          "missingFields": [],
+          "id": "2026-12-24-hackbraten",
+          "date": "2026-12-24",
+          "day": "Donnerstag",
+          "name": "Kleiner Hackbraten mit Kartoffelpüree und Blaukraut",
+          "time": "60–70 Minuten",
+          "image": "assets/hackbraten-pueree-blaukraut.jpg",
+          "ingredients": [
+            "300 g gemischtes Hackfleisch, frisch zum Einfrieren geeignet oder TK",
+            "1 Ei (Größe M)",
+            "30 g Semmelbrösel",
+            "30 ml Milch für den Hackbraten",
+            "1 kleine Zwiebel (etwa 60 g)",
+            "1 TL Rapsöl (5 ml)",
+            "1 TL Paprikapulver edelsüß",
+            "600 g mehligkochende Kartoffeln",
+            "120 ml haltbare Milch für das Püree",
+            "15 g Butter",
+            "350 g fertig gegartes Blaukraut aus dem Glas",
+            "150 ml milde Gemüsebrühe für die Form",
+            "Salz, Pfeffer und eine kleine Prise Muskatnuss",
+            "Wasser zum Kochen der Kartoffeln"
+          ],
+          "steps": [
+            [
+              "Dienstag einfrieren, Mittwoch auftauen",
+              "Frisches Hackfleisch am Einkaufstag direkt portionsweise einfrieren, sofern laut Packung dafür geeignet und nicht bereits aufgetaut. Alternativ TK-Hackfleisch kaufen. Am Mittwoch in einem geschlossenen, auslaufsicheren Behälter im Kühlschrank auf der untersten Ablage auftauen lassen, idealerweise etwa 24 Stunden; Packung beachten. Donnerstag vollständig aufgetaut verarbeiten. Auftauflüssigkeit entsorgen, Arbeitsflächen reinigen."
+            ],
+            [
+              "Ofen und Zwiebel vorbereiten · 6 Minuten",
+              "Ofen auf 180 °C Umluft oder 200 °C Ober-/Unterhitze vorheizen. Unbeschädigte backofengeeignete Glasauflaufform bei Raumtemperatur und trockenen Untersetzer bereitlegen. Eine kleine Zwiebel sehr fein würfeln. Mit 1 TL Öl in einer kleinen Pfanne auf Stufe 3–4 etwa 5 Minuten weich dünsten, dann kurz abkühlen lassen."
+            ],
+            [
+              "Hackmasse mischen · 5 Minuten",
+              "30 g Semmelbrösel mit 30 ml Milch verrühren und 2 Minuten quellen lassen. Mit 300 g aufgetautem Hackfleisch, 1 Ei, den weichen Zwiebeln, 1 TL Paprikapulver edelsüß, wenig Salz und Pfeffer vermischen. Nur kurz gründlich mischen. Nicht roh probieren. Hände und Geräte nach dem Kontakt mit rohem Hack reinigen."
+            ],
+            [
+              "Kleinen Braten formen · etwa 35–45 Minuten Ofenzeit",
+              "Hackmasse in der zimmerwarmen Form zu einem kompakten Laib von etwa 15 cm Länge und höchstens 5 cm Höhe formen. 150 ml zimmerwarme Gemüsebrühe seitlich in die Form gießen. Auf mittlerer Schiene etwa 35–45 Minuten backen; die Kerntemperatur entscheidet. Keine kalte Flüssigkeit in die heiße Glasform gießen. Falls zu dunkel, locker mit Alufolie abdecken."
+            ],
+            [
+              "Kartoffeln parallel kochen · 20 Minuten",
+              "Sobald der Braten im Ofen ist, 600 g mehligkochende Kartoffeln schälen und in etwa 2 cm große Würfel schneiden. Im Topf knapp mit Wasser bedecken, leicht salzen und aufkochen. Auf Stufe 4–5 etwa 18–20 Minuten weich kochen; eine Gabel soll leicht hineingleiten."
+            ],
+            [
+              "Blaukraut erwärmen · nach Packung",
+              "350 g fertig gegartes Blaukraut aus dem Glas in einen kleinen Topf geben und nach Packungsangabe auf kleiner bis mittlerer Stufe erhitzen. Gelegentlich umrühren, bei Bedarf 1–2 EL Wasser ergänzen und warm halten."
+            ],
+            [
+              "Braten prüfen und Püree fertigstellen",
+              "Ab etwa 30 Minuten Ofenzeit den Braten mittig an der dicksten Stelle messen: mindestens 70 °C für 2 Minuten halten. Bei Bedarf länger backen. Form mit trockenen Topflappen auf einen trockenen Holz- oder Korkuntersetzer stellen und den Braten 5 Minuten ruhen lassen. Kartoffeln abgießen, 1 Minute abdampfen lassen und mit 15 g Butter sowie 120 ml zuvor erwärmter Milch zerstampfen. Mit Salz, Pfeffer und wenig Muskat abschmecken; keinen Pürierstab verwenden."
+            ],
+            [
+              "Aufschneiden und servieren",
+              "Hackbraten in Scheiben schneiden. Mit Püree und heißem Blaukraut auf zwei Teller verteilen. Etwas von der heißen Garflüssigkeit aus der Form über Fleisch und Püree geben, sofern sie nicht angebrannt ist."
+            ]
+          ]
+        },
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+          "missingFields": [],
+          "id": "2026-12-25-tomaten-spinat-nudeln",
+          "date": "2026-12-25",
+          "day": "Freitag",
+          "name": "Nudeln in cremiger Tomaten-Spinat-Soße",
+          "time": "25–30 Minuten",
+          "image": "assets/tomaten-spinat-nudeln.jpg",
+          "ingredients": [
+            "220 g kurze Nudeln, ungekocht",
+            "200 g TK-Blattspinat natur, fein gehackt",
+            "400 g passierte Tomaten",
+            "150 ml haltbare Kochsahne, separate ungeöffnete Packung",
+            "1 TL Rapsöl (5 ml)",
+            "1 TL italienische Kräuter",
+            "½ TL Knoblauchgranulat",
+            "50 ml Wasser für die Soße",
+            "Salz und Pfeffer nach Geschmack",
+            "Wasser zum Kochen der Nudeln"
+          ],
+          "steps": [
+            [
+              "Haltbare Zutaten bereitlegen",
+              "TK-Spinat bis heute gefroren lagern. Für dieses Gericht eine eigene, bis heute ungeöffnete kleine Packung haltbare Kochsahne verwenden und die Lagerhinweise beachten. 220 g kurze Nudeln, 400 g passierte Tomaten und Gewürze bereitstellen."
+            ],
+            [
+              "Nudeln kochen",
+              "Einen großen Topf Wasser aufkochen, leicht salzen und 220 g Nudeln nach Packungsanleitung garen. Vor dem Abgießen etwa 100 ml Nudelwasser auffangen. Parallel die Soße kochen."
+            ],
+            [
+              "Tomaten und Spinat garen · 12–15 Minuten",
+              "1 TL Rapsöl in einem mittleren Topf auf Stufe 3 erwärmen. ½ TL Knoblauchgranulat ganz kurz einrühren, sofort 400 g passierte Tomaten und 50 ml Wasser zugeben. 200 g gehackten TK-Blattspinat und 1 TL italienische Kräuter dazugeben. Auf Stufe 5 aufkochen, dann mit schrägem Deckel auf Stufe 3–4 etwa 12–15 Minuten sanft köcheln. Regelmäßig rühren und Spinatblöcke lösen. Spinat vollständig auftauen und entsprechend Packungsanleitung ausreichend erhitzen."
+            ],
+            [
+              "Cremig abrunden · 3 Minuten",
+              "150 ml Kochsahne einrühren und die Soße weitere 3 Minuten sanft köcheln lassen. Mit wenig Salz und Pfeffer abschmecken. Falls die Soße zu dick ist, etwas aufgefangenes Nudelwasser unterrühren."
+            ],
+            [
+              "Nudeln untermischen",
+              "Abgetropfte Nudeln mit der heißen Soße vermengen und 1 Minute bei niedriger Hitze ziehen lassen. Auf zwei Teller verteilen und direkt servieren."
+            ]
+          ]
+        },
+        {
+          "servings": "2 Portionen",
+          "status": "complete",
+          "sourceStatus": "newly_created_from_approved_plan",
+          "sourceNote": "Am 21.12.2026 nach Freigabe neu ausgearbeitet; Mengen und Kochschritte eigenständig erstellt, kein übernommenes Original.",
+          "missingFields": [],
+          "id": "reserve-tomaten-linsen-nudeltopf",
+          "day": "Reserve · bei Bedarf",
+          "name": "Tomaten-Linsen-Nudeltopf aus dem Vorrat",
+          "time": "30–35 Minuten",
+          "image": "assets/tomaten-linsen-nudeltopf.jpg",
+          "ingredients": [
+            "160 g kurze Nudeln, ungekocht (etwa 10 Minuten Garzeit)",
+            "100 g rote Linsen, getrocknet (ohne Einweichen laut Packung)",
+            "400 g passierte Tomaten, eigene ungeöffnete Packung",
+            "600 ml milde Gemüsebrühe, bei Bedarf zusätzlich 100–200 ml Wasser",
+            "1 EL Rapsöl (15 ml)",
+            "1 TL italienische Kräuter",
+            "½ TL Knoblauchgranulat",
+            "½ TL Paprikapulver edelsüß",
+            "Salz und Pfeffer nach Geschmack"
+          ],
+          "steps": [
+            [
+              "Reserve vollständig getrennt bereitlegen",
+              "Dieses Gericht benötigt keine frischen Zutaten. Nudeln, Linsen, eine eigene ungeöffnete 400-g-Packung passierte Tomaten, Brühepulver, Öl und trockene Gewürze zusammen im Vorrat aufbewahren. Packungsangaben und Haltbarkeit prüfen. Rote Linsen wählen, die ohne Einweichen in etwa 10–15 Minuten garen."
+            ],
+            [
+              "Linsen abspülen und Basis aufkochen · 5 Minuten",
+              "100 g rote Linsen in einem feinen Sieb unter Wasser abspülen. 600 ml Gemüsebrühe, 1 EL Rapsöl, 1 TL italienische Kräuter, ½ TL Knoblauchgranulat und ½ TL Paprikapulver in einen großen Topf geben. Verrühren und auf Stufe 7 von 9 zum Kochen bringen."
+            ],
+            [
+              "Linsen vorgaren · etwa 8–10 Minuten",
+              "Linsen zugeben und auf Stufe 3–4 etwa 8–10 Minuten sanft köcheln. Gelegentlich umrühren und probieren: Sie sollen bereits deutlich weich sein. Bei Bedarf etwas länger vorgaren. Die Tomaten kommen erst danach dazu, damit die Säure das Weichwerden nicht verzögert."
+            ],
+            [
+              "Nudeln mitgaren · etwa 10–15 Minuten",
+              "400 g passierte Tomaten einrühren und erneut aufkochen. 160 g kurze Nudeln zugeben und sanft nach Packung etwa 10 Minuten weiterköcheln lassen. Alle 1–2 Minuten bis zum Topfboden umrühren. Probieren: Nudeln und Linsen sollen beide weich sein. Bei Bedarf länger garen und nach und nach 100–200 ml heißes Wasser ergänzen, damit nichts ansetzt."
+            ],
+            [
+              "Abschmecken und servieren",
+              "Wenn Nudeln und Linsen weich sind, mit Pfeffer und erst nach dem Probieren etwas Salz abschmecken. Die Konsistenz soll sämig und löffelbar sein; bei Bedarf noch etwas heißes Wasser einrühren. Auf zwei tiefe Teller verteilen und sofort servieren."
+            ]
+          ]
+        }
+      ]
+    },
     {
       "version": "2026-12-18-weekend",
       "weekLabel": "Dienstag bis Sonntag · 15.–20. Dezember 2026 · Donnerstag frei",
